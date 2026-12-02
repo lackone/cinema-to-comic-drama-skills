@@ -201,7 +201,17 @@ class CatalogTests(unittest.TestCase):
             compact_fixture(root)
             film = library.add_film(root, 'compact-2026', 'Compact', 2026, 'XY', 'Synthetic')
             (root / film['report']).write_text('# Film\n\n## 技法卡\n\n### XY-01｜Rule\n', encoding='utf-8')
-            (root / film['skill']).write_text('---\nname: compact-2026\ndescription: Synthetic skill\n---\n\n# Skill\n\nXY-01\n', encoding='utf-8')
+            phase_map = "\n".join(
+                f"| `P{number}` | Stage {number} | 功能参考 |"
+                for number in range(1, 8)
+            )
+            (root / film['skill']).write_text(
+                '---\nname: compact-2026\ndescription: Synthetic skill\n---\n\n'
+                '# Skill\n\nXY-01\n\n'
+                '| 阶段码 | 制作环节 | 阶段覆盖状态 |\n| --- | --- | --- |\n'
+                + phase_map + '\n',
+                encoding='utf-8',
+            )
             (root / film['evidence']).with_name('source-metadata.json').write_text('{}\n', encoding='utf-8')
             techniques = root / 'references/techniques.md'
             techniques.write_text('# Techniques\n\n| XY-01 | [Film](../films/compact-2026.md) |\n', encoding='utf-8')

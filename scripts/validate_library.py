@@ -23,6 +23,13 @@ FRONTMATTER_DESCRIPTION = re.compile(r"(?m)^description:\s*\S.*$")
 RETIRED_NAMING = re.compile(r"(?:manhua[-_]skills|film-to-manhua)", re.IGNORECASE)
 EXPECTED_ROOT_SKILL_NAME = "cinema-to-comic-drama-skills"
 TECHNIQUE_ID = re.compile(r"\b[A-Z][A-Z0-9]{1,9}-\d{2}\b")
+FILM_PHASE_ROW = re.compile(
+    r"(?m)^\|\s*`(P[1-7])`\s*\|\s*[^|]+\|\s*([^|]+)\|"
+)
+REQUIRED_FILM_PHASES = frozenset(f"P{number}" for number in range(1, 8))
+FILM_PHASE_COVERAGE_STATES = frozenset(
+    {"可直接指导", "功能参考", "待补证", "项目自定"}
+)
 TECHNIQUE_RANGE = re.compile(
     r"\b([A-Z][A-Z0-9]{1,9}-)(\d{2})\s*[–—-]\s*"
     r"([A-Z][A-Z0-9]{1,9}-)(\d{2})\b"
@@ -124,7 +131,34 @@ def validate_technique_coverage(root: Path) -> list[str]:
         if not skill.is_file():
             issues.append(f"{relative}: missing per-film skill: {skill.relative_to(root).as_posix()}")
         else:
-            skill_ids = technique_references(skill.read_text(encoding="utf-8-sig"))
+            skill_text = skill.read_text(encoding="utf-8-sig")
+            skill_ids = technique_references(skill_text)
+            phase_rows = FILM_PHASE_ROW.findall(skill_text)
+            phase_codes = [code for code, _ in phase_rows]
+            missing_phases = sorted(REQUIRED_FILM_PHASES - set(phase_codes))
+            duplicate_phases = sorted(
+                phase for phase, count in Counter(phase_codes).items() if count > 1
+            )
+            invalid_phase_states = sorted(
+                (phase, state.strip())
+                for phase, state in phase_rows
+                if state.strip() not in FILM_PHASE_COVERAGE_STATES
+            )
+            if missing_phases:
+                issues.append(
+                    f"{skill.relative_to(root).as_posix()}: missing production phase mapping rows: "
+                    f"{missing_phases}"
+                )
+            if duplicate_phases:
+                issues.append(
+                    f"{skill.relative_to(root).as_posix()}: duplicate production phase mapping rows: "
+                    f"{duplicate_phases}"
+                )
+            if invalid_phase_states:
+                issues.append(
+                    f"{skill.relative_to(root).as_posix()}: invalid production phase coverage states: "
+                    f"{invalid_phase_states}"
+                )
             own_ids = {card for card in skill_ids if card.rsplit("-", 1)[0] in prefixes}
             missing, extra = expected - own_ids, own_ids - expected
             if missing or extra:

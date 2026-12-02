@@ -247,7 +247,14 @@ class ValidationTests(unittest.TestCase):
                 for number in range(1, 11)
             ),
             "films/index.md": "[Film](sample-2026.md)\n",
-            "comic_drama_skills/sample-2026/SKILL.md": "XY-01–XY-10\n",
+            "comic_drama_skills/sample-2026/SKILL.md": (
+                "XY-01–XY-10\n\n"
+                "| 阶段码 | 制作环节 | 阶段覆盖状态 |\n| --- | --- | --- |\n"
+                + "\n".join(
+                    f"| `P{number}` | Stage {number} | 功能参考 |" for number in range(1, 8)
+                )
+                + "\n"
+            ),
             "comic_drama_skills/index.md": (
                 f"| XY-01–XY-{registry_end:02d} | [Skill](sample-2026/SKILL.md) |\n"
             ),
@@ -287,6 +294,31 @@ class ValidationTests(unittest.TestCase):
             skill.write_text("XY-01–XY-11\n", encoding="utf-8")
             issues = validate_library.validate_technique_coverage(root)
             self.assertTrue(any("undefined=['XY-11']" in issue for issue in issues))
+
+    def test_missing_film_skill_phase_mapping_is_detected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.make_technique_library(root)
+            skill = root / "comic_drama_skills/sample-2026/SKILL.md"
+            content = skill.read_text(encoding="utf-8")
+            skill.write_text(
+                "\n".join(line for line in content.splitlines() if "`P4`" not in line) + "\n",
+                encoding="utf-8",
+            )
+            issues = validate_library.validate_technique_coverage(root)
+            self.assertTrue(any("missing production phase mapping rows" in issue and "P4" in issue
+                                for issue in issues))
+
+    def test_invalid_film_skill_phase_coverage_state_is_detected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.make_technique_library(root)
+            skill = root / "comic_drama_skills/sample-2026/SKILL.md"
+            content = skill.read_text(encoding="utf-8").replace("| `P3` | Stage 3 | 功能参考 |", "| `P3` | Stage 3 | 待研究 |")
+            skill.write_text(content, encoding="utf-8")
+            issues = validate_library.validate_technique_coverage(root)
+            self.assertTrue(any("invalid production phase coverage states" in issue and "P3" in issue
+                                for issue in issues))
 
     def test_compact_cards_do_not_count_cross_references_as_definitions(self):
         text = (
