@@ -159,7 +159,20 @@ library.json                        # 新片和新增文档的登记
 - `comic_drama_skills/<film-slug>/SKILL.md`：该片的漫剧创作技能；
 - 需要时更新模板/制作流程，避免复制大段重复规则。
 
-上述影片/技能目录表、页首返回导航和证据清单由`python scripts/manage_library.py build`从library.json及实际文件生成；不要同时手工维护这些生成表。技法索引中的规则/来源仍需根据报告编辑，自动建档不会生成电影技法。正文完成后再按证据实际覆盖把状态从`draft`更新为`partial`或`current`，并在[当前补证状态](research-status.md)追踪缺口。
+### 索引由谁维护
+
+为避免同一电影在多个索引重复登记，按下表分工；新增影片时不需要在每个目录都手工加一行。
+
+| 文档/索引 | 维护方式 | 新片时应做什么 |
+| --- | --- | --- |
+| `library.json` | 权威登记，人工编辑或使用建档命令更新 | 登记影片的报告、技能、证据入口及每份新增 Markdown 的稳定ID、父级和实际状态；路径用相对路径。 |
+| `films/index.md` | 由登记生成 | `library.json`中的影片记录生成单行三联入口，直接链接报告、单片技能和证据目录；这是影片与单片技能的唯一总目录。**不另建或维护`comic_drama_skills/index.md`。** |
+| `films/assets/<film-slug>/index.md` | 下级文档导航与文件清单由登记和实际素材生成 | 登记真实存在的证据说明文档；证据文件清单依据目录中的实际文件生成，不为没有的素材建空项。 |
+| `references/techniques.md` | 人工维护的共享技法索引 | 仅在有值得跨项目检索的可迁移规则时登记ID、标签、来源报告和证据；单片完整证据仍留在本片报告中。 |
+| `index.md`、`references/index.md` | 通用入口/按用途分组的文档目录；子目录表由登记生成 | 不添加单片行。新建通用研究方法、模板或维护文档时，按其父级登记到`library.json`，再由构建更新相应分组。 |
+| `references/research-status.md` | 人工维护的当前补证清单 | 仍会影响结论或调用边界的证据缺口在此登记验收条件；完成补证后更新或关闭对应条目。 |
+
+登记及正文完成后运行`python scripts/manage_library.py build`，让影片/技能目录、页首返回导航和证据文件清单按`library.json`及实际文件刷新；再运行`python scripts/validate_library.py`。不要直接编辑生成区。自动建档与索引构建不会替你分析电影或生成技法。报告、技能、技法索引和待补证状态完成后，仍要按证据实际覆盖设置`draft`、`partial`或`current`，不能因目录已经出现就升级研究状态。
 
 验收清单：
 
