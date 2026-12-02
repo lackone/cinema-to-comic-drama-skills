@@ -17,8 +17,10 @@ description: 分析电影或场景的叙事与视听工艺，沉淀有证据的�
 | --- | --- | --- |
 | 查找已分析电影、版本或证据 | [影片索引](films/index.md) → 对应报告/证据目录 | 同片沿用slug；先核对版本，字幕与视频时码分别定位 |
 | 分析新电影并入库 | [研究方法目录](references/index.md) → [新片流程](references/film-to-comic-drama-skill-workflow.md) | 依次完成建档、证据、场景、工艺、技法卡、单片技能、登记验收；未研究部分保持待研究 |
+| 单片独立调用 | [影片索引](films/index.md) → 对应单片 `SKILL.md` → 报告/证据 | 以一部电影作为唯一参考源；按该片阶段映射选择剧情、资产、分镜、视频或后期规则，保留该片的证据限制 |
 | 从创作问题选择技法 | [技法总索引](references/techniques.md) → [影片与技能](films/index.md) | 只选成立条件适用的机制；以报告核对证据，不凭片名推风格 |
-| 组合多片参考 | [组合技能](comic_drama_skills/film-reference-composition/SKILL.md) | 按戏剧功能保留各片贡献，写清冲突取舍，人物/故事/美术独立设计 |
+| 多片组合调用 | [组合技能](comic_drama_skills/film-reference-composition/SKILL.md) → 各单片技能/报告 | 先为每部片分配独立职责，再处理规则冲突；保留各片来源、版次、证据和项目验收，不把多片平均成一个风格 |
+| 查询生产规则和持续扩展方式 | [电影技法到漫剧生产指导索引](references/film-production-guidance-index.md) | 按维度码、生产阶段码和规则状态查询；新增影片沿用同一索引与沉淀闭环 |
 | 制作原创漫剧或改一场戏 | [制作流程](references/comic-drama-production-pipeline.md) → [项目模板](references/templates/comic-drama-project-template.md) | 按静态漫画、有限动态或连续视频裁剪；来源→决定→资产/画格→验收 |
 | 看填好的交接示例 | [制作示例](references/production-example.md) | 示例用于说明方法，不能当作用户已选故事或电影事实 |
 | 新增文档、改结构、修复引用 | [结构规范](references/library-structure.md) | 更新library.json，重建索引并校验；保留稳定ID与迁移去向 |

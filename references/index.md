@@ -26,6 +26,7 @@
 | --- | --- | --- | --- |
 | `research-workflow` | [新电影研究与技能入库](film-to-comic-drama-skill-workflow.md) | 从真实素材到报告、技法、技能和验收 | 现行 |
 | `craft-matrix` | [电影工艺分析矩阵](film-craft-analysis-matrix.md) | 判断场面作用、证据层级与可迁移决定 | 现行 |
+| `guidance-index` | [电影技法到漫剧生产指导索引](film-production-guidance-index.md) | 统一单片/多片调用、制作阶段覆盖、电影特色、规则状态与持续沉淀 | 现行 |
 
 ## 制作流程
 
@@ -62,4 +63,5 @@
 | --- | --- | --- | --- |
 | `review:2026-12-02-five-film` | [2026-12-02五片检查记录](reviews/2026-12-02-five-film-review.md) | 首次五片检查发现和当时验证结果 | 历史记录 |
 | `review:2026-12-02-all-film-analysis` | [2026-12-02八片分析报告复核](reviews/2026-12-02-all-film-analysis-review.md) | 八篇电影分析报告的结构、证据边界、交叉引用和待补项复核 | 历史记录 |
+| `review:2026-12-02-production-guidance` | [2026-12-02漫剧生产指导体系审计](reviews/2026-12-02-production-guidance-audit.md) | 单片/多片生产覆盖、电影特色分类、阶段索引和持续沉淀规则审计 | 历史记录 |
 <!-- library-children:end -->

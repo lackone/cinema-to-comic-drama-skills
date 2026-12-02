@@ -9,7 +9,7 @@
 | 入口 | 用来做什么 | 常用直达 |
 | --- | --- | --- |
 | [影片与技能](films/index.md) | 查已分析电影，进入报告、可调用技能、证据；从这里持续加片 | [多片组合](comic_drama_skills/film-reference-composition/SKILL.md) |
-| [技法与制作资料](references/index.md) | 选技法、读研究/制作流程、用模板和示例；按组查看维护与档案 | [技法选用](references/techniques.md) · [制作流程](references/comic-drama-production-pipeline.md) · [项目模板](references/templates/comic-drama-project-template.md) |
+| [技法与制作资料](references/index.md) | 选技法、读研究/制作流程、用模板和示例；按组查看维护与档案 | [生产指导索引](references/film-production-guidance-index.md) · [技法选用](references/techniques.md) · [制作流程](references/comic-drama-production-pipeline.md) |
 | [工具](scripts/index.md) | 建档、全文检索、引用追踪、重建索引、校验与打包 | [结构规范](references/library-structure.md) · [当前补证](references/research-status.md) |
 
 ## 一条使用链
@@ -36,6 +36,7 @@ python scripts/validate_library.py
 | --- | --- | --- | --- |
 | `entry` | [主技能入口](SKILL.md) | 任务路由、证据原则与受限使用 | 现行 |
 | `catalog` | [机器可读目录](library.json) | 稳定ID、父级、状态、影片与迁移登记 | 现行 |
+| `readme` | [项目说明](README.md) | 项目入口、电影技法使用边界、本地检查与分发说明 | 现行 |
 | `films` | [影片案例索引](films/index.md) | 每片分析、技能、证据三联入口 | 现行 |
 | `methods` | [技法、制作与维护资料](references/index.md) | 按用途集中查看技法、方法、模板、示例与维护 | 现行 |
 | `tools` | [脚本工具目录](scripts/index.md) | 工具说明、常用命令与源码 | 现行 |

@@ -29,6 +29,15 @@
       "summary": "稳定ID、父级、状态、影片与迁移登记"
     },
     {
+      "id": "readme",
+      "path": "README.md",
+      "title": "项目说明",
+      "kind": "guide",
+      "parent": "library-index",
+      "status": "current",
+      "summary": "项目入口、电影技法使用边界、本地检查与分发说明"
+    },
+    {
       "id": "films",
       "path": "films/index.md",
       "title": "影片案例索引",
@@ -81,6 +90,15 @@
       "parent": "methods",
       "status": "current",
       "summary": "判断场面作用、证据层级与可迁移决定"
+    },
+    {
+      "id": "guidance-index",
+      "path": "references/film-production-guidance-index.md",
+      "title": "电影技法到漫剧生产指导索引",
+      "kind": "method",
+      "parent": "methods",
+      "status": "current",
+      "summary": "统一单片/多片调用、制作阶段覆盖、电影特色、规则状态与持续沉淀"
     },
     {
       "id": "production",
@@ -180,6 +198,15 @@
       "parent": "methods",
       "status": "archive",
       "summary": "八篇电影分析报告的结构、证据边界、交叉引用和待补项复核"
+    },
+    {
+      "id": "review:2026-12-02-production-guidance",
+      "path": "references/reviews/2026-12-02-production-guidance-audit.md",
+      "title": "2026-12-02漫剧生产指导体系审计",
+      "kind": "archive",
+      "parent": "methods",
+      "status": "archive",
+      "summary": "单片/多片生产覆盖、电影特色分类、阶段索引和持续沉淀规则审计"
     },
     {
       "id": "tools",

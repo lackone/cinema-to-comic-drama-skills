@@ -27,6 +27,7 @@ references/
   techniques.md                   技法检索与选用
   film-to-comic-drama-skill-workflow.md  研究入库流程
   film-craft-analysis-matrix.md    工艺细读方法
+  film-production-guidance-index.md  电影技法到生产阶段、特色与沉淀索引
   comic-drama-production-pipeline.md   漫剧制作与经验回流
   templates/                      分析、技法、单片技能、项目模板
   production-example.md           已有完整原创示范
@@ -49,6 +50,7 @@ tests/                            开发回归，不进入分发包
 | 新片研究、工艺细读、通用生产 | 各自流程正文 | 入口只路由，单片只补特殊控制项 |
 | 单片如何执行已沉淀技法 | 本片SKILL.md | 技法ID、成立条件、执行方法与验收摘要 |
 | 按问题选用及组合机制 | techniques.md与组合技能 | 来源独立、冲突明确，不复制整份分析 |
+| 单片/多片生产阶段覆盖、电影特色和规则状态 | film-production-guidance-index.md | 统一分类、阶段映射、扩展和回流规则；不重复维护单片事实 |
 | 原创项目、试制及版本 | 用户项目中的制作包 | 有复用价值的经验再回流，项目剧本不混进电影事实 |
 | 当前缺口、历史检查 | research-status.md、reviews各司其职 | 当前任务持续更新，历史数量不当现状 |
 | 文档、父级、电影、迁移 | library.json | 导航/目录表自动生成，不手填多份相同清单 |
