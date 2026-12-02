@@ -1,0 +1,15 @@
+{
+  "file_name": "极度深寒.1080p.国英双语.BD中英双字.mp4",
+  "file_size_bytes": 2304358155,
+  "duration_seconds": 6370.91,
+  "video_codec": "h264",
+  "width": 1920,
+  "height": 1076,
+  "frame_rate_fps": 23.98,
+  "tracks_excerpt": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '极度深寒.1080p.国英双语.BD中英双字.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 1\n    compatible_brands: isom\n    creation_time   : 2023-08-06T16:00:48.000000Z\n  Duration: 01:46:10.91, start: 0.000000, bitrate: 2893 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1076 [SAR 1:1 DAR 480:269], 2498 kb/s, 23.98 fps, 23.98 tbr, 24k tbn (default)\n    Metadata:\n      creation_time   : 2023-08-06T09:40:57.000000Z\n  Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 195 kb/s (default)\n  Stream #0:2[0x3](zho): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 194 kb/s (default)\n",
+  "sample_interval_seconds": 1.0,
+  "segment_start_seconds": 3145.0,
+  "segment_end_seconds": 3260.0,
+  "samples_per_sheet": 25,
+  "sheet_columns": 5
+}

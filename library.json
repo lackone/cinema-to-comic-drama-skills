@@ -1,0 +1,883 @@
+{
+  "schema_version": 1,
+  "documents": [
+    {
+      "id": "library-index",
+      "path": "index.md",
+      "title": "资料库总索引",
+      "kind": "index",
+      "parent": null,
+      "status": "current",
+      "summary": "按任务进入全部子索引"
+    },
+    {
+      "id": "entry",
+      "path": "SKILL.md",
+      "title": "主技能入口",
+      "kind": "skill",
+      "parent": "library-index",
+      "status": "current",
+      "summary": "任务路由、证据原则与受限使用"
+    },
+    {
+      "id": "catalog",
+      "path": "library.json",
+      "title": "机器可读目录",
+      "kind": "catalog",
+      "parent": "library-index",
+      "status": "current",
+      "summary": "稳定ID、父级、状态、影片与迁移登记"
+    },
+    {
+      "id": "films",
+      "path": "films/index.md",
+      "title": "影片案例索引",
+      "kind": "index",
+      "parent": "library-index",
+      "status": "current",
+      "summary": "每片分析、技能、证据三联入口"
+    },
+    {
+      "id": "composition",
+      "path": "comic_drama_skills/film-reference-composition/SKILL.md",
+      "title": "多片参考组合",
+      "kind": "skill",
+      "parent": "films",
+      "status": "current",
+      "summary": "按功能组合来源并处理冲突"
+    },
+    {
+      "id": "techniques",
+      "path": "references/techniques.md",
+      "title": "技法总索引与选用",
+      "kind": "technique",
+      "parent": "methods",
+      "status": "current",
+      "summary": "检索技法、区分相近机制与组合方法"
+    },
+    {
+      "id": "methods",
+      "path": "references/index.md",
+      "title": "技法、制作与维护资料",
+      "kind": "index",
+      "parent": "library-index",
+      "status": "current",
+      "summary": "按用途集中查看技法、方法、模板、示例与维护"
+    },
+    {
+      "id": "research-workflow",
+      "path": "references/film-to-comic-drama-skill-workflow.md",
+      "title": "新电影研究与技能入库",
+      "kind": "method",
+      "parent": "methods",
+      "status": "current",
+      "summary": "从真实素材到报告、技法、技能和验收"
+    },
+    {
+      "id": "craft-matrix",
+      "path": "references/film-craft-analysis-matrix.md",
+      "title": "电影工艺分析矩阵",
+      "kind": "method",
+      "parent": "methods",
+      "status": "current",
+      "summary": "判断场面作用、证据层级与可迁移决定"
+    },
+    {
+      "id": "production",
+      "path": "references/comic-drama-production-pipeline.md",
+      "title": "原创漫剧生产流程",
+      "kind": "production",
+      "parent": "methods",
+      "status": "current",
+      "summary": "剧情、资产、分镜、试制、生成和后期交接"
+    },
+    {
+      "id": "template:analysis",
+      "path": "references/templates/film-analysis-template.md",
+      "title": "电影分析模板",
+      "kind": "template",
+      "parent": "methods",
+      "status": "current",
+      "summary": "记录剧情、工艺、证据覆盖和连续回看"
+    },
+    {
+      "id": "template:technique",
+      "path": "references/templates/technique-card-template.md",
+      "title": "技法卡模板",
+      "kind": "template",
+      "parent": "methods",
+      "status": "current",
+      "summary": "记录成立条件、转译、验收和失效边界"
+    },
+    {
+      "id": "template:skill",
+      "path": "references/templates/film-skill-template.md",
+      "title": "单片技能模板",
+      "kind": "template",
+      "parent": "methods",
+      "status": "current",
+      "summary": "待研究技能骨架，不预填电影事实"
+    },
+    {
+      "id": "template:project",
+      "path": "references/templates/comic-drama-project-template.md",
+      "title": "原创项目制作包模板",
+      "kind": "template",
+      "parent": "methods",
+      "status": "current",
+      "summary": "来源、剧本、资产、画格、生成与交付记录"
+    },
+    {
+      "id": "example:borrowed-wind",
+      "path": "references/production-example.md",
+      "title": "借来的风：完整场景制作示例",
+      "kind": "example",
+      "parent": "methods",
+      "status": "current",
+      "summary": "剧本到八格分镜、提示、拆层与验收；尚未实际生成"
+    },
+    {
+      "id": "structure",
+      "path": "references/library-structure.md",
+      "title": "目录、扩展与修复规范",
+      "kind": "maintenance",
+      "parent": "methods",
+      "status": "current",
+      "summary": "定义目录职责、登记、新片建档和修复闭环"
+    },
+    {
+      "id": "status",
+      "path": "references/research-status.md",
+      "title": "当前研究状态与补证任务",
+      "kind": "maintenance",
+      "parent": "methods",
+      "status": "current",
+      "summary": "固定入口跟踪证据缺口与验收条件"
+    },
+    {
+      "id": "environment",
+      "path": "references/environment-and-distribution.md",
+      "title": "环境、依赖与分发",
+      "kind": "maintenance",
+      "parent": "methods",
+      "status": "current",
+      "summary": "运行能力、安装、自检与完整目录分发"
+    },
+    {
+      "id": "review:2026-12-02-five-film",
+      "path": "references/reviews/2026-12-02-five-film-review.md",
+      "title": "2026-12-02五片检查记录",
+      "kind": "archive",
+      "parent": "methods",
+      "status": "archive",
+      "summary": "首次五片检查发现和当时验证结果"
+    },
+    {
+      "id": "review:2026-12-02-all-film-analysis",
+      "path": "references/reviews/2026-12-02-all-film-analysis-review.md",
+      "title": "2026-12-02八片分析报告复核",
+      "kind": "archive",
+      "parent": "methods",
+      "status": "archive",
+      "summary": "八篇电影分析报告的结构、证据边界、交叉引用和待补项复核"
+    },
+    {
+      "id": "tools",
+      "path": "scripts/index.md",
+      "title": "脚本工具目录",
+      "kind": "index",
+      "parent": "library-index",
+      "status": "current",
+      "summary": "工具说明、常用命令与源码"
+    },
+    {
+      "id": "tool:manage_library",
+      "path": "scripts/manage_library.py",
+      "title": "目录管理",
+      "kind": "tool",
+      "parent": "tools",
+      "status": "current",
+      "summary": "重建导航、全文检索、追踪迁移与待研究建档"
+    },
+    {
+      "id": "tool:validate_library",
+      "path": "scripts/validate_library.py",
+      "title": "完整校验",
+      "kind": "tool",
+      "parent": "tools",
+      "status": "current",
+      "summary": "链接/锚点、可达性、JSON、技法、cue和元数据"
+    },
+    {
+      "id": "tool:build_contact_sheets",
+      "path": "scripts/build_contact_sheets.py",
+      "title": "接触表工具",
+      "kind": "tool",
+      "parent": "tools",
+      "status": "current",
+      "summary": "全片或区间抽帧与持久定位索引"
+    },
+    {
+      "id": "tool:build_subtitle_anchors",
+      "path": "scripts/build_subtitle_anchors.py",
+      "title": "字幕校验与锚点",
+      "kind": "tool",
+      "parent": "tools",
+      "status": "current",
+      "summary": "保留cue编号，检查格式/片长并生成定位"
+    },
+    {
+      "id": "tool:analyze_film",
+      "path": "scripts/analyze_film.py",
+      "title": "场景变化与稀疏OCR",
+      "kind": "tool",
+      "parent": "tools",
+      "status": "current",
+      "summary": "算法候选和文字导航，不代替人工逐镜"
+    },
+    {
+      "id": "tool:check_environment",
+      "path": "scripts/check_environment.py",
+      "title": "环境自检",
+      "kind": "tool",
+      "parent": "tools",
+      "status": "current",
+      "summary": "检查Python、FFmpeg、图片及可选OCR"
+    },
+    {
+      "id": "tool:build_skill_package",
+      "path": "scripts/build_skill_package.py",
+      "title": "技能包构建",
+      "kind": "tool",
+      "parent": "tools",
+      "status": "current",
+      "summary": "复制可分发文件，排除本地环境和影片本体"
+    },
+    {
+      "id": "config:project",
+      "path": "pyproject.toml",
+      "title": "依赖声明",
+      "kind": "config",
+      "parent": "tools",
+      "status": "current",
+      "summary": "项目Python版本范围、依赖和既有下载源"
+    },
+    {
+      "id": "config:lock",
+      "path": "uv.lock",
+      "title": "依赖锁文件",
+      "kind": "config",
+      "parent": "tools",
+      "status": "current",
+      "summary": "可复现的依赖解析结果"
+    },
+    {
+      "id": "film:deep-rising-1998",
+      "path": "films/deep-rising-1998.md",
+      "title": "《极度深寒》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "问责与补救、资源权力、空间方向、幽默关系与原创差稿修复",
+      "film": "deep-rising-1998"
+    },
+    {
+      "id": "skill:deep-rising-1998",
+      "path": "comic_drama_skills/deep-rising-1998/SKILL.md",
+      "title": "《极度深寒》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "空间可读、群戏权力、资源瓶颈、安全承诺与威胁揭示",
+      "film": "deep-rising-1998"
+    },
+    {
+      "id": "evidence:deep-rising-1998",
+      "path": "films/assets/deep-rising-1998/index.md",
+      "title": "《极度深寒》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "实际文件清单与下级证据导航",
+      "film": "deep-rising-1998"
+    },
+    {
+      "id": "shots:deep-rising-1998",
+      "path": "films/assets/deep-rising-1998/detailed-shots/index.md",
+      "title": "《极度深寒》关键场次样本",
+      "kind": "evidence",
+      "parent": "evidence:deep-rising-1998",
+      "status": "partial",
+      "summary": "原始定位文档；不代表连续观片或声音核验",
+      "film": "deep-rising-1998"
+    },
+    {
+      "id": "subtitles:deep-rising-1998",
+      "path": "films/assets/deep-rising-1998/subtitle-dialogue-anchors.md",
+      "title": "《极度深寒》字幕时间锚点",
+      "kind": "evidence",
+      "parent": "evidence:deep-rising-1998",
+      "status": "partial",
+      "summary": "原始定位文档；不代表连续观片或声音核验",
+      "film": "deep-rising-1998"
+    },
+    {
+      "id": "film:deep-blue-sea-1999",
+      "path": "films/deep-blue-sea-1999.md",
+      "title": "《深海狂鲨》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "动员与落实、研究责任、物件/身体解题、边界与条件接力",
+      "film": "deep-blue-sea-1999"
+    },
+    {
+      "id": "skill:deep-blue-sea-1999",
+      "path": "comic_drama_skills/deep-blue-sea-1999/SKILL.md",
+      "title": "《深海狂鲨》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "边界/环境状态、伦理行动、群像专长与高潮条件接力",
+      "film": "deep-blue-sea-1999"
+    },
+    {
+      "id": "evidence:deep-blue-sea-1999",
+      "path": "films/assets/deep-blue-sea-1999/index.md",
+      "title": "《深海狂鲨》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "实际文件清单与下级证据导航",
+      "film": "deep-blue-sea-1999"
+    },
+    {
+      "id": "shots:deep-blue-sea-1999",
+      "path": "films/assets/deep-blue-sea-1999/detailed-shots/index.md",
+      "title": "《深海狂鲨》关键场次样本",
+      "kind": "evidence",
+      "parent": "evidence:deep-blue-sea-1999",
+      "status": "partial",
+      "summary": "原始定位文档；不代表连续观片或声音核验",
+      "film": "deep-blue-sea-1999"
+    },
+    {
+      "id": "subtitles:deep-blue-sea-1999",
+      "path": "films/assets/deep-blue-sea-1999/subtitle-dialogue-anchors.md",
+      "title": "《深海狂鲨》字幕时间锚点",
+      "kind": "evidence",
+      "parent": "evidence:deep-blue-sea-1999",
+      "status": "partial",
+      "summary": "原始定位文档；不代表连续观片或声音核验",
+      "film": "deep-blue-sea-1999"
+    },
+    {
+      "id": "film:gantz-2010",
+      "path": "films/gantz-2010.md",
+      "title": "《杀戮都市》（片源标注2010，日本公映2011）分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "解释权竞争、新人准备、能力边界、数值责任与行为成长",
+      "film": "gantz-2010"
+    },
+    {
+      "id": "skill:gantz-2010",
+      "path": "comic_drama_skills/gantz-2010/SKILL.md",
+      "title": "《杀戮都市》（片源标注2010，日本公映2011）漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "规则与资格、任务/日常价值、能力责任、行为成长与胜后缺口",
+      "film": "gantz-2010"
+    },
+    {
+      "id": "evidence:gantz-2010",
+      "path": "films/assets/gantz-2010/index.md",
+      "title": "《杀戮都市》（片源标注2010，日本公映2011）证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "实际文件清单与下级证据导航",
+      "film": "gantz-2010"
+    },
+    {
+      "id": "shots:gantz-2010",
+      "path": "films/assets/gantz-2010/detailed-shots/index.md",
+      "title": "《杀戮都市》（片源标注2010，日本公映2011）关键场次样本",
+      "kind": "evidence",
+      "parent": "evidence:gantz-2010",
+      "status": "partial",
+      "summary": "原始定位文档；不代表连续观片或声音核验",
+      "film": "gantz-2010"
+    },
+    {
+      "id": "subtitles:gantz-2010",
+      "path": "films/assets/gantz-2010/subtitle-dialogue-anchors.md",
+      "title": "《杀戮都市》（片源标注2010，日本公映2011）字幕时间锚点",
+      "kind": "evidence",
+      "parent": "evidence:gantz-2010",
+      "status": "partial",
+      "summary": "原始定位文档；不代表连续观片或声音核验",
+      "film": "gantz-2010"
+    },
+    {
+      "id": "film:gantz-perfect-answer-2011",
+      "path": "films/gantz-perfect-answer-2011.md",
+      "title": "《杀戮都市2》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "证言与身份验证、分笔资源、制度反用、终局代价与局部记忆物证",
+      "film": "gantz-perfect-answer-2011"
+    },
+    {
+      "id": "skill:gantz-perfect-answer-2011",
+      "path": "comic_drama_skills/gantz-perfect-answer-2011/SKILL.md",
+      "title": "《杀戮都市2》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "身份验证、分笔资源、奖励外部成本、关系物证与恢复/缺席",
+      "film": "gantz-perfect-answer-2011"
+    },
+    {
+      "id": "evidence:gantz-perfect-answer-2011",
+      "path": "films/assets/gantz-perfect-answer-2011/index.md",
+      "title": "《杀戮都市2》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "实际文件清单与下级证据导航",
+      "film": "gantz-perfect-answer-2011"
+    },
+    {
+      "id": "shots:gantz-perfect-answer-2011",
+      "path": "films/assets/gantz-perfect-answer-2011/detailed-shots/index.md",
+      "title": "《杀戮都市2》关键场次样本",
+      "kind": "evidence",
+      "parent": "evidence:gantz-perfect-answer-2011",
+      "status": "partial",
+      "summary": "原始定位文档；不代表连续观片或声音核验",
+      "film": "gantz-perfect-answer-2011"
+    },
+    {
+      "id": "subtitles:gantz-perfect-answer-2011",
+      "path": "films/assets/gantz-perfect-answer-2011/subtitle-dialogue-anchors.md",
+      "title": "《杀戮都市2》字幕时间锚点",
+      "kind": "evidence",
+      "parent": "evidence:gantz-perfect-answer-2011",
+      "status": "partial",
+      "summary": "原始定位文档；不代表连续观片或声音核验",
+      "film": "gantz-perfect-answer-2011"
+    },
+    {
+      "id": "film:gantz-o-2016",
+      "path": "films/gantz-o-2016.md",
+      "title": "《杀戮都市：O》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "旧方案失效、假说与分工、就位触发反馈、媒介所知与五笔结算",
+      "film": "gantz-o-2016"
+    },
+    {
+      "id": "skill:gantz-o-2016",
+      "path": "comic_drama_skills/gantz-o-2016/SKILL.md",
+      "title": "《杀戮都市：O》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "城市方向、升级失效、就位触发、媒介链、战术假说与暂返/退出",
+      "film": "gantz-o-2016"
+    },
+    {
+      "id": "evidence:gantz-o-2016",
+      "path": "films/assets/gantz-o-2016/index.md",
+      "title": "《杀戮都市：O》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "实际文件清单与下级证据导航",
+      "film": "gantz-o-2016"
+    },
+    {
+      "id": "shots:gantz-o-2016",
+      "path": "films/assets/gantz-o-2016/detailed-shots/index.md",
+      "title": "《杀戮都市：O》关键场次样本",
+      "kind": "evidence",
+      "parent": "evidence:gantz-o-2016",
+      "status": "partial",
+      "summary": "原始定位文档；不代表连续观片或声音核验",
+      "film": "gantz-o-2016"
+    },
+    {
+      "id": "subtitles:gantz-o-2016",
+      "path": "films/assets/gantz-o-2016/subtitle-dialogue-anchors.md",
+      "title": "《杀戮都市：O》字幕时间锚点",
+      "kind": "evidence",
+      "parent": "evidence:gantz-o-2016",
+      "status": "partial",
+      "summary": "原始定位文档；不代表连续观片或声音核验",
+      "film": "gantz-o-2016"
+    },
+    {
+      "id": "film:the-collector-2009",
+      "path": "films/the-collector-2009.md",
+      "title": "《夜魔》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "双重承诺、救助协商、箱中证言、折返与保护交接的场次推演",
+      "film": "the-collector-2009"
+    },
+    {
+      "id": "skill:the-collector-2009",
+      "path": "comic_drama_skills/the-collector-2009/SKILL.md",
+      "title": "《夜魔》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "目标冲突、折返、沟通条件和保护交接的原创转译",
+      "film": "the-collector-2009"
+    },
+    {
+      "id": "evidence:the-collector-2009",
+      "path": "films/assets/the-collector-2009/index.md",
+      "title": "《夜魔》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "归档实际得到的片源属性、字幕、静帧和回看记录",
+      "film": "the-collector-2009"
+    },
+    {
+      "id": "shots:the-collector-2009",
+      "path": "films/assets/the-collector-2009/detailed-shots/index.md",
+      "title": "夜魔关键段落样本",
+      "kind": "evidence-index",
+      "parent": "evidence:the-collector-2009",
+      "status": "partial",
+      "summary": "真实生成的定位材料；非连续观看或同步证明",
+      "film": "the-collector-2009"
+    },
+    {
+      "id": "subtitles:the-collector-2009",
+      "path": "films/assets/the-collector-2009/subtitle-dialogue-anchors.md",
+      "title": "夜魔字幕定位",
+      "kind": "evidence",
+      "parent": "evidence:the-collector-2009",
+      "status": "partial",
+      "summary": "真实生成的定位材料；非连续观看或同步证明",
+      "film": "the-collector-2009"
+    },
+    {
+      "id": "film:the-collection-2012",
+      "path": "films/the-collection-2012.md",
+      "title": "《藏品》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "医院威胁、改约后果、Elena主动线、目标冲突与主导权谈判",
+      "film": "the-collection-2012"
+    },
+    {
+      "id": "skill:the-collection-2012",
+      "path": "comic_drama_skills/the-collection-2012/SKILL.md",
+      "title": "《藏品》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "协作协议、目标冲突、目标人物行动和外援链的原创转译",
+      "film": "the-collection-2012"
+    },
+    {
+      "id": "evidence:the-collection-2012",
+      "path": "films/assets/the-collection-2012/index.md",
+      "title": "《藏品》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "归档实际得到的片源属性、字幕、静帧和回看记录",
+      "film": "the-collection-2012"
+    },
+    {
+      "id": "shots:the-collection-2012",
+      "path": "films/assets/the-collection-2012/detailed-shots/index.md",
+      "title": "藏品关键段落样本",
+      "kind": "evidence-index",
+      "parent": "evidence:the-collection-2012",
+      "status": "partial",
+      "summary": "实际采样/字幕定位；不作连续观看或同步证明",
+      "film": "the-collection-2012"
+    },
+    {
+      "id": "subtitles:the-collection-2012",
+      "path": "films/assets/the-collection-2012/subtitle-dialogue-anchors.md",
+      "title": "藏品字幕定位",
+      "kind": "evidence",
+      "parent": "evidence:the-collection-2012",
+      "status": "partial",
+      "summary": "实际采样/字幕定位；不作连续观看或同步证明",
+      "film": "the-collection-2012"
+    },
+    {
+      "id": "film:the-cave-2005",
+      "path": "films/the-cave-2005.md",
+      "title": "《魔窟》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "专业简报、退路重算、领队多维判断、反馈缺口与接手决定",
+      "film": "the-cave-2005"
+    },
+    {
+      "id": "skill:the-cave-2005",
+      "path": "comic_drama_skills/the-cave-2005/SKILL.md",
+      "title": "《魔窟》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "规则/资源、领队可信度、阶段确认和交接的原创转译",
+      "film": "the-cave-2005"
+    },
+    {
+      "id": "evidence:the-cave-2005",
+      "path": "films/assets/the-cave-2005/index.md",
+      "title": "《魔窟》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "归档实际得到的片源属性、字幕、静帧和回看记录",
+      "film": "the-cave-2005"
+    },
+    {
+      "id": "shots:the-cave-2005",
+      "path": "films/assets/the-cave-2005/detailed-shots/index.md",
+      "title": "魔窟关键段落样本",
+      "kind": "evidence-index",
+      "parent": "evidence:the-cave-2005",
+      "status": "partial",
+      "summary": "实际采样/字幕定位；视频与外置字幕时码必须分开",
+      "film": "the-cave-2005"
+    },
+    {
+      "id": "subtitles:the-cave-2005",
+      "path": "films/assets/the-cave-2005/subtitle-dialogue-anchors.md",
+      "title": "魔窟字幕定位",
+      "kind": "evidence",
+      "parent": "evidence:the-cave-2005",
+      "status": "partial",
+      "summary": "实际采样/字幕定位；视频与外置字幕时码必须分开",
+      "film": "the-cave-2005"
+    }
+  ],
+  "films": [
+    {
+      "slug": "deep-rising-1998",
+      "title": "《极度深寒》",
+      "year": 1998,
+      "genre": "封闭空间/生物惊悚",
+      "prefix": "DR",
+      "status": "partial",
+      "report": "films/deep-rising-1998.md",
+      "skill": "comic_drama_skills/deep-rising-1998/SKILL.md",
+      "evidence": "films/assets/deep-rising-1998/index.md",
+      "focus": "空间可读、群戏权力、资源瓶颈、安全承诺与威胁揭示"
+    },
+    {
+      "slug": "deep-blue-sea-1999",
+      "title": "《深海狂鲨》",
+      "year": 1999,
+      "genre": "设施危机/生物惊悚",
+      "prefix": "DBS",
+      "status": "partial",
+      "report": "films/deep-blue-sea-1999.md",
+      "skill": "comic_drama_skills/deep-blue-sea-1999/SKILL.md",
+      "evidence": "films/assets/deep-blue-sea-1999/index.md",
+      "focus": "边界/环境状态、伦理行动、群像专长与高潮条件接力"
+    },
+    {
+      "slug": "gantz-2010",
+      "title": "《杀戮都市》（片源标注2010，日本公映2011）",
+      "year": 2010,
+      "genre": "都市异变/真人任务动作",
+      "prefix": "GZ",
+      "status": "partial",
+      "report": "films/gantz-2010.md",
+      "skill": "comic_drama_skills/gantz-2010/SKILL.md",
+      "evidence": "films/assets/gantz-2010/index.md",
+      "focus": "规则与资格、任务/日常价值、能力责任、行为成长与胜后缺口"
+    },
+    {
+      "slug": "gantz-perfect-answer-2011",
+      "title": "《杀戮都市2》",
+      "year": 2011,
+      "genre": "身份/制度冲突/真人动作",
+      "prefix": "GPA",
+      "status": "partial",
+      "report": "films/gantz-perfect-answer-2011.md",
+      "skill": "comic_drama_skills/gantz-perfect-answer-2011/SKILL.md",
+      "evidence": "films/assets/gantz-perfect-answer-2011/index.md",
+      "focus": "身份验证、分笔资源、奖励外部成本、关系物证与恢复/缺席"
+    },
+    {
+      "slug": "gantz-o-2016",
+      "title": "《杀戮都市：O》",
+      "year": 2016,
+      "genre": "3DCG/城市动作/协作",
+      "prefix": "GO",
+      "status": "partial",
+      "report": "films/gantz-o-2016.md",
+      "skill": "comic_drama_skills/gantz-o-2016/SKILL.md",
+      "evidence": "films/assets/gantz-o-2016/index.md",
+      "focus": "城市方向、升级失效、就位触发、媒介链、战术假说与暂返/退出"
+    },
+    {
+      "slug": "the-collector-2009",
+      "title": "《夜魔》",
+      "year": 2009,
+      "genre": "入侵惊悚/封闭住宅",
+      "prefix": "TC",
+      "status": "partial",
+      "focus": "目标冲突、地点状态复核、折返选择、受限沟通、信息差与保护交接",
+      "report": "films/the-collector-2009.md",
+      "skill": "comic_drama_skills/the-collector-2009/SKILL.md",
+      "evidence": "films/assets/the-collector-2009/index.md"
+    },
+    {
+      "slug": "the-collection-2012",
+      "title": "《藏品》",
+      "year": 2012,
+      "genre": "救援/封闭设施惊悚",
+      "prefix": "TCL",
+      "status": "partial",
+      "focus": "协议边界、经验交接、目标人物行动、营救优先级与外援接通",
+      "report": "films/the-collection-2012.md",
+      "skill": "comic_drama_skills/the-collection-2012/SKILL.md",
+      "evidence": "films/assets/the-collection-2012/index.md"
+    },
+    {
+      "slug": "the-cave-2005",
+      "title": "《魔窟》",
+      "year": 2005,
+      "genre": "洞穴探险/生物惊悚",
+      "prefix": "CAV",
+      "status": "partial",
+      "focus": "探索规则、资源/退路、领队可信度、分组所知、决定交接与边界重释",
+      "report": "films/the-cave-2005.md",
+      "skill": "comic_drama_skills/the-cave-2005/SKILL.md",
+      "evidence": "films/assets/the-cave-2005/index.md"
+    }
+  ],
+  "migrations": [
+    {
+      "from": "references/five-film-production-guide.md",
+      "to": "references/techniques.md",
+      "reason": "选用与组合并入技法总索引；形态转换归生产流程，补证任务归当前状态"
+    },
+    {
+      "from": "references/original-scene-production-example.md",
+      "to": "references/production-example.md",
+      "reason": "原创演示迁入示例分区"
+    },
+    {
+      "from": "references/five-film-review-2026-12-02.md",
+      "to": "references/reviews/2026-12-02-five-film-review.md",
+      "reason": "带日期检查记录归档"
+    },
+    {
+      "from": "references/agent-skills-distribution.md",
+      "to": "references/environment-and-distribution.md",
+      "reason": "环境和分发统一归维护分区"
+    },
+    {
+      "from": "techniques/index.md",
+      "to": "references/techniques.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "examples/borrowed-wind.md",
+      "to": "references/production-example.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "maintenance/library-structure.md",
+      "to": "references/library-structure.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "maintenance/status.md",
+      "to": "references/research-status.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "maintenance/environment-and-distribution.md",
+      "to": "references/environment-and-distribution.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "maintenance/reviews/2026-12-02-five-film-review.md",
+      "to": "references/reviews/2026-12-02-five-film-review.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "templates/film-analysis-template.md",
+      "to": "references/templates/film-analysis-template.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "templates/technique-card-template.md",
+      "to": "references/templates/technique-card-template.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "templates/film-skill-template.md",
+      "to": "references/templates/film-skill-template.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "templates/comic-drama-project-template.md",
+      "to": "references/templates/comic-drama-project-template.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "comic_drama_skills/index.md",
+      "to": "films/index.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "films/assets/index.md",
+      "to": "films/index.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "templates/index.md",
+      "to": "references/index.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "examples/index.md",
+      "to": "references/index.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "maintenance/index.md",
+      "to": "references/index.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    },
+    {
+      "from": "maintenance/reviews/index.md",
+      "to": "references/index.md",
+      "reason": "精简重复目录与单文件索引，正文集中归入资料区或影片入口"
+    }
+  ],
+  "id_aliases": {
+    "skills": "films",
+    "evidence": "films",
+    "templates": "methods",
+    "examples": "methods",
+    "maintenance": "methods",
+    "reviews": "methods"
+  }
+}

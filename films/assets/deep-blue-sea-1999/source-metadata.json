@@ -1,0 +1,18 @@
+{
+  "file_name": "深海狂鲨BD中英双字1024高清.mkv",
+  "file_size_bytes": 1879628900,
+  "duration_seconds": 6300.35,
+  "video_codec": "h264",
+  "width": 1024,
+  "height": 576,
+  "frame_rate_fps": 23.98,
+  "display_aspect_ratio": "16:9",
+  "audio_tracks": [
+    {"language": "eng", "codec": "ac3", "channels": "5.1(side)", "sample_rate_hz": 48000}
+  ],
+  "external_subtitle_file": "[深海狂鲨].Deep.Blue.Sea.1999.BluRay.720p.DTS.x264-CHD.CHS.srt",
+  "visible_burned_subtitles": true,
+  "sample_interval_seconds": 5.0,
+  "segment_start_seconds": 0,
+  "segment_end_seconds": 6300.35
+}

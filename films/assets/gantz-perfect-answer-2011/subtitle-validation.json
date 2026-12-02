@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "video_file": "[电影天堂www.dytt89.com]杀戮都市2-2011_蓝光日语中字.mp4",
+  "video_duration_seconds": 8511.81,
+  "video_duration_source": "ffmpeg",
+  "subtitle_source_file": "[zmk.pw]Gantz.II.Perfect.Answer.2011.BluRay.1080p.DTS.x264-CHD.Chs.srt",
+  "subtitle_file": "[zmk.pw]Gantz.II.Perfect.Answer.2011.BluRay.1080p.DTS.x264-CHD.Chs.srt",
+  "encoding": "gb18030",
+  "cue_count": 956,
+  "first_cue_seconds": 28.501,
+  "last_cue_end_seconds": 8176.004,
+  "synchronization": {
+    "status": "unverified",
+    "offset_seconds": null
+  },
+  "timing_warnings": [],
+  "uncovered_video_lead_in_seconds": 28.501,
+  "uncovered_video_end_seconds": 335.806,
+  "output_files": [
+    "subtitle-cue-times.json",
+    "subtitle-dialogue-anchors.md"
+  ]
+}

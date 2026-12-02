@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "video_file": "深海狂鲨BD中英双字1024高清.mkv",
+  "video_duration_seconds": 6300.35,
+  "video_duration_source": "archived source-metadata.json",
+  "subtitle_source_file": "[深海狂鲨].Deep.Blue.Sea.1999.BluRay.720p.DTS.x264-CHD.CHS.srt",
+  "subtitle_file": "[深海狂鲨].Deep.Blue.Sea.1999.BluRay.720p.DTS.x264-CHD.CHS.srt",
+  "encoding": "gb18030",
+  "cue_count": 765,
+  "first_cue_seconds": 81.994,
+  "last_cue_end_seconds": 5879.215,
+  "synchronization": {
+    "status": "unverified",
+    "offset_seconds": null
+  },
+  "timing_warnings": [],
+  "uncovered_video_lead_in_seconds": 81.994,
+  "uncovered_video_end_seconds": 421.135,
+  "output_files": [
+    "subtitle-cue-times.json",
+    "subtitle-dialogue-anchors.md"
+  ]
+}

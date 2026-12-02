@@ -1,0 +1,11 @@
+{
+  "source_file": "杀戮都市：O.720p.BD中字[www.66e.cc].mp4",
+  "scene_threshold": 0.35,
+  "shot_change_count": 243,
+  "subtitle_sample_interval_seconds": 10,
+  "subtitle_observation_count": 0,
+  "ocr_skipped": true,
+  "outputs": [
+    "shot-change-index.json"
+  ]
+}

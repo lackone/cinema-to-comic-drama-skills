@@ -1,0 +1,387 @@
+[
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 1005.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 1006.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 1007.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 1008.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 1009.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 1010.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 1011.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 1012.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 1013.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 1014.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 1015.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 1016.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 1017.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 1018.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 1019.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 1020.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 1021.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 1022.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 1023.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 1024.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 1025.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 1026.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 1027.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 1028.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-01.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 1029.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 1030.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 1031.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 1032.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 1033.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 1034.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 1035.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 1036.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 1037.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 1038.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 1039.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 1040.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 1041.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 1042.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 1043.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 1044.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 1045.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 1046.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 1047.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 1048.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 1049.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 1050.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 1051.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 1052.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 1053.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-02.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 1054.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-03.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 1055.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-03.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 1056.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-03.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 1057.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-03.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 1058.0
+  },
+  {
+    "sheet": "depth-hospital-boundary-contact-sheet-03.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 1059.0
+  }
+]

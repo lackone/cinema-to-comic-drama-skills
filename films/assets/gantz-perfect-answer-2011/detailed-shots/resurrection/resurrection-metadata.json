@@ -1,0 +1,15 @@
+{
+  "file_name": "[电影天堂www.dytt89.com]杀戮都市2-2011_蓝光日语中字.mp4",
+  "file_size_bytes": 2386135001,
+  "duration_seconds": 8511.81,
+  "video_codec": "h264",
+  "width": 1920,
+  "height": 1080,
+  "frame_rate_fps": 23.98,
+  "tracks_excerpt": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '[电影天堂www.dytt89.com]杀戮都市2-2011_蓝光日语中字.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 1\n    compatible_brands: isomavc1\n    creation_time   : 2022-11-15T18:54:49.000000Z\n  Duration: 02:21:51.81, start: 0.000000, bitrate: 2242 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 2047 kb/s, 23.98 fps, 23.98 tbr, 10000k tbn, start 0.083417 (default)\n    Metadata:\n      creation_time   : 2022-11-15T18:54:49.000000Z\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 191 kb/s (default)\n    Metadata:\n      creation_time   : 2022-11-15T18:55:00.000000Z\n      handler_name    : GPAC ISO Audio Handler\n",
+  "sample_interval_seconds": 1.0,
+  "segment_start_seconds": 4080.0,
+  "segment_end_seconds": 4110.0,
+  "samples_per_sheet": 25,
+  "sheet_columns": 5
+}

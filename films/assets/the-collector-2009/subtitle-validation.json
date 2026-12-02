@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "video_file": "[电影天堂www.dygod.org]夜魔BD中字.rmvb",
+  "video_duration_seconds": 5400.03,
+  "video_duration_source": "ffmpeg",
+  "subtitle_source_file": "[zmk.pw]The.Collector.2009.chs.srt",
+  "subtitle_file": "[zmk.pw]The.Collector.2009.chs.srt",
+  "encoding": "gb18030",
+  "cue_count": 416,
+  "first_cue_seconds": 81.6,
+  "last_cue_end_seconds": 5389.29,
+  "synchronization": {
+    "status": "unverified",
+    "offset_seconds": null
+  },
+  "timing_warnings": [],
+  "uncovered_video_lead_in_seconds": 81.6,
+  "uncovered_video_end_seconds": 10.74,
+  "output_files": [
+    "subtitle-cue-times.json",
+    "subtitle-dialogue-anchors.md"
+  ]
+}

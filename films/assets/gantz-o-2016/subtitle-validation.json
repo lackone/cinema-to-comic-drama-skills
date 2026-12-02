@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "video_file": "杀戮都市：O.720p.BD中字[www.66e.cc].mp4",
+  "video_duration_seconds": 5712.94,
+  "video_duration_source": "ffmpeg",
+  "subtitle_source_file": "Gantz.O.2016.1080p.BluRay.x264.DTS-WiKi_track4_chi.srt",
+  "subtitle_file": "Gantz.O.2016.1080p.BluRay.x264.DTS-WiKi_track4_chi.srt",
+  "encoding": "utf-8-sig",
+  "cue_count": 729,
+  "first_cue_seconds": 22.04,
+  "last_cue_end_seconds": 5711.657,
+  "synchronization": {
+    "status": "unverified",
+    "offset_seconds": null
+  },
+  "timing_warnings": [],
+  "uncovered_video_lead_in_seconds": 22.04,
+  "uncovered_video_end_seconds": 1.283,
+  "output_files": [
+    "subtitle-cue-times.json",
+    "subtitle-dialogue-anchors.md"
+  ]
+}

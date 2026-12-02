@@ -1,0 +1,48 @@
+# Python bytecode and test/tool caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and distribution artifacts
+build/
+dist/
+*.egg-info/
+wheels/
+skill-dist/
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+
+# Editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Full source movies belong outside the evidence library
+/films/assets/**/*.mp4
+/films/assets/**/*.mkv
+/films/assets/**/*.mov
+/films/assets/**/*.avi
+/films/assets/**/*.m4v
+/films/assets/**/*.wmv
+/films/assets/**/*.webm
+/films/assets/**/*.rmvb
+/films/assets/**/*.flv
+/films/assets/**/*.mpg
+/films/assets/**/*.mpeg

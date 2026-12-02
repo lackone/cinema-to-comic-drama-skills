@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "video_file": "[电影天堂www.dygod.org]魔窟BD中英双字.rmvb",
+  "subtitle_file": "[zmk.pw]The Cave 2005 DVD-Rip.x264.Chs.srt",
+  "method": "Manual comparison of visible burned-in captions in minute samples with the supplied SRT text; no audio listening.",
+  "synchronization_status": "unverified",
+  "offset_seconds": null,
+  "observations": [
+    {
+      "video_sample_seconds": 780,
+      "video_evidence": "overview-01.jpg",
+      "burned_in_caption_fragment": "久仰大名",
+      "srt_cue_number": 96,
+      "srt_start_seconds": 758.789,
+      "srt_end_seconds": 760.302,
+      "srt_lines": [
+        "久仰大名"
+      ],
+      "precision": "sample inside displayed caption, not measured speech onset"
+    },
+    {
+      "video_sample_seconds": 1320,
+      "video_evidence": "overview-01.jpg",
+      "burned_in_caption_fragment": "我把数据传给你看吧",
+      "srt_cue_number": 236,
+      "srt_start_seconds": 1275.132,
+      "srt_end_seconds": 1278.681,
+      "srt_lines": [
+        "我把数据传给你看吧，好好激动一下"
+      ],
+      "precision": "sample inside displayed caption, not measured speech onset"
+    },
+    {
+      "video_sample_seconds": 2280,
+      "video_evidence": "overview-01.jpg",
+      "burned_in_caption_fragment": "有点像两栖动物的组织",
+      "srt_cue_number": 406,
+      "srt_start_seconds": 2196.054,
+      "srt_end_seconds": 2198.727,
+      "srt_lines": [
+        "有点像两栖动物的组织"
+      ],
+      "precision": "sample inside displayed caption, not measured speech onset"
+    },
+    {
+      "video_sample_seconds": 3960,
+      "video_evidence": "overview-02.jpg",
+      "burned_in_caption_fragment": "它致使母体变异",
+      "srt_cue_number": 644,
+      "srt_start_seconds": 3809.093,
+      "srt_end_seconds": 3813.53,
+      "srt_lines": [
+        "它致使母体变异，使两者都能在这种环境下生存"
+      ],
+      "precision": "sample inside displayed caption, not measured speech onset"
+    }
+  ],
+  "conclusion": "Sampled caption intervals show increasing temporal mismatch. A constant offset is insufficient for these observations; version/speed/edit differences require further validation. No SRT timing was changed."
+}

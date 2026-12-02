@@ -1,0 +1,562 @@
+[
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 3690.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 3691.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 3692.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 3693.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 3694.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 3695.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 3696.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 3697.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 3698.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 3699.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 3700.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 3701.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 3702.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 3703.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 3704.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 3705.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 3706.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 3707.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 3708.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 3709.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 3710.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 3711.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 3712.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 3713.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-01.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 3714.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 3715.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 3716.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 3717.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 3718.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 3719.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 3720.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 3721.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 3722.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 3723.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 3724.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 3725.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 3726.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 3727.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 3728.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 3729.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 3730.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 3731.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 3732.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 3733.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 3734.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 3735.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 3736.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 3737.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 3738.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-02.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 3739.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 3740.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 3741.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 3742.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 3743.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 3744.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 3745.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 3746.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 3747.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 3748.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 3749.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 3750.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 3751.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 3752.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 3753.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 3754.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 3755.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 3756.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 3757.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 3758.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 3759.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 3760.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 3761.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 3762.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 3763.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-03.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 3764.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-04.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 3765.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-04.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 3766.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-04.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 3767.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-04.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 3768.0
+  },
+  {
+    "sheet": "return-choice-contact-sheet-04.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 3769.0
+  }
+]

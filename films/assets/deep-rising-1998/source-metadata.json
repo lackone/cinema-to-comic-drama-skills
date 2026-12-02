@@ -1,0 +1,18 @@
+{
+  "file_name": "极度深寒.1080p.国英双语.BD中英双字.mp4",
+  "file_size_bytes": 2304358155,
+  "duration_seconds": 6370.91,
+  "video_codec": "h264",
+  "width": 1920,
+  "height": 1076,
+  "frame_rate_fps": 23.98,
+  "display_aspect_ratio": "480:269",
+  "audio_tracks": [
+    {"language": "eng", "codec": "aac", "channels": "stereo", "sample_rate_hz": 48000},
+    {"language": "zho", "codec": "aac", "channels": "stereo", "sample_rate_hz": 48000}
+  ],
+  "visible_burned_subtitles": true,
+  "sample_interval_seconds": 5.0,
+  "segment_start_seconds": 0,
+  "segment_end_seconds": 6370.91
+}

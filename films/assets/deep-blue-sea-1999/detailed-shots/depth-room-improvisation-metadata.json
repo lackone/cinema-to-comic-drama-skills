@@ -1,0 +1,15 @@
+{
+  "file_name": "深海狂鲨BD中英双字1024高清.mkv",
+  "file_size_bytes": 1879628900,
+  "duration_seconds": 6300.35,
+  "video_codec": "h264",
+  "width": 1024,
+  "height": 576,
+  "frame_rate_fps": 23.98,
+  "tracks_excerpt": "Input #0, matroska,webm, from '深海狂鲨BD中英双字1024高清.mkv':\n  Metadata:\n    encoder         : libebml v0.7.7 + libmatroska v0.8.1\n    creation_time   : 2010-10-02T17:21:27.000000Z\n  Duration: 01:45:00.35, start: 0.000000, bitrate: 2386 kb/s\n  Stream #0:0(eng): Video: h264 (Main), yuv420p(progressive), 1024x576, SAR 1:1 DAR 16:9, 23.98 fps, 23.98 tbr, 1k tbn (default)\n  Stream #0:1(eng): Audio: ac3, 48000 Hz, 5.1(side), fltp, 384 kb/s (default)\n",
+  "sample_interval_seconds": 1.0,
+  "segment_start_seconds": 4795.0,
+  "segment_end_seconds": 4995.0,
+  "samples_per_sheet": 25,
+  "sheet_columns": 5
+}

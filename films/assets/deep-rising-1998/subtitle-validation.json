@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "video_file": "极度深寒.1080p.国英双语.BD中英双字.mp4",
+  "video_duration_seconds": 6370.91,
+  "video_duration_source": "archived source-metadata.json",
+  "subtitle_source_file": "Deep.Rising.1998.1080p.BluRay.x265.10bit.Tigole.ChsEng.srt",
+  "subtitle_file": "Deep.Rising.1998.1080p.BluRay.x265.10bit.Tigole.ChsEng.srt",
+  "encoding": "utf-8-sig",
+  "cue_count": 1006,
+  "first_cue_seconds": 14.82,
+  "last_cue_end_seconds": 5909.89,
+  "synchronization": {
+    "status": "unverified",
+    "offset_seconds": null
+  },
+  "timing_warnings": [
+    "cue 497 (sequence 497) overlaps the preceding cue (2584.030 > 2584.000)"
+  ],
+  "uncovered_video_lead_in_seconds": 14.82,
+  "uncovered_video_end_seconds": 461.02,
+  "output_files": [
+    "subtitle-cue-times.json",
+    "subtitle-dialogue-anchors.md"
+  ]
+}

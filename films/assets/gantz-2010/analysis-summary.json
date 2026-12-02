@@ -1,0 +1,11 @@
+{
+  "source_file": "[电影天堂www.dytt89.com]杀戮都市-2010_蓝光日语中字.mp4",
+  "scene_threshold": 0.35,
+  "shot_change_count": 629,
+  "subtitle_sample_interval_seconds": 10,
+  "subtitle_observation_count": 0,
+  "ocr_skipped": true,
+  "outputs": [
+    "shot-change-index.json"
+  ]
+}

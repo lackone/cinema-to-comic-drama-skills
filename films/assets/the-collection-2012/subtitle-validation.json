@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "video_file": "[电影天堂-www.dy2018.net].藏品.1024x576.BD中文字幕.rmvb",
+  "video_duration_seconds": 4898.55,
+  "video_duration_source": "ffmpeg",
+  "subtitle_source_file": "[zmk.pw]The.Collection.2012.720p.BluRay.DTS.x264-EbP.CHS.srt",
+  "subtitle_file": "[zmk.pw]The.Collection.2012.720p.BluRay.DTS.x264-EbP.CHS.srt",
+  "encoding": "gb18030",
+  "cue_count": 662,
+  "first_cue_seconds": 0.0,
+  "last_cue_end_seconds": 4544.58,
+  "synchronization": {
+    "status": "unverified",
+    "offset_seconds": null
+  },
+  "timing_warnings": [
+    "cue 4 (sequence 4) starts before the preceding cue in source order"
+  ],
+  "uncovered_video_lead_in_seconds": 0,
+  "uncovered_video_end_seconds": 353.97,
+  "output_files": [
+    "subtitle-cue-times.json",
+    "subtitle-dialogue-anchors.md"
+  ]
+}

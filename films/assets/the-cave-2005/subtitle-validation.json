@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "video_file": "[电影天堂www.dygod.org]魔窟BD中英双字.rmvb",
+  "video_duration_seconds": 5829.14,
+  "video_duration_source": "ffmpeg",
+  "subtitle_source_file": "[zmk.pw]The Cave 2005 DVD-Rip.x264.Chs.srt",
+  "subtitle_file": "[zmk.pw]The Cave 2005 DVD-Rip.x264.Chs.srt",
+  "encoding": "gb18030",
+  "cue_count": 818,
+  "first_cue_seconds": 0.0,
+  "last_cue_end_seconds": 5353.171,
+  "synchronization": {
+    "status": "unverified",
+    "offset_seconds": null
+  },
+  "timing_warnings": [
+    "cue 42 (sequence 42) ends at or before its start (469.056–463.012)"
+  ],
+  "uncovered_video_lead_in_seconds": 0,
+  "uncovered_video_end_seconds": 475.969,
+  "output_files": [
+    "subtitle-cue-times.json",
+    "subtitle-dialogue-anchors.md"
+  ]
+}
