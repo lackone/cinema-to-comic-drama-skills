@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 import re
 import shutil
@@ -113,7 +114,12 @@ def main() -> int:
     source = args.video.expanduser().resolve()
     if not source.is_file():
         parser.error(f"video does not exist: {source}")
-    if args.ocr_interval <= 0 or not 0 < args.scene_threshold < 1:
+    if (
+        not math.isfinite(args.ocr_interval)
+        or not math.isfinite(args.scene_threshold)
+        or args.ocr_interval <= 0
+        or not 0 < args.scene_threshold < 1
+    ):
         parser.error("--ocr-interval must be positive and --scene-threshold must be between 0 and 1")
     destination = args.output_dir.expanduser().resolve()
     destination.mkdir(parents=True, exist_ok=True)

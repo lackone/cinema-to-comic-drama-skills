@@ -207,14 +207,17 @@ class CatalogTests(unittest.TestCase):
             )
             (root / film['skill']).write_text(
                 '---\nname: compact-2026\ndescription: Synthetic skill\n---\n\n'
-                '# Skill\n\nXY-01\n\n'
+                '# Skill\n\nXY-01\n\n## 按制作阶段调用本片技法\n\n'
                 '| 阶段码 | 制作环节 | 阶段覆盖状态 |\n| --- | --- | --- |\n'
                 + phase_map + '\n',
                 encoding='utf-8',
             )
             (root / film['evidence']).with_name('source-metadata.json').write_text('{}\n', encoding='utf-8')
             techniques = root / 'references/techniques.md'
-            techniques.write_text('# Techniques\n\n| XY-01 | [Film](../films/compact-2026.md) |\n', encoding='utf-8')
+            techniques.write_text(
+                '# Techniques\n\n| XY-01 `#story` `#space` | [Film](../films/compact-2026.md) |\n',
+                encoding='utf-8',
+            )
             catalog = library.read_catalog(root)
             catalog['films'][0]['status'] = 'partial'
             catalog['documents'].append(dict(id='techniques', path='references/techniques.md', title='Techniques',

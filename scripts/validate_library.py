@@ -24,8 +24,9 @@ RETIRED_NAMING = re.compile(r"(?:manhua[-_]skills|film-to-manhua)", re.IGNORECAS
 EXPECTED_ROOT_SKILL_NAME = "cinema-to-comic-drama-skills"
 TECHNIQUE_ID = re.compile(r"\b[A-Z][A-Z0-9]{1,9}-\d{2}\b")
 FILM_PHASE_ROW = re.compile(
-    r"(?m)^\|\s*`(P[1-7])`\s*\|\s*[^|]+\|\s*([^|]+)\|"
+    r"^\|\s*`(P[1-7])`\s*\|\s*[^|]+\|\s*([^|]+)\|"
 )
+FILM_PHASE_SECTION = "按制作阶段调用本片技法"
 REQUIRED_FILM_PHASES = frozenset(f"P{number}" for number in range(1, 8))
 FILM_PHASE_COVERAGE_STATES = frozenset(
     {"可直接指导", "功能参考", "待补证", "项目自定"}
@@ -105,6 +106,36 @@ def technique_definitions(text: str) -> list[str]:
     return [card["id"] for card in technique_cards(text)]
 
 
+def film_phase_rows(text: str) -> list[tuple[str, str]]:
+    """Read production phase rows only from the authored phase table, not examples."""
+    rows: list[tuple[str, str]] = []
+    in_section = False
+    fence: tuple[str, int] | None = None
+    for line in text.splitlines():
+        marker = re.match(r"^\s*(`{3,}|~{3,})", line)
+        if marker:
+            value = marker.group(1)
+            if fence is None:
+                fence = (value[0], len(value))
+            elif value[0] == fence[0] and len(value) >= fence[1]:
+                fence = None
+            continue
+        if fence is not None:
+            continue
+        heading = re.match(r"^(#{1,6})\s+(.+?)\s*#*\s*$", line)
+        if heading:
+            level, title = len(heading.group(1)), heading.group(2).strip()
+            if in_section and level <= 2:
+                break
+            in_section = level == 2 and title == FILM_PHASE_SECTION
+            continue
+        if in_section:
+            match = FILM_PHASE_ROW.match(line)
+            if match:
+                rows.append((match.group(1), match.group(2).strip()))
+    return rows
+
+
 def validate_technique_coverage(root: Path) -> list[str]:
     """Keep the case, per-film skill, and two technique registries in agreement."""
     issues: list[str] = []
@@ -133,7 +164,7 @@ def validate_technique_coverage(root: Path) -> list[str]:
         else:
             skill_text = skill.read_text(encoding="utf-8-sig")
             skill_ids = technique_references(skill_text)
-            phase_rows = FILM_PHASE_ROW.findall(skill_text)
+            phase_rows = film_phase_rows(skill_text)
             phase_codes = [code for code, _ in phase_rows]
             missing_phases = sorted(REQUIRED_FILM_PHASES - set(phase_codes))
             duplicate_phases = sorted(
@@ -178,10 +209,22 @@ def validate_technique_coverage(root: Path) -> list[str]:
             target = Path(os.path.relpath(destination, registry.parent)).as_posix()
             registry_text = registry.read_text(encoding="utf-8-sig") if registry.is_file() else ""
             registered: set[str] = set()
-            for row in registry_text.splitlines():
+            for line_number, row in enumerate(registry_text.splitlines(), 1):
                 if row.startswith("|") and f"]({target})" in row:
-                    row_ids = technique_references(row.split("|", 2)[1] if first_cell_only else row)
-                    registered.update(card for card in row_ids if card.rsplit("-", 1)[0] in prefixes)
+                    first_cell = row.split("|", 2)[1]
+                    row_ids = technique_references(first_cell if first_cell_only else row)
+                    matching_ids = {
+                        card for card in row_ids if card.rsplit("-", 1)[0] in prefixes
+                    }
+                    if first_cell_only and matching_ids:
+                        tags = set(re.findall(r"#[^`\s|]+", first_cell))
+                        if len(tags) < 2:
+                            issues.append(
+                                f"{registry.relative_to(root).as_posix()}:{line_number}: "
+                                f"{report.stem} technique index row requires at least two "
+                                f"unique search tags; {sorted(matching_ids)} has {len(tags)}"
+                            )
+                    registered.update(matching_ids)
             missing, extra = expected - registered, registered - expected
             if missing or extra:
                 issues.append(

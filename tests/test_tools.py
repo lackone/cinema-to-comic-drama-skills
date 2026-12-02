@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 import analyze_film
+import build_contact_sheets
 import build_skill_package
 import build_subtitle_anchors
 import validate_library
@@ -240,6 +241,37 @@ class PackagingTests(unittest.TestCase):
 
 
 class ValidationTests(unittest.TestCase):
+    def test_contact_sheet_rejects_non_finite_time_options(self):
+        for option, value in (
+            ("--interval", "nan"),
+            ("--start-seconds", "inf"),
+            ("--end-seconds", "nan"),
+        ):
+            with self.subTest(option=option, value=value), tempfile.TemporaryDirectory() as directory:
+                root = Path(directory)
+                source = root / "input.mkv"
+                source.write_bytes(b"placeholder")
+                with patch(
+                    "sys.argv",
+                    ["build_contact_sheets.py", str(source), str(root / "out"), option, value],
+                ):
+                    with self.assertRaises(SystemExit) as raised:
+                        build_contact_sheets.main()
+                self.assertEqual(raised.exception.code, 2)
+
+    def test_film_analysis_rejects_non_finite_ocr_interval(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            source = root / "input.mkv"
+            source.write_bytes(b"placeholder")
+            with patch(
+                "sys.argv",
+                ["analyze_film.py", str(source), str(root / "out"), "--ocr-interval", "nan"],
+            ):
+                with self.assertRaises(SystemExit) as raised:
+                    analyze_film.main()
+            self.assertEqual(raised.exception.code, 2)
+
     def make_technique_library(self, root: Path, registry_end: int = 10) -> Path:
         documents = {
             "films/sample-2026.md": "# Sample\n\n## 技法卡\n" + "\n".join(
@@ -249,6 +281,7 @@ class ValidationTests(unittest.TestCase):
             "films/index.md": "[Film](sample-2026.md)\n",
             "comic_drama_skills/sample-2026/SKILL.md": (
                 "XY-01–XY-10\n\n"
+                "## 按制作阶段调用本片技法\n\n"
                 "| 阶段码 | 制作环节 | 阶段覆盖状态 |\n| --- | --- | --- |\n"
                 + "\n".join(
                     f"| `P{number}` | Stage {number} | 功能参考 |" for number in range(1, 8)
@@ -259,7 +292,7 @@ class ValidationTests(unittest.TestCase):
                 f"| XY-01–XY-{registry_end:02d} | [Skill](sample-2026/SKILL.md) |\n"
             ),
             "techniques/index.md": "\n".join(
-                f"| `XY-{number:02d}` | [Film](../films/sample-2026.md) |"
+                f"| `XY-{number:02d}` `#story` `#space` | [Film](../films/sample-2026.md) |"
                 for number in range(1, 11)
             ),
         }
@@ -275,8 +308,21 @@ class ValidationTests(unittest.TestCase):
             self.make_technique_library(root)
             # One film can support another family's technique without owning it.
             with (root / "techniques/index.md").open("a", encoding="utf-8") as stream:
-                stream.write("\n| AB-01 | [Also supported by this film](../films/sample-2026.md) |\n")
+                stream.write("\n| AB-01 `#story` `#space` | [Also supported by this film](../films/sample-2026.md) |\n")
             self.assertEqual(validate_library.validate_technique_coverage(root), [])
+
+    def test_technique_index_requires_two_search_tags(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.make_technique_library(root)
+            index = root / "techniques/index.md"
+            content = index.read_text(encoding="utf-8").replace("`#space`", "", 1)
+            index.write_text(content, encoding="utf-8")
+            issues = validate_library.validate_technique_coverage(root)
+            self.assertTrue(any(
+                "requires at least two unique search tags" in issue and "XY-01" in issue
+                for issue in issues
+            ))
 
     def test_shortened_index_range_does_not_hide_unregistered_cards(self):
         with tempfile.TemporaryDirectory() as directory:
@@ -318,6 +364,24 @@ class ValidationTests(unittest.TestCase):
             skill.write_text(content, encoding="utf-8")
             issues = validate_library.validate_technique_coverage(root)
             self.assertTrue(any("invalid production phase coverage states" in issue and "P3" in issue
+                                for issue in issues))
+
+    def test_phase_rows_in_fenced_examples_do_not_satisfy_mapping(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.make_technique_library(root)
+            skill = root / "comic_drama_skills/sample-2026/SKILL.md"
+            phase_rows = "\n".join(
+                f"| `P{number}` | Stage {number} | 功能参考 |" for number in range(1, 8)
+            )
+            skill.write_text(
+                "XY-01–XY-10\n\n## 按制作阶段调用本片技法\n\n"
+                "```markdown\n| 阶段码 | 制作环节 | 阶段覆盖状态 |\n| --- | --- | --- |\n"
+                + phase_rows + "\n```\n",
+                encoding="utf-8",
+            )
+            issues = validate_library.validate_technique_coverage(root)
+            self.assertTrue(any("missing production phase mapping rows" in issue and "P1" in issue
                                 for issue in issues))
 
     def test_compact_cards_do_not_count_cross_references_as_definitions(self):

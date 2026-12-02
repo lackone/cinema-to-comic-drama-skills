@@ -71,18 +71,23 @@ def main() -> int:
     parser.add_argument("--end-seconds", type=float, help="exclusive last film-relative timestamp to analyse")
     parser.add_argument("--prefix", default="contact-sheet", help="prefix for segment-specific evidence files")
     args = parser.parse_args()
+    source = args.video.expanduser().resolve()
+    if not source.is_file():
+        parser.error(f"input file does not exist: {source}")
+    numeric_values = [args.interval, args.start_seconds]
+    if args.end_seconds is not None:
+        numeric_values.append(args.end_seconds)
+    if not all(math.isfinite(value) for value in numeric_values):
+        parser.error("--interval, --start-seconds and --end-seconds must be finite numbers")
+    if args.interval <= 0 or args.per_sheet <= 0 or args.start_seconds < 0:
+        parser.error("--interval and --per-sheet must be positive; --start-seconds cannot be negative")
+
     try:
         from PIL import Image, ImageDraw, ImageFont
     except ImportError as exc:
         raise SystemExit(
             "This script requires Pillow. Install it with `python -m pip install Pillow`."
         ) from exc
-
-    source = args.video.expanduser().resolve()
-    if not source.is_file():
-        parser.error(f"input file does not exist: {source}")
-    if args.interval <= 0 or args.per_sheet <= 0 or args.start_seconds < 0:
-        parser.error("--interval and --per-sheet must be positive; --start-seconds cannot be negative")
 
     ffmpeg = bundled_ffmpeg()
     duration, metadata = capture_metadata(ffmpeg, source)
