@@ -1,0 +1,126 @@
+{
+  "research_date": "2026-12-03",
+  "source": "追逐星星的孩子.1080p.国粤日三语.BD中字[66影视www.66Ys.Co].mp4",
+  "subtitle_review": {
+    "file": "[zmk.pw]Children.Who.Chase.Lost.Voices.from.Deep.Below.2011.chs.srt",
+    "encoding": "gb18030",
+    "cue_count": 1151,
+    "coverage": "all 1151 cues read in source order during 2026-12-03 deepening; previous anchor-only coverage retained as history",
+    "synchronization_verified": false
+  },
+  "overview": {
+    "selected_interval_seconds": 30,
+    "viewed_pages": [
+      "overview/overview-01.jpg",
+      "overview/overview-02.jpg",
+      "overview/overview-03.jpg",
+      "overview/overview-04.jpg",
+      "overview/overview-05.jpg",
+      "overview/overview-06.jpg",
+      "overview/overview-07.jpg"
+    ],
+    "viewed_sample_count": 232,
+    "full_five_second_navigation_viewed": false,
+    "continuous_video_viewing": false
+  },
+  "detail": {
+    "generated_window_count": 9,
+    "generated_sample_count": 420,
+    "viewed_pages": [
+      "detailed-shots/contact-radio-contact-sheet-01.jpg",
+      "detailed-shots/village-negotiation-contact-sheet-01.jpg",
+      "detailed-shots/farewell-mimi-contact-sheet-01.jpg",
+      "detailed-shots/farewell-mimi-contact-sheet-02.jpg",
+      "detailed-shots/cliff-separation-contact-sheet-01.jpg",
+      "detailed-shots/self-recognition-contact-sheet-01.jpg",
+      "detailed-shots/self-recognition-contact-sheet-02.jpg",
+      "detailed-shots/distinguish-brother-contact-sheet-01.jpg",
+      "detailed-shots/price-exchange-contact-sheet-01.jpg",
+      "detailed-shots/price-exchange-contact-sheet-02.jpg",
+      "detailed-shots/living-priority-contact-sheet-01.jpg",
+      "detailed-shots/return-graduation-contact-sheet-01.jpg",
+      "detailed-shots/return-graduation-contact-sheet-02.jpg",
+      "detailed-shots/contact-radio-contact-sheet-02.jpg",
+      "detailed-shots/village-negotiation-contact-sheet-02.jpg",
+      "detailed-shots/cliff-separation-contact-sheet-02.jpg",
+      "detailed-shots/distinguish-brother-contact-sheet-02.jpg",
+      "detailed-shots/price-exchange-contact-sheet-03.jpg",
+      "detailed-shots/living-priority-contact-sheet-02.jpg"
+    ],
+    "all_detail_pages_opened": true
+  },
+  "audio_review": false,
+  "streams_reviewed": [],
+  "interpretation_boundary": "Reviewed subtitle text, selected overview pages, and the explicitly listed still sheets only. No continuous action, verified cut list, dialogue delivery, music, sound mix, or generation test is claimed.",
+  "deepening_review_2026_12_03": {
+    "subtitle_cues_read_in_source_order": 1151,
+    "opened_detail_pages": [
+      "detailed-shots/contact-radio-contact-sheet-02.jpg",
+      "detailed-shots/village-negotiation-contact-sheet-02.jpg",
+      "detailed-shots/cliff-separation-contact-sheet-02.jpg",
+      "detailed-shots/distinguish-brother-contact-sheet-02.jpg",
+      "detailed-shots/price-exchange-contact-sheet-03.jpg",
+      "detailed-shots/living-priority-contact-sheet-02.jpg",
+      "detailed-shots/living-priority-contact-sheet-01.jpg",
+      "detailed-shots/farewell-mimi-contact-sheet-02.jpg",
+      "detailed-shots/self-recognition-contact-sheet-01.jpg"
+    ],
+    "reopened_overview_pages": [
+      "overview/overview-05.jpg"
+    ],
+    "additional_five_second_navigation_pages": [
+      {
+        "path": "contact-sheet-40.jpg",
+        "sample_count": 25,
+        "nominal_range": "01:21:15–01:23:15"
+      }
+    ],
+    "corrections": [
+      "Asuna does not initially state a definite resurrection goal; cue243 is classroom mythology, not Morisaki first-person intention.",
+      "Shin and soldiers have the belonging dialogue interleaved with Morisaki/Asuna cliff separation.",
+      "Mimi has an elder interpretation of will, care assignment, and later death/life-cycle states; these are separate evidence types.",
+      "Shin acts against the ritual crystal while Morisaki restrains him; the indoor farewell is distinct from the graduation epilogue."
+    ],
+    "expanded_sections": [
+      "2",
+      "3.2-3.3",
+      "5C-5D",
+      "5F-5I",
+      "8-13",
+      "single-film skill"
+    ],
+    "continuous_video_viewing": false,
+    "audio_review": false,
+    "project_tested": false
+  },
+  "document_audit_2026_12_03": {
+    "subtitle_cue_ranges_reviewed": [
+      "190–207",
+      "897–925",
+      "1021–1027",
+      "1128–1132"
+    ],
+    "cue_time_boundary_checked": 100,
+    "reopened_pages": [
+      "detailed-shots/return-graduation-contact-sheet-01.jpg"
+    ],
+    "additional_five_second_navigation_pages": [
+      {
+        "path": "contact-sheet-49.jpg",
+        "sample_count": 25,
+        "nominal_range": "01:40:00–01:42:00"
+      }
+    ],
+    "corrections": [
+      "Asuna makes the breakfast companionship offer; mother invites dinner and reminds her of school.",
+      "Graduation epilogue shows leaving home, not returning from graduation.",
+      "Cue47–100 navigation range includes cue100 ending.",
+      "CLV-05 cliff references separate interleaved Shin/soldiers dialogue.",
+      "Motif recurrence is conditional rather than a mandatory three-use/epilogue formula."
+    ],
+    "report": "references/reviews/2026-12-03-three-film-document-audit.md",
+    "continuous_video_viewing": false,
+    "audio_review": false,
+    "project_tested": false
+  }
+}

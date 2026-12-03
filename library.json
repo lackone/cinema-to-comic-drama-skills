@@ -706,6 +706,165 @@
       "status": "partial",
       "summary": "实际采样/字幕定位；视频与外置字幕时码必须分开",
       "film": "the-cave-2005"
+    },
+    {
+      "id": "film:brimstone-2016",
+      "path": "films/brimstone-2016.md",
+      "title": "《悍女》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "因果回溯、公共信誉/私人接触、身份验证代价、非口语协商、关系动作与有限回忆；字幕与静帧研究",
+      "film": "brimstone-2016"
+    },
+    {
+      "id": "skill:brimstone-2016",
+      "path": "comic_drama_skills/brimstone-2016/SKILL.md",
+      "title": "《悍女》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "本片技法执行摘要与P1–P7生产映射；证据受限",
+      "film": "brimstone-2016"
+    },
+    {
+      "id": "evidence:brimstone-2016",
+      "path": "films/assets/brimstone-2016/index.md",
+      "title": "《悍女》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "归档实际得到的片源属性、字幕、静帧和回看记录",
+      "film": "brimstone-2016"
+    },
+    {
+      "id": "detail:brimstone-2016",
+      "path": "films/assets/brimstone-2016/detailed-shots/index.md",
+      "title": "《悍女》关键场次静态细读账",
+      "kind": "evidence-index",
+      "parent": "evidence:brimstone-2016",
+      "status": "partial",
+      "summary": "实际已读页、样本映射、直接观察及连续回看边界",
+      "film": "brimstone-2016"
+    },
+    {
+      "id": "subtitle:brimstone-2016",
+      "path": "films/assets/brimstone-2016/subtitle-dialogue-anchors.md",
+      "title": "《悍女》字幕文字定位",
+      "kind": "evidence",
+      "parent": "evidence:brimstone-2016",
+      "status": "partial",
+      "summary": "保留原cue编号的文字导航；不证明声音或全片同步",
+      "film": "brimstone-2016"
+    },
+    {
+      "id": "film:steamboy-2004",
+      "path": "films/steamboy-2004.md",
+      "title": "《蒸汽男孩》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "理念反证、托付用途、规格与耐受、展销成本、远程界面、第三方风险与救场/自救资源；字幕与静帧研究",
+      "film": "steamboy-2004"
+    },
+    {
+      "id": "skill:steamboy-2004",
+      "path": "comic_drama_skills/steamboy-2004/SKILL.md",
+      "title": "《蒸汽男孩》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "本片技法执行摘要与P1–P7生产映射；证据受限",
+      "film": "steamboy-2004"
+    },
+    {
+      "id": "evidence:steamboy-2004",
+      "path": "films/assets/steamboy-2004/index.md",
+      "title": "《蒸汽男孩》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "归档实际得到的片源属性、字幕、静帧和回看记录",
+      "film": "steamboy-2004"
+    },
+    {
+      "id": "detail:steamboy-2004",
+      "path": "films/assets/steamboy-2004/detailed-shots/index.md",
+      "title": "《蒸汽男孩》关键场次静态细读账",
+      "kind": "evidence-index",
+      "parent": "evidence:steamboy-2004",
+      "status": "partial",
+      "summary": "实际已读页、样本映射、直接观察及连续回看边界",
+      "film": "steamboy-2004"
+    },
+    {
+      "id": "subtitle:steamboy-2004",
+      "path": "films/assets/steamboy-2004/subtitle-dialogue-anchors.md",
+      "title": "《蒸汽男孩》字幕文字定位",
+      "kind": "evidence",
+      "parent": "evidence:steamboy-2004",
+      "status": "partial",
+      "summary": "保留原cue编号的文字导航；不证明声音或全片同步",
+      "film": "steamboy-2004"
+    },
+    {
+      "id": "film:children-who-chase-lost-voices-2011",
+      "path": "films/children-who-chase-lost-voices-2011.md",
+      "title": "《追逐繁星的孩子》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "字幕与静帧支持的异界旅程、私人信号/记忆、哀伤愿望、照护交接和人物辨识研究",
+      "film": "children-who-chase-lost-voices-2011"
+    },
+    {
+      "id": "skill:children-who-chase-lost-voices-2011",
+      "path": "comic_drama_skills/children-who-chase-lost-voices-2011/SKILL.md",
+      "title": "《追逐繁星的孩子》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "本片CLV-01–05与P1–P7调用映射；证据受限，连续影像与原声待补",
+      "film": "children-who-chase-lost-voices-2011"
+    },
+    {
+      "id": "evidence:children-who-chase-lost-voices-2011",
+      "path": "films/assets/children-who-chase-lost-voices-2011/index.md",
+      "title": "《追逐繁星的孩子》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "片源属性、用户字幕、五秒导航、缩览/一秒静帧及人工查看记录",
+      "film": "children-who-chase-lost-voices-2011"
+    },
+    {
+      "id": "detail:children-who-chase-lost-voices-2011",
+      "path": "films/assets/children-who-chase-lost-voices-2011/detailed-shots/index.md",
+      "title": "《追逐星星的孩子》关键场次静态细读账",
+      "kind": "evidence-index",
+      "parent": "evidence:children-who-chase-lost-voices-2011",
+      "status": "partial",
+      "summary": "9个一秒窗口/420样本；19页累积全部查看；另读五秒导航40，仍非连续观片",
+      "film": "children-who-chase-lost-voices-2011"
+    },
+    {
+      "id": "subtitle:children-who-chase-lost-voices-2011",
+      "path": "films/assets/children-who-chase-lost-voices-2011/subtitle-dialogue-anchors.md",
+      "title": "《追逐星星的孩子》字幕文字定位",
+      "kind": "evidence",
+      "parent": "evidence:children-who-chase-lost-voices-2011",
+      "status": "partial",
+      "summary": "保留SRT cue编号的分段文字锚点；不证明音轨或全片同步",
+      "film": "children-who-chase-lost-voices-2011"
+    },
+    {
+      "id": "review:2026-12-03-three-film-documents",
+      "path": "references/reviews/2026-12-03-three-film-document-audit.md",
+      "title": "2026-12-03三片文档复核与修复",
+      "kind": "archive",
+      "parent": "methods",
+      "status": "archive",
+      "summary": "三片人物/对白归属、时间范围、原创示例一致性与19张技法卡证据入口修复"
     }
   ],
   "films": [
@@ -804,6 +963,42 @@
       "report": "films/the-cave-2005.md",
       "skill": "comic_drama_skills/the-cave-2005/SKILL.md",
       "evidence": "films/assets/the-cave-2005/index.md"
+    },
+    {
+      "slug": "brimstone-2016",
+      "title": "《悍女》",
+      "year": 2016,
+      "genre": "西部/非线性/生存",
+      "prefix": "BR",
+      "status": "partial",
+      "focus": "因果回溯、公共信誉/私人接触、身份验证代价、非口语协商、关系动作与有限回忆",
+      "report": "films/brimstone-2016.md",
+      "skill": "comic_drama_skills/brimstone-2016/SKILL.md",
+      "evidence": "films/assets/brimstone-2016/index.md"
+    },
+    {
+      "slug": "steamboy-2004",
+      "title": "《蒸汽男孩》",
+      "year": 2004,
+      "genre": "动画/机械/责任",
+      "prefix": "SB",
+      "status": "partial",
+      "focus": "理念反证、托付用途、规格与耐受、展销成本、远程报错与现场补位、第三方风险与救场/自救资源",
+      "report": "films/steamboy-2004.md",
+      "skill": "comic_drama_skills/steamboy-2004/SKILL.md",
+      "evidence": "films/assets/steamboy-2004/index.md"
+    },
+    {
+      "slug": "children-who-chase-lost-voices-2011",
+      "title": "《追逐繁星的孩子》",
+      "year": 2011,
+      "genre": "动画/奇幻/冒险",
+      "prefix": "CLV",
+      "status": "partial",
+      "focus": "私人信号与共享记忆、逐次认清愿望、代价与权限、照护/生命状态交接、相似人物独立性、规则驱动的路线选择",
+      "report": "films/children-who-chase-lost-voices-2011.md",
+      "skill": "comic_drama_skills/children-who-chase-lost-voices-2011/SKILL.md",
+      "evidence": "films/assets/children-who-chase-lost-voices-2011/index.md"
     }
   ],
   "migrations": [

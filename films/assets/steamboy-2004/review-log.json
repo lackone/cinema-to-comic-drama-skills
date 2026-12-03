@@ -1,0 +1,96 @@
+{
+  "research_date": "2026-12-03",
+  "subtitle_coverage": "all parsed cues read in source order",
+  "overview": {
+    "selected_interval_seconds": 30,
+    "viewed_pages": [
+      "overview/overview-01.jpg",
+      "overview/overview-02.jpg",
+      "overview/overview-03.jpg",
+      "overview/overview-04.jpg",
+      "overview/overview-05.jpg",
+      "overview/overview-06.jpg",
+      "overview/overview-07.jpg",
+      "overview/overview-08.jpg"
+    ],
+    "source_navigation_interval_seconds": 5,
+    "full_five_second_navigation_viewed": false
+  },
+  "detail": {
+    "viewed_pages": [
+      "detailed-shots/machine-work-contact-sheet-01.jpg",
+      "detailed-shots/machine-work-contact-sheet-02.jpg",
+      "detailed-shots/tour-scale-contact-sheet-01.jpg",
+      "detailed-shots/tour-scale-contact-sheet-02.jpg",
+      "detailed-shots/standards-repair-contact-sheet-01.jpg",
+      "detailed-shots/standards-repair-contact-sheet-02.jpg",
+      "detailed-shots/standards-repair-contact-sheet-03.jpg",
+      "detailed-shots/standards-repair-contact-sheet-04.jpg",
+      "detailed-shots/family-argument-contact-sheet-01.jpg",
+      "detailed-shots/family-argument-contact-sheet-02.jpg",
+      "detailed-shots/patron-answer-contact-sheet-01.jpg",
+      "detailed-shots/patron-answer-contact-sheet-02.jpg",
+      "detailed-shots/city-location-contact-sheet-01.jpg",
+      "detailed-shots/city-location-contact-sheet-02.jpg",
+      "detailed-shots/condition-relay-contact-sheet-01.jpg",
+      "detailed-shots/condition-relay-contact-sheet-02.jpg",
+      "detailed-shots/relay-resolution-contact-sheet-01.jpg",
+      "detailed-shots/relay-resolution-contact-sheet-02.jpg",
+      "detailed-shots/relay-resolution-contact-sheet-03.jpg",
+      "detailed-shots/depleted-exit-contact-sheet-01.jpg",
+      "detailed-shots/depleted-exit-contact-sheet-02.jpg"
+    ],
+    "sample_count_generated": 452,
+    "window_count": 9,
+    "all_detail_pages_opened": true
+  },
+  "continuous_video_viewing": false,
+  "original_audio_review": false,
+  "interpretation_boundary": "Only subtitle text and displayed still states; no verified shot log, camera motion, performance timing, audio mix, or generated production.",
+  "deepening_review_2026_12_03": {
+    "subtitle_coverage": "all 1538 source-order cues reread for scene and dialogue expansion",
+    "reopened_detail_pages": [
+      "detailed-shots/standards-repair-contact-sheet-02.jpg",
+      "detailed-shots/tour-scale-contact-sheet-01.jpg",
+      "detailed-shots/city-location-contact-sheet-02.jpg",
+      "detailed-shots/relay-resolution-contact-sheet-01.jpg",
+      "detailed-shots/relay-resolution-contact-sheet-02.jpg",
+      "detailed-shots/depleted-exit-contact-sheet-01.jpg"
+    ],
+    "correction": "No18 report is Scarlett at her panel; following handle cue is Ray at his own location, then grandfather reports restoration. No evidence that Scarlett receives and follows a revised shape instruction.",
+    "expanded_sections": [
+      "5E-5G",
+      "8-13",
+      "single-film skill routing and handoffs"
+    ],
+    "continuous_video_viewing": false,
+    "audio_review": false,
+    "project_tested": false
+  },
+  "document_audit_2026_12_03": {
+    "subtitle_cue_ranges_reviewed": [
+      "1–110",
+      "165–220",
+      "378–509",
+      "534–612",
+      "678–765",
+      "788–875",
+      "920–1059",
+      "1124–1149",
+      "1194–1201",
+      "1259–1498",
+      "1525–1538"
+    ],
+    "reopened_pages": [
+      "detailed-shots/relay-resolution-contact-sheet-01.jpg",
+      "detailed-shots/standards-repair-contact-sheet-02.jpg"
+    ],
+    "corrections": [
+      "Original greenhouse reserve-resource clue is not verified availability or completed escape."
+    ],
+    "report": "references/reviews/2026-12-03-three-film-document-audit.md",
+    "continuous_video_viewing": false,
+    "audio_review": false,
+    "project_tested": false
+  }
+}

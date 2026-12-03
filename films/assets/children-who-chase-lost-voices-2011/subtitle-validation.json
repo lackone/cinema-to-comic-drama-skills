@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "video_file": "追逐星星的孩子.1080p.国粤日三语.BD中字[66影视www.66Ys.Co].mp4",
+  "video_duration_seconds": 6960.0,
+  "video_duration_source": "ffmpeg",
+  "subtitle_source_file": "[zmk.pw]Children.Who.Chase.Lost.Voices.from.Deep.Below.2011.chs.srt",
+  "subtitle_file": "[zmk.pw]Children.Who.Chase.Lost.Voices.from.Deep.Below.2011.chs.srt",
+  "encoding": "gb18030",
+  "cue_count": 1151,
+  "first_cue_seconds": 52.08,
+  "last_cue_end_seconds": 6951.92,
+  "synchronization": {
+    "status": "unverified",
+    "offset_seconds": null
+  },
+  "timing_warnings": [],
+  "uncovered_video_lead_in_seconds": 52.08,
+  "uncovered_video_end_seconds": 8.08,
+  "output_files": [
+    "subtitle-cue-times.json",
+    "subtitle-dialogue-anchors.md"
+  ]
+}

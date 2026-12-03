@@ -1,0 +1,32 @@
+{
+  "status": "partial-burned-in-text-comparison-only",
+  "audio_synchronization": "not-reviewed",
+  "precision": "one-second nominal samples; display onset bracket only, not audio or frame accurate",
+  "checks": [
+    {
+      "cue_number": 43,
+      "srt_start_seconds": 330.247,
+      "video_display_first_observed_seconds": 347,
+      "previous_sample_without_text_seconds": 346,
+      "text": "引擎被…",
+      "evidence": "detailed-shots/machine-work-contact-sheet-01.jpg"
+    },
+    {
+      "cue_number": 824,
+      "srt_start_seconds": 3896.226,
+      "video_display_first_observed_seconds": 3913,
+      "previous_sample_without_text_seconds": 3912,
+      "text": "科学是为了人类的幸福而存在的",
+      "evidence": "detailed-shots/patron-answer-contact-sheet-02.jpg"
+    },
+    {
+      "cue_number": 1477,
+      "srt_start_seconds": 6814.933,
+      "video_display_first_observed_seconds": 6831,
+      "previous_sample_without_text_seconds": 6830,
+      "text": "那个已经没有压力了",
+      "evidence": "detailed-shots/depleted-exit-contact-sheet-02.jpg"
+    }
+  ],
+  "conclusion": "三处支持视频烧录字幕较外置SRT约16秒级晚显示。名义采样、字幕版本/显示策略和音轨尚待精查，不据此生成恒定平移文件；原SRT未改。"
+}

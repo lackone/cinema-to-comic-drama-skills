@@ -1,0 +1,32 @@
+{
+  "status": "partial-burned-in-text-comparison-only",
+  "audio_synchronization": "not-reviewed",
+  "precision": "one-second nominal video samples; onset lies between adjacent samples; includes sampling uncertainty",
+  "checks": [
+    {
+      "cue_number": 26,
+      "srt_start_seconds": 326.18,
+      "video_display_first_observed_seconds": 328,
+      "previous_sample_without_text_seconds": 327,
+      "text": "要防备假先知",
+      "evidence": "detailed-shots/sermon-public-contact-sheet-01.jpg"
+    },
+    {
+      "cue_number": 463,
+      "srt_start_seconds": 3687.92,
+      "video_display_first_observed_seconds": 3689,
+      "previous_sample_without_text_seconds": 3688,
+      "text": "聋哑人手语词典",
+      "evidence": "detailed-shots/sign-negotiation-contact-sheet-01.jpg"
+    },
+    {
+      "cue_number": 971,
+      "srt_start_seconds": 8131.04,
+      "video_display_first_observed_seconds": 8132,
+      "previous_sample_without_text_seconds": 8131,
+      "text": "你本该改名的",
+      "evidence": "detailed-shots/institutional-afterlife-contact-sheet-03.jpg"
+    }
+  ],
+  "conclusion": "约1—2秒级晚显示迹象；仅三处显示边界，不能证明恒定偏移、全片无漂移或原声同步；不平移原字幕。"
+}

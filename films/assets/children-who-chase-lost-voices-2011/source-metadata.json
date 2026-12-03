@@ -1,0 +1,34 @@
+{
+  "file_name": "追逐星星的孩子.1080p.国粤日三语.BD中字[66影视www.66Ys.Co].mp4",
+  "file_size_bytes": 2255726742,
+  "duration_seconds": 6960.0,
+  "video_codec": "h264",
+  "width": 1920,
+  "height": 1080,
+  "frame_rate_fps": 23.98,
+  "sample_interval_seconds": 5.0,
+  "segment_start_seconds": 0,
+  "segment_end_seconds": 6960.0,
+  "samples_per_sheet": 25,
+  "sheet_columns": 5,
+  "streams": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 2200 kb/s, 23.98 fps, 23.98 tbr, 24k tbn (default)",
+    "Stream #0:1[0x2](jpn): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 128 kb/s (default)",
+    "Stream #0:2[0x3](zho): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 128 kb/s (default)",
+    "Stream #0:3[0x4](zho): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 128 kb/s (default)"
+  ],
+  "subtitle": {
+    "file": "[zmk.pw]Children.Who.Chase.Lost.Voices.from.Deep.Below.2011.chs.srt",
+    "encoding": "gb18030",
+    "cue_count": 1151,
+    "sha256": "65d3772ae273771a77a2977fc96fd20160d9b1229653028457a77c476bd48a28",
+    "source_bytes_preserved": true
+  },
+  "research": {
+    "date": "2026-12-03",
+    "coverage": "subtitle-and-static-samples",
+    "continuous_viewing": false,
+    "audio_review": false,
+    "sampling_timestamps": "nominal film-relative sample times; not verified shot boundaries"
+  }
+}

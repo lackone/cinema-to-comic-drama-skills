@@ -1,0 +1,78 @@
+{
+  "research_date": "2026-12-03",
+  "subtitle_coverage": "all parsed cues read in source order",
+  "overview": {
+    "selected_interval_seconds": 30,
+    "viewed_pages": [
+      "overview/overview-01.jpg",
+      "overview/overview-02.jpg",
+      "overview/overview-03.jpg",
+      "overview/overview-04.jpg",
+      "overview/overview-05.jpg",
+      "overview/overview-06.jpg",
+      "overview/overview-07.jpg",
+      "overview/overview-08.jpg",
+      "overview/overview-09.jpg"
+    ],
+    "source_navigation_interval_seconds": 5,
+    "full_five_second_navigation_viewed": false
+  },
+  "detail": {
+    "viewed_pages": [
+      "detailed-shots/sermon-public-contact-sheet-01.jpg",
+      "detailed-shots/sermon-public-contact-sheet-02.jpg",
+      "detailed-shots/threat-private-contact-sheet-01.jpg",
+      "detailed-shots/threat-private-contact-sheet-02.jpg",
+      "detailed-shots/face-motif-contact-sheet-01.jpg",
+      "detailed-shots/face-motif-contact-sheet-02.jpg",
+      "detailed-shots/sign-negotiation-contact-sheet-01.jpg",
+      "detailed-shots/sign-negotiation-contact-sheet-02.jpg",
+      "detailed-shots/identity-departure-contact-sheet-01.jpg",
+      "detailed-shots/identity-departure-contact-sheet-02.jpg",
+      "detailed-shots/crowd-judgment-contact-sheet-01.jpg",
+      "detailed-shots/crowd-judgment-contact-sheet-02.jpg",
+      "detailed-shots/agency-gun-contact-sheet-01.jpg",
+      "detailed-shots/agency-gun-contact-sheet-02.jpg",
+      "detailed-shots/institutional-afterlife-contact-sheet-01.jpg",
+      "detailed-shots/institutional-afterlife-contact-sheet-02.jpg",
+      "detailed-shots/institutional-afterlife-contact-sheet-03.jpg",
+      "detailed-shots/memory-ending-contact-sheet-01.jpg",
+      "detailed-shots/memory-ending-contact-sheet-02.jpg"
+    ],
+    "sample_count_generated": 398,
+    "window_count": 9,
+    "all_detail_pages_opened": true
+  },
+  "continuous_video_viewing": false,
+  "original_audio_review": false,
+  "interpretation_boundary": "Only subtitle text and displayed still states; no verified shot log, camera motion, performance timing, audio mix, or generated production.",
+  "deepening_review_2026_12_03": {
+    "subtitle_cues_reread": "1–994, source order; dialogue strategies paraphrased in report §9",
+    "reopened_pages": [
+      "detailed-shots/threat-private-contact-sheet-01.jpg",
+      "detailed-shots/sign-negotiation-contact-sheet-01.jpg",
+      "detailed-shots/sign-negotiation-contact-sheet-02.jpg",
+      "detailed-shots/crowd-judgment-contact-sheet-01.jpg",
+      "detailed-shots/agency-gun-contact-sheet-01.jpg",
+      "detailed-shots/institutional-afterlife-contact-sheet-03.jpg"
+    ],
+    "report_sections": "§5E–G and §8–13; existing BR-01–BR-07 expanded without adding IDs",
+    "continuous_video_viewing": false,
+    "audio_review": false,
+    "project_tested": false
+  },
+  "document_audit_2026_12_03": {
+    "subtitle_review": "all source cues1–994 reread for attribution audit",
+    "reopened_pages": [
+      "detailed-shots/sign-negotiation-contact-sheet-02.jpg"
+    ],
+    "corrections": [
+      "Elizabeth proposes killing Frank; Joanna reads and objects.",
+      "Workshop misread/confirmation task agrees with detailed panels."
+    ],
+    "report": "references/reviews/2026-12-03-three-film-document-audit.md",
+    "continuous_video_viewing": false,
+    "audio_review": false,
+    "project_tested": false
+  }
+}

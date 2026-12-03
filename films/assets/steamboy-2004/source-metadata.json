@@ -1,0 +1,33 @@
+{
+  "file_name": "蒸汽男孩.1080p.国日双语.BD中字[最新电影www.5266ys.com].mp4",
+  "file_size_bytes": 3752326622,
+  "duration_seconds": 7587.65,
+  "video_codec": "h264",
+  "width": 1912,
+  "height": 1064,
+  "frame_rate_fps": 23.98,
+  "sample_interval_seconds": 5.0,
+  "segment_start_seconds": 0,
+  "segment_end_seconds": 7587.65,
+  "samples_per_sheet": 25,
+  "sheet_columns": 5,
+  "streams": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1912x1064 [SAR 1:1 DAR 239:133], 3566 kb/s, 23.98 fps, 23.98 tbr, 24k tbn (default)",
+    "Stream #0:1[0x2](jpn): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s (default)",
+    "Stream #0:2[0x3](zho): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 192 kb/s (default)"
+  ],
+  "subtitle": {
+    "file": "[zmk.pw]Steamboy.2004.720p.BluRay.x264.DTS-WiKi.chs.srt",
+    "encoding": "gb18030",
+    "cue_count": 1538,
+    "sha256": "2dedf884746b368fd90bf72dec17e75489b76f0712de135e6ef6b88d22f3e2dd",
+    "source_bytes_preserved": true
+  },
+  "research": {
+    "date": "2026-12-03",
+    "coverage": "subtitle-and-static-samples",
+    "continuous_viewing": false,
+    "audio_review": false,
+    "sampling_timestamps": "nominal film-relative sample times; not verified shot boundaries"
+  }
+}

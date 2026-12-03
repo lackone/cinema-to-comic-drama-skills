@@ -65,4 +65,5 @@
 | `review:2026-12-02-all-film-analysis` | [2026-12-02八片分析报告复核](reviews/2026-12-02-all-film-analysis-review.md) | 八篇电影分析报告的结构、证据边界、交叉引用和待补项复核 | 历史记录 |
 | `review:2026-12-02-production-guidance` | [2026-12-02漫剧生产指导体系审计](reviews/2026-12-02-production-guidance-audit.md) | 单片/多片生产覆盖、电影特色分类、阶段索引和持续沉淀规则审计 | 历史记录 |
 | `review:2026-12-03-production-guidance-followup` | [2026-12-03生产指导体系复核补充](reviews/2026-12-03-production-guidance-followup.md) | 生产阶段码对齐、阶段覆盖状态区分和后续自动校验 | 历史记录 |
+| `review:2026-12-03-three-film-documents` | [2026-12-03三片文档复核与修复](reviews/2026-12-03-three-film-document-audit.md) | 三片人物/对白归属、时间范围、原创示例一致性与19张技法卡证据入口修复 | 历史记录 |
 <!-- library-children:end -->

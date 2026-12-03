@@ -27,6 +27,9 @@
 | 《夜魔》 / 2009 / 入侵惊悚/封闭住宅 | 目标冲突、地点状态复核、折返选择、受限沟通、信息差与保护交接 | 部分核验；9项；TC-01、TC-02、TC-03、TC-04、TC-05、TC-06、TC-07、TC-08、TC-09 | [分析](the-collector-2009.md) · [技能](../comic_drama_skills/the-collector-2009/SKILL.md) · [证据目录](assets/the-collector-2009/index.md) |
 | 《藏品》 / 2012 / 救援/封闭设施惊悚 | 协议边界、经验交接、目标人物行动、营救优先级与外援接通 | 部分核验；9项；TCL-01、TCL-02、TCL-03、TCL-04、TCL-05、TCL-06、TCL-07、TCL-08、TCL-09 | [分析](the-collection-2012.md) · [技能](../comic_drama_skills/the-collection-2012/SKILL.md) · [证据目录](assets/the-collection-2012/index.md) |
 | 《魔窟》 / 2005 / 洞穴探险/生物惊悚 | 探索规则、资源/退路、领队可信度、分组所知、决定交接与边界重释 | 部分核验；9项；CAV-01、CAV-02、CAV-03、CAV-04、CAV-05、CAV-06、CAV-07、CAV-08、CAV-09 | [分析](the-cave-2005.md) · [技能](../comic_drama_skills/the-cave-2005/SKILL.md) · [证据目录](assets/the-cave-2005/index.md) |
+| 《悍女》 / 2016 / 西部/非线性/生存 | 因果回溯、公共信誉/私人接触、身份验证代价、非口语协商、关系动作与有限回忆 | 部分核验；7项；BR-01、BR-02、BR-03、BR-04、BR-05、BR-06、BR-07 | [分析](brimstone-2016.md) · [技能](../comic_drama_skills/brimstone-2016/SKILL.md) · [证据目录](assets/brimstone-2016/index.md) |
+| 《蒸汽男孩》 / 2004 / 动画/机械/责任 | 理念反证、托付用途、规格与耐受、展销成本、远程报错与现场补位、第三方风险与救场/自救资源 | 部分核验；7项；SB-01、SB-02、SB-03、SB-04、SB-05、SB-06、SB-07 | [分析](steamboy-2004.md) · [技能](../comic_drama_skills/steamboy-2004/SKILL.md) · [证据目录](assets/steamboy-2004/index.md) |
+| 《追逐繁星的孩子》 / 2011 / 动画/奇幻/冒险 | 私人信号与共享记忆、逐次认清愿望、代价与权限、照护/生命状态交接、相似人物独立性、规则驱动的路线选择 | 部分核验；5项；CLV-01、CLV-02、CLV-03、CLV-04、CLV-05 | [分析](children-who-chase-lost-voices-2011.md) · [技能](../comic_drama_skills/children-who-chase-lost-voices-2011/SKILL.md) · [证据目录](assets/children-who-chase-lost-voices-2011/index.md) |
 
 ## 下级目录与文档
 
