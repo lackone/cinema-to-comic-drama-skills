@@ -1,0 +1,667 @@
+[
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 4590.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 4592.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 4594.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 4596.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 4598.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 4600.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 4602.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 4604.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 4606.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 4608.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 4610.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 4612.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 4614.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 4616.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 4618.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 4620.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 4622.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 4624.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 4626.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 4628.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 4630.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 4632.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 4634.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 4636.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-01.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 4638.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 4640.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 4642.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 4644.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 4646.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 4648.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 4650.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 4652.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 4654.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 4656.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 4658.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 4660.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 4662.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 4664.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 4666.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 4668.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 4670.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 4672.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 4674.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 4676.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 4678.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 4680.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 4682.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 4684.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 4686.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-02.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 4688.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 4690.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 4692.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 4694.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 4696.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 4698.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 4700.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 4702.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 4704.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 4706.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 4708.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 4710.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 4712.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 4714.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 4716.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 4718.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 4720.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 4722.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 4724.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 4726.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 4728.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 4730.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 4732.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 4734.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 4736.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-03.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 4738.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 4740.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 4742.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 4744.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 4746.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 4748.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 4750.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 4752.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 4754.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 4756.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 4758.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 4760.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 4762.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 4764.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 4766.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 4768.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 4770.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 4772.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 4774.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 4776.0
+  },
+  {
+    "sheet": "review-fuel-beacon-contact-sheet-04.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 4778.0
+  }
+]

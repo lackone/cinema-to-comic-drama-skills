@@ -1,0 +1,23 @@
+{
+  "schema_version": 2,
+  "video_file": "星际传奇2.720p.国英双语.BD中英双字【6v电影www.6vhao.net】.mp4",
+  "video_duration_seconds": 8046.08,
+  "video_duration_source": "archived source-metadata.json measured by FFmpeg during this research",
+  "subtitle_source_file": "[zmk.pw]The.Chronicles.of.Riddick.2004.Unrated.DC.Blu-ray.x264-10bit.DTS-HD.MA.5.1-HDTime.srt",
+  "subtitle_file": "[zmk.pw]The.Chronicles.of.Riddick.2004.Unrated.DC.Blu-ray.x264-10bit.DTS-HD.MA.5.1-HDTime.srt",
+  "encoding": "gb18030",
+  "cue_count": 919,
+  "first_cue_seconds": 50.741,
+  "last_cue_end_seconds": 7446.82,
+  "synchronization": {
+    "status": "unverified",
+    "offset_seconds": null
+  },
+  "timing_warnings": [],
+  "uncovered_video_lead_in_seconds": 50.741,
+  "uncovered_video_end_seconds": 599.26,
+  "output_files": [
+    "subtitle-cue-times.json",
+    "subtitle-dialogue-anchors.md"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "file_name": "星际传奇.720p.国英双语.BD中英双字【6v电影www.6vhao.net】.mp4",
+  "file_size_bytes": 1347786706,
+  "duration_seconds": 6715.21,
+  "video_codec": "h264",
+  "width": 1280,
+  "height": 720,
+  "frame_rate_fps": 23.98,
+  "tracks_excerpt": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '星际传奇.720p.国英双语.BD中英双字【6v电影www.6vhao.net】.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 1\n    compatible_brands: isom\n    creation_time   : 2014-11-20T10:48:20.000000Z\n  Duration: 01:51:55.21, start: 0.000000, bitrate: 1605 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720 [SAR 1:1 DAR 16:9], 1471 kb/s, 23.98 fps, 23.98 tbr, 24k tbn, start 0.083417 (default)\n    Metadata:\n      creation_time   : 2014-11-18T20:25:14.000000Z\n      handler_name    : GPAC ISO Video Handler\n  Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 64 kb/s (default)\n    Metadata:\n      creation_time   : 2014-11-20T10:48:25.000000Z\n      handler_name    : English\n  Stream #0:2[0x3](chi): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 64 kb/s (default)\n    Metadata:\n      creation_time   : 2014-11-20T10:48:26.000000Z\n      handler_name    : Mandarin\n",
+  "sample_interval_seconds": 1.0,
+  "segment_start_seconds": 4620.0,
+  "segment_end_seconds": 4690.0,
+  "samples_per_sheet": 25,
+  "sheet_columns": 5
+}

@@ -1,0 +1,751 @@
+[
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 7050.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 7053.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 7056.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 7059.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 7062.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 7065.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 7068.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 7071.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 7074.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 7077.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 7080.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 7083.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 7086.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 7089.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 7092.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 7095.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 7098.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 7101.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 7104.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 7107.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 7110.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 7113.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 7116.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 7119.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-01.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 7122.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 7125.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 7128.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 7131.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 7134.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 7137.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 7140.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 7143.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 7146.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 7149.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 7152.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 7155.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 7158.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 7161.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 7164.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 7167.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 7170.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 7173.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 7176.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 7179.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 7182.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 7185.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 7188.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 7191.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 7194.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-02.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 7197.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 7200.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 7203.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 7206.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 7209.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 7212.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 7215.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 7218.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 7221.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 7224.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 7227.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 7230.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 7233.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 7236.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 7239.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 7242.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 7245.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 7248.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 7251.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 7254.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 7257.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 7260.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 7263.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 7266.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 7269.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-03.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 7272.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 7275.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 7278.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 7281.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 7284.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 7287.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 7290.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 7293.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 7296.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 7299.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 7302.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 7305.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 7308.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 7311.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 7314.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 7317.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 7320.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 7323.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 7326.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 7329.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 7332.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 7335.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 7338.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 7341.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 7344.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-04.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 7347.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-05.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 7350.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-05.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 7353.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-05.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 7356.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-05.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 7359.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-05.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 7362.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-05.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 7365.0
+  },
+  {
+    "sheet": "review-ending-contact-sheet-05.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 7368.0
+  }
+]

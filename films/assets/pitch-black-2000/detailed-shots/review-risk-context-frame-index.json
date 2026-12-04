@@ -1,0 +1,492 @@
+[
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 4620.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 4621.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 4622.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 4623.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 4624.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 4625.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 4626.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 4627.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 4628.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 4629.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 4630.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 4631.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 4632.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 4633.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 4634.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 4635.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 4636.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 4637.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 4638.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 4639.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 4640.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 4641.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 4642.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 4643.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-01.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 4644.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 4645.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 4646.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 4647.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 4648.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 4649.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 4650.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 4651.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 4652.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 4653.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 4654.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 4655.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 4656.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 4657.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 4658.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 4659.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 4660.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 4661.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 4662.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 4663.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 4664.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 4665.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 4666.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 4667.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 4668.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-02.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 4669.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 4670.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 4671.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 4672.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 4673.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 4674.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 4675.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 4676.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 4677.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 4678.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 4679.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 4680.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 4681.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 4682.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 4683.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 4684.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 4685.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 4686.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 4687.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 4688.0
+  },
+  {
+    "sheet": "review-risk-context-contact-sheet-03.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 4689.0
+  }
+]

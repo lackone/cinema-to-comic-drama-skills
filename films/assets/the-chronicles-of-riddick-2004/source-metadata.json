@@ -1,0 +1,33 @@
+{
+  "file_name": "星际传奇2.720p.国英双语.BD中英双字【6v电影www.6vhao.net】.mp4",
+  "file_size_bytes": 1619489416,
+  "duration_seconds": 8046.08,
+  "video_codec": "h264",
+  "width": 1280,
+  "height": 720,
+  "frame_rate_fps": 23.98,
+  "sample_interval_seconds": 5,
+  "segment_start_seconds": 0,
+  "segment_end_seconds": 8046.08,
+  "samples_per_sheet": 25,
+  "sheet_columns": 5,
+  "streams": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720 [SAR 1:1 DAR 16:9], 1476 kb/s, 23.98 fps, 23.98 tbr, 24k tbn, start 0.083417 (default)",
+    "Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 64 kb/s (default)",
+    "Stream #0:2[0x3](chi): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 63 kb/s (default)"
+  ],
+  "subtitle": {
+    "file": "[zmk.pw]The.Chronicles.of.Riddick.2004.Unrated.DC.Blu-ray.x264-10bit.DTS-HD.MA.5.1-HDTime.srt",
+    "encoding": "gb18030",
+    "cue_count": 919,
+    "sha256": "cbc1d76200d8f72d14b10e861b2c63ba4e4441d433561b98cc3d2ee4a71ea158",
+    "source_bytes_preserved": true
+  },
+  "research": {
+    "date": "2026-12-04",
+    "coverage": "subtitle-and-static-samples",
+    "continuous_viewing": false,
+    "audio_review": false,
+    "sampling_timestamps": "nominal film-relative sample times; not verified shot boundaries"
+  }
+}

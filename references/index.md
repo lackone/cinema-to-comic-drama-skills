@@ -67,4 +67,10 @@
 | `review:2026-12-03-production-guidance-followup` | [2026-12-03生产指导体系复核补充](reviews/2026-12-03-production-guidance-followup.md) | 生产阶段码对齐、阶段覆盖状态区分和后续自动校验 | 历史记录 |
 | `review:2026-12-03-three-film-documents` | [2026-12-03三片文档复核与修复](reviews/2026-12-03-three-film-document-audit.md) | 三片人物/对白归属、时间范围、原创示例一致性与19张技法卡证据入口修复 | 历史记录 |
 | `review:2026-12-04-all-film-analysis` | [2026-12-04全库电影分析、证据与工具复核](reviews/2026-12-04-all-film-analysis-audit.md) | 11片98卡复核，修复结尾对白归属、79卡证据入口、创作规则及校验漏检 | 历史记录 |
+
+## 其他资料
+
+| 稳定ID | 文档 / 入口 | 用途 | 状态 |
+| --- | --- | --- | --- |
+| `review:2026-12-05-riddick-trilogy` | [2026-12-05星际传奇系列分析复核](reviews/2026-12-05-riddick-trilogy-analysis-review.md) | 三片纠错、六项新增技法、字幕分轴、制作分工和实际验证记录 | 历史记录 |
 <!-- library-children:end -->

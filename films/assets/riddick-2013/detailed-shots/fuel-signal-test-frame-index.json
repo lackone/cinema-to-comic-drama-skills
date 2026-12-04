@@ -1,0 +1,737 @@
+[
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 4350.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 4351.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 4352.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 4353.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 4354.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 4355.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 4356.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 4357.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 4358.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 4359.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 4360.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 4361.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 4362.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 4363.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 4364.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 4365.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 4366.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 4367.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 4368.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 4369.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 4370.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 4371.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 4372.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 4373.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-01.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 4374.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 4375.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 4376.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 4377.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 4378.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 4379.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 4380.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 4381.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 4382.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 4383.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 4384.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 4385.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 4386.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 4387.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 4388.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 4389.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 4390.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 4391.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 4392.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 4393.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 4394.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 4395.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 4396.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 4397.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 4398.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-02.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 4399.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 4400.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 4401.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 4402.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 4403.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 4404.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 4405.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 4406.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 4407.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 4408.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 4409.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 4410.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 4411.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 4412.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 4413.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 4414.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 4415.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 4416.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 4417.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 4418.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 4419.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 4420.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 4421.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 4422.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 4423.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-03.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 4424.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 4425.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 4426.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 4427.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 4428.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 4429.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 6,
+    "row": 2,
+    "column": 1,
+    "timestamp_seconds": 4430.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 7,
+    "row": 2,
+    "column": 2,
+    "timestamp_seconds": 4431.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 8,
+    "row": 2,
+    "column": 3,
+    "timestamp_seconds": 4432.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 9,
+    "row": 2,
+    "column": 4,
+    "timestamp_seconds": 4433.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 10,
+    "row": 2,
+    "column": 5,
+    "timestamp_seconds": 4434.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 11,
+    "row": 3,
+    "column": 1,
+    "timestamp_seconds": 4435.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 12,
+    "row": 3,
+    "column": 2,
+    "timestamp_seconds": 4436.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 13,
+    "row": 3,
+    "column": 3,
+    "timestamp_seconds": 4437.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 14,
+    "row": 3,
+    "column": 4,
+    "timestamp_seconds": 4438.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 15,
+    "row": 3,
+    "column": 5,
+    "timestamp_seconds": 4439.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 16,
+    "row": 4,
+    "column": 1,
+    "timestamp_seconds": 4440.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 17,
+    "row": 4,
+    "column": 2,
+    "timestamp_seconds": 4441.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 18,
+    "row": 4,
+    "column": 3,
+    "timestamp_seconds": 4442.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 19,
+    "row": 4,
+    "column": 4,
+    "timestamp_seconds": 4443.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 20,
+    "row": 4,
+    "column": 5,
+    "timestamp_seconds": 4444.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 21,
+    "row": 5,
+    "column": 1,
+    "timestamp_seconds": 4445.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 22,
+    "row": 5,
+    "column": 2,
+    "timestamp_seconds": 4446.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 23,
+    "row": 5,
+    "column": 3,
+    "timestamp_seconds": 4447.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 24,
+    "row": 5,
+    "column": 4,
+    "timestamp_seconds": 4448.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-04.jpg",
+    "tile_number": 25,
+    "row": 5,
+    "column": 5,
+    "timestamp_seconds": 4449.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-05.jpg",
+    "tile_number": 1,
+    "row": 1,
+    "column": 1,
+    "timestamp_seconds": 4450.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-05.jpg",
+    "tile_number": 2,
+    "row": 1,
+    "column": 2,
+    "timestamp_seconds": 4451.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-05.jpg",
+    "tile_number": 3,
+    "row": 1,
+    "column": 3,
+    "timestamp_seconds": 4452.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-05.jpg",
+    "tile_number": 4,
+    "row": 1,
+    "column": 4,
+    "timestamp_seconds": 4453.0
+  },
+  {
+    "sheet": "fuel-signal-test-contact-sheet-05.jpg",
+    "tile_number": 5,
+    "row": 1,
+    "column": 5,
+    "timestamp_seconds": 4454.0
+  }
+]

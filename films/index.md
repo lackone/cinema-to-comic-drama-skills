@@ -8,7 +8,7 @@
 
 状态“部分核验”表示只有已注明的字幕、静帧或局部观看依据；时间轴覆盖不等于全片连续观看。具体缺口见报告及[当前补证状态](../references/research-status.md)。新增电影先使用[建档流程](../references/film-to-comic-drama-skill-workflow.md)，不因建立目录就视为完成分析。
 
-现有11份报告均有“深度场次拆解与制作推演”：从具体对白/画面判断进入反事实比较、原创场次和差稿修复。先按下表选片，再到该章节看怎样落到制作；单片技能也有直接链接。不要将匿名纸面推演当作已完成的资产或成片。
+现有14份报告均有“深度场次拆解与制作推演”：从具体对白/画面判断进入反事实比较、原创场次和差稿修复。先按下表选片，再到该章节看怎样落到制作；单片技能也有直接链接。不要将匿名纸面推演当作已完成的资产或成片。
 
 每片单片技能另有“按制作阶段调用本片技法”表，逐项连接小说改编、分集、角色/场景/道具/服装资产、分镜提示词、生视频、剪辑/声音和发布；完整转换方法见[指定电影跨阶段映射](../references/comic-drama-production-pipeline.md#指定电影怎样指导每个制作阶段)。发布规格等非电影证据事项明确留给项目核实。
 
@@ -30,6 +30,9 @@
 | 《悍女》 / 2016 / 西部/非线性/生存 | 因果回溯、公共信誉/私人接触、身份验证代价、非口语协商、关系动作与有限回忆 | 部分核验；7项；BR-01、BR-02、BR-03、BR-04、BR-05、BR-06、BR-07 | [分析](brimstone-2016.md) · [技能](../comic_drama_skills/brimstone-2016/SKILL.md) · [证据目录](assets/brimstone-2016/index.md) |
 | 《蒸汽男孩》 / 2004 / 动画/机械/责任 | 理念反证、托付用途、规格与耐受、展销成本、远程报错与现场补位、第三方风险与救场/自救资源 | 部分核验；7项；SB-01、SB-02、SB-03、SB-04、SB-05、SB-06、SB-07 | [分析](steamboy-2004.md) · [技能](../comic_drama_skills/steamboy-2004/SKILL.md) · [证据目录](assets/steamboy-2004/index.md) |
 | 《追逐繁星的孩子》 / 2011 / 动画/奇幻/冒险 | 私人信号与共享记忆、逐次认清愿望、代价与权限、照护/生命状态交接、相似人物独立性、规则驱动的路线选择 | 部分核验；5项；CLV-01、CLV-02、CLV-03、CLV-04、CLV-05 | [分析](children-who-chase-lost-voices-2011.md) · [技能](../comic_drama_skills/children-who-chase-lost-voices-2011/SKILL.md) · [证据目录](assets/children-who-chase-lost-voices-2011/index.md) |
+| 《星际传奇》 / 2000 / 科幻/生存/光暗边界 | 环境时钟、光线队形、条件协作、风险隐瞒、价值回环与道具转换；字幕/静帧研究 | 部分核验；7项；PB-01、PB-02、PB-03、PB-04、PB-05、PB-06、PB-07 | [分析](pitch-black-2000.md) · [技能](../comic_drama_skills/pitch-black-2000/SKILL.md) · [证据目录](assets/pitch-black-2000/index.md) |
+| 《星际传奇2》 / 2004 / 科幻/帝国权力/监狱逃脱 | 公开拒绝、信息时间层、囚犯规范、环境通路、规则兑现与关系问句；字幕/静帧研究 | 部分核验；7项；COR-01、COR-02、COR-03、COR-04、COR-05、COR-06、COR-07 | [分析](the-chronicles-of-riddick-2004.md) · [技能](../comic_drama_skills/the-chronicles-of-riddick-2004/SKILL.md) · [证据目录](assets/the-chronicles-of-riddick-2004/index.md) |
+| 《星际传奇3》 / 2013 / 科幻/荒野生存/临时协作 | 环境试探、同伴反馈、信号/资源/协议、证词争议、天气转变与分层结局；本地视频/SRT错位须分轴 | 部分核验；8项；RDK-01、RDK-02、RDK-03、RDK-04、RDK-05、RDK-06、RDK-07、RDK-08 | [分析](riddick-2013.md) · [技能](../comic_drama_skills/riddick-2013/SKILL.md) · [证据目录](assets/riddick-2013/index.md) |
 
 ## 下级目录与文档
 

@@ -1,0 +1,85 @@
+{
+  "review_date": "2026-12-05",
+  "video_file": "星际传奇3.1080p.BD中英双字[66影视www.66Ys.Co].mp4",
+  "status": "static_text_mismatch_confirmed",
+  "source_subtitle_modified": false,
+  "audio_review": false,
+  "global_offset_seconds": null,
+  "limitations": [
+    "Differences are sample time minus SRT cue start, not onset-based synchronization offsets.",
+    "These sparse observations reject direct shared timestamps and a single global shift; cut locations and a full piecewise alignment remain unverified.",
+    "Burned English is another subtitle source, not a verified transcription of the audio."
+  ],
+  "observations": [
+    {
+      "source_cue_number": 22,
+      "srt_start_seconds": 750.816,
+      "srt_end_seconds": 753.488,
+      "srt_lines": [
+        "你现在是大元帅了"
+      ],
+      "video_requested_sample_seconds": 750.0,
+      "visible_burned_english": "You are the Lord Marshal now.",
+      "evidence_image": "review-match-early.jpg",
+      "tile_number": null,
+      "sample_minus_cue_start_seconds": -0.816,
+      "measurement_kind": "static displayed text correspondence; not a subtitle or audio onset measurement"
+    },
+    {
+      "source_cue_number": 62,
+      "srt_start_seconds": 921.532,
+      "srt_end_seconds": 924.663,
+      "srt_lines": [
+        "烂脸的那个叫克隆"
+      ],
+      "video_requested_sample_seconds": 1230.0,
+      "visible_burned_english": "This guy with the fucked-up face, Krone,",
+      "evidence_image": "review-match-flashback.jpg",
+      "tile_number": null,
+      "sample_minus_cue_start_seconds": 308.468,
+      "measurement_kind": "static displayed text correspondence; not a subtitle or audio onset measurement"
+    },
+    {
+      "source_cue_number": 103,
+      "srt_start_seconds": 1901.115,
+      "srt_end_seconds": 1902.367,
+      "srt_lines": [
+        "要下雨了"
+      ],
+      "video_requested_sample_seconds": 2253.0,
+      "visible_burned_english": "Rain.",
+      "evidence_image": "detailed-shots/review-beacon-weather-contact-sheet-02.jpg",
+      "tile_number": 17,
+      "sample_minus_cue_start_seconds": 351.885,
+      "measurement_kind": "static displayed text correspondence; not a subtitle or audio onset measurement"
+    },
+    {
+      "source_cue_number": 759,
+      "srt_start_seconds": 5428.997,
+      "srt_end_seconds": 5431.793,
+      "srt_lines": [
+        "接下来的60秒，你们要松绑我"
+      ],
+      "video_requested_sample_seconds": 5781.0,
+      "visible_burned_english": "In 60 seconds you’re gonna take these chains off of me.",
+      "evidence_image": "detailed-shots/review-sixty-seconds-contact-sheet-01.jpg",
+      "tile_number": 19,
+      "sample_minus_cue_start_seconds": 352.003,
+      "measurement_kind": "static displayed text correspondence; not a subtitle or audio onset measurement"
+    },
+    {
+      "source_cue_number": 902,
+      "srt_start_seconds": 6867.704,
+      "srt_end_seconds": 6869.541,
+      "srt_lines": [
+        "你是个虎父"
+      ],
+      "video_requested_sample_seconds": 7219.0,
+      "visible_burned_english": "you keep a strong spine.",
+      "evidence_image": "detailed-shots/review-last-line-contact-sheet-01.jpg",
+      "tile_number": 25,
+      "sample_minus_cue_start_seconds": 351.296,
+      "measurement_kind": "static displayed text correspondence; not a subtitle or audio onset measurement"
+    }
+  ]
+}

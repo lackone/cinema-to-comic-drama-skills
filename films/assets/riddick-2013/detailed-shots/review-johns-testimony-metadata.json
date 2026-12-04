@@ -1,0 +1,15 @@
+{
+  "file_name": "星际传奇3.1080p.BD中英双字[66影视www.66Ys.Co].mp4",
+  "file_size_bytes": 2224396443,
+  "duration_seconds": 7607.62,
+  "video_codec": "h264",
+  "width": 1920,
+  "height": 1080,
+  "frame_rate_fps": 23.98,
+  "tracks_excerpt": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '星际传奇3.1080p.BD中英双字[66影视www.66Ys.Co].mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 1\n    compatible_brands: isomavc1\n    creation_time   : 2020-11-03T11:15:54.000000Z\n  Duration: 02:06:47.62, start: 0.000000, bitrate: 2339 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 2179 kb/s, 23.98 fps, 23.98 tbr, 24k tbn (default)\n    Metadata:\n      creation_time   : 2020-11-03T11:15:54.000000Z\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 156 kb/s (default)\n    Metadata:\n      creation_time   : 2020-11-03T09:01:43.000000Z\n",
+  "sample_interval_seconds": 2.0,
+  "segment_start_seconds": 6330.0,
+  "segment_end_seconds": 6500.0,
+  "samples_per_sheet": 25,
+  "sheet_columns": 5
+}

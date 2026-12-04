@@ -1,0 +1,19 @@
+{
+  "file_name": "星际传奇.720p.国英双语.BD中英双字【6v电影www.6vhao.net】.mp4",
+  "file_size_bytes": 1347786706,
+  "duration_seconds": 6715.21,
+  "video_codec": "h264",
+  "width": 1280,
+  "height": 720,
+  "frame_rate_fps": 23.98,
+  "sample_interval_seconds": 1.0,
+  "segment_start_seconds": 2220.0,
+  "segment_end_seconds": 2250.0,
+  "samples_per_sheet": 25,
+  "sheet_columns": 5,
+  "streams": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1280x720 [SAR 1:1 DAR 16:9], 1471 kb/s, 23.98 fps, 23.98 tbr, 24k tbn, start 0.083417 (default)",
+    "Stream #0:1[0x2](eng): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 64 kb/s (default)",
+    "Stream #0:2[0x3](chi): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 64 kb/s (default)"
+  ]
+}

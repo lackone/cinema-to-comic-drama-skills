@@ -1,0 +1,32 @@
+{
+  "file_name": "星际传奇3.1080p.BD中英双字[66影视www.66Ys.Co].mp4",
+  "file_size_bytes": 2224396443,
+  "duration_seconds": 7607.62,
+  "video_codec": "h264",
+  "width": 1920,
+  "height": 1080,
+  "frame_rate_fps": 23.98,
+  "sample_interval_seconds": 5,
+  "segment_start_seconds": 0,
+  "segment_end_seconds": 7607.62,
+  "samples_per_sheet": 25,
+  "sheet_columns": 5,
+  "streams": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 2179 kb/s, 23.98 fps, 23.98 tbr, 24k tbn (default)",
+    "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 156 kb/s (default)"
+  ],
+  "subtitle": {
+    "file": "[zmk.pw]Riddick.2013.BluRay.720p.x264.DTS-HDWinG.srt",
+    "encoding": "gb18030",
+    "cue_count": 918,
+    "sha256": "8bece40f5d354549658820053cd2dc9597091683ec7348a50af4c506aa66a8d7",
+    "source_bytes_preserved": true
+  },
+  "research": {
+    "date": "2026-12-04",
+    "coverage": "subtitle-and-static-samples",
+    "continuous_viewing": false,
+    "audio_review": false,
+    "sampling_timestamps": "nominal film-relative sample times; not verified shot boundaries"
+  }
+}

@@ -874,6 +874,165 @@
       "parent": "methods",
       "status": "archive",
       "summary": "11片98卡复核，修复结尾对白归属、79卡证据入口、创作规则及校验漏检"
+    },
+    {
+      "id": "film:pitch-black-2000",
+      "path": "films/pitch-black-2000.md",
+      "title": "《星际传奇》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "字幕/静帧部分核验；更正Jack风险与离场状态，8段工艺细读、7项PB卡；动作/原声/同步待核",
+      "film": "pitch-black-2000"
+    },
+    {
+      "id": "skill:pitch-black-2000",
+      "path": "comic_drama_skills/pitch-black-2000/SKILL.md",
+      "title": "《星际传奇》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "单片技法摘要与P1–P7映射；SRT/静帧证据受限，连续运动、原声和同步待核",
+      "film": "pitch-black-2000"
+    },
+    {
+      "id": "evidence:pitch-black-2000",
+      "path": "films/assets/pitch-black-2000/index.md",
+      "title": "《星际传奇》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "片源属性、字幕、全片导航与关键场次局部静帧；未完成连续观片或原声核听",
+      "film": "pitch-black-2000"
+    },
+    {
+      "id": "anchors:pitch-black-2000",
+      "path": "films/assets/pitch-black-2000/subtitle-dialogue-anchors.md",
+      "title": "《星际传奇》字幕锚点",
+      "kind": "evidence",
+      "parent": "evidence:pitch-black-2000",
+      "status": "partial",
+      "summary": "原cue文字定位；格式不代表同步",
+      "film": "pitch-black-2000"
+    },
+    {
+      "id": "detail:pitch-black-2000",
+      "path": "films/assets/pitch-black-2000/detailed-shots/index.md",
+      "title": "《星际传奇》关键场次静帧细读索引",
+      "kind": "evidence-index",
+      "parent": "evidence:pitch-black-2000",
+      "status": "partial",
+      "summary": "保留原查看记录；另补4窗240样本，11页中实读5页，静帧不证明运动/声音",
+      "film": "pitch-black-2000"
+    },
+    {
+      "id": "film:the-chronicles-of-riddick-2004",
+      "path": "films/the-chronicles-of-riddick-2004.md",
+      "title": "《星际传奇2》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "更正炮手/结款期限/记忆层次与Kyra发话；8段细读、7项COR卡，连续动作/原声待核",
+      "film": "the-chronicles-of-riddick-2004"
+    },
+    {
+      "id": "skill:the-chronicles-of-riddick-2004",
+      "path": "comic_drama_skills/the-chronicles-of-riddick-2004/SKILL.md",
+      "title": "《星际传奇2》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "单片技法摘要及P1–P7映射；字幕/静帧证据受限，连续动作/原声/同步待核",
+      "film": "the-chronicles-of-riddick-2004"
+    },
+    {
+      "id": "evidence:the-chronicles-of-riddick-2004",
+      "path": "films/assets/the-chronicles-of-riddick-2004/index.md",
+      "title": "《星际传奇2》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "片源属性、919条原字幕、全片导航与局部静帧索引；未完成连续观片或原声核听",
+      "film": "the-chronicles-of-riddick-2004"
+    },
+    {
+      "id": "anchors:the-chronicles-of-riddick-2004",
+      "path": "films/assets/the-chronicles-of-riddick-2004/subtitle-dialogue-anchors.md",
+      "title": "《星际传奇2》字幕锚点",
+      "kind": "evidence",
+      "parent": "evidence:the-chronicles-of-riddick-2004",
+      "status": "partial",
+      "summary": "原cue文字定位；格式不代表同步",
+      "film": "the-chronicles-of-riddick-2004"
+    },
+    {
+      "id": "detail:the-chronicles-of-riddick-2004",
+      "path": "films/assets/the-chronicles-of-riddick-2004/detailed-shots/index.md",
+      "title": "《星际传奇2》关键场次静帧细读索引",
+      "kind": "evidence-index",
+      "parent": "evidence:the-chronicles-of-riddick-2004",
+      "status": "partial",
+      "summary": "更正旧窗口场义；另补5窗230样本，11页中实读7页，静帧不证明运动/声音",
+      "film": "the-chronicles-of-riddick-2004"
+    },
+    {
+      "id": "film:riddick-2013",
+      "path": "films/riddick-2013.md",
+      "title": "《星际传奇3》分析",
+      "kind": "analysis",
+      "parent": "films",
+      "status": "partial",
+      "summary": "按本地画面重建地图、五处字幕对照、剧情尾声与spine译义；8项RDK卡，连续动作/原声待核",
+      "film": "riddick-2013"
+    },
+    {
+      "id": "skill:riddick-2013",
+      "path": "comic_drama_skills/riddick-2013/SKILL.md",
+      "title": "《星际传奇3》漫剧技能",
+      "kind": "skill",
+      "parent": "films",
+      "status": "partial",
+      "summary": "以部分核验的RDK技法卡为创作参考；不可当作已验证动作或声音范本",
+      "film": "riddick-2013"
+    },
+    {
+      "id": "evidence:riddick-2013",
+      "path": "films/assets/riddick-2013/index.md",
+      "title": "《星际传奇3》证据目录",
+      "kind": "evidence-hub",
+      "parent": "films",
+      "status": "partial",
+      "summary": "归档片源属性、字幕、全片导航和已查看局部静帧；连续观看、声音与同步待核",
+      "film": "riddick-2013"
+    },
+    {
+      "id": "anchors:riddick-2013",
+      "path": "films/assets/riddick-2013/subtitle-dialogue-anchors.md",
+      "title": "《星际传奇3》字幕锚点",
+      "kind": "evidence",
+      "parent": "evidence:riddick-2013",
+      "status": "partial",
+      "summary": "原cue文字定位；格式不代表同步",
+      "film": "riddick-2013"
+    },
+    {
+      "id": "detail:riddick-2013",
+      "path": "films/assets/riddick-2013/detailed-shots/index.md",
+      "title": "《星际传奇3》关键场次静帧细读索引",
+      "kind": "evidence-index",
+      "parent": "evidence:riddick-2013",
+      "status": "partial",
+      "summary": "纠正旧SRT同码场义；另补12窗762样本，36页中实读25页，非连续观看",
+      "film": "riddick-2013"
+    },
+    {
+      "id": "review:2026-12-05-riddick-trilogy",
+      "path": "references/reviews/2026-12-05-riddick-trilogy-analysis-review.md",
+      "title": "2026-12-05星际传奇系列分析复核",
+      "kind": "review",
+      "parent": "methods",
+      "status": "archive",
+      "summary": "三片纠错、六项新增技法、字幕分轴、制作分工和实际验证记录"
     }
   ],
   "films": [
@@ -1008,6 +1167,42 @@
       "report": "films/children-who-chase-lost-voices-2011.md",
       "skill": "comic_drama_skills/children-who-chase-lost-voices-2011/SKILL.md",
       "evidence": "films/assets/children-who-chase-lost-voices-2011/index.md"
+    },
+    {
+      "slug": "pitch-black-2000",
+      "title": "《星际传奇》",
+      "year": 2000,
+      "genre": "科幻/生存/光暗边界",
+      "prefix": "PB",
+      "status": "partial",
+      "focus": "环境时钟、光线队形、条件协作、风险隐瞒、价值回环与道具转换；字幕/静帧研究",
+      "report": "films/pitch-black-2000.md",
+      "skill": "comic_drama_skills/pitch-black-2000/SKILL.md",
+      "evidence": "films/assets/pitch-black-2000/index.md"
+    },
+    {
+      "slug": "the-chronicles-of-riddick-2004",
+      "title": "《星际传奇2》",
+      "year": 2004,
+      "genre": "科幻/帝国权力/监狱逃脱",
+      "prefix": "COR",
+      "status": "partial",
+      "focus": "公开拒绝、信息时间层、囚犯规范、环境通路、规则兑现与关系问句；字幕/静帧研究",
+      "report": "films/the-chronicles-of-riddick-2004.md",
+      "skill": "comic_drama_skills/the-chronicles-of-riddick-2004/SKILL.md",
+      "evidence": "films/assets/the-chronicles-of-riddick-2004/index.md"
+    },
+    {
+      "slug": "riddick-2013",
+      "title": "《星际传奇3》",
+      "year": 2013,
+      "genre": "科幻/荒野生存/临时协作",
+      "prefix": "RDK",
+      "status": "partial",
+      "focus": "环境试探、同伴反馈、信号/资源/协议、证词争议、天气转变与分层结局；本地视频/SRT错位须分轴",
+      "report": "films/riddick-2013.md",
+      "skill": "comic_drama_skills/riddick-2013/SKILL.md",
+      "evidence": "films/assets/riddick-2013/index.md"
     }
   ],
   "migrations": [

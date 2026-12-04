@@ -1,0 +1,18 @@
+{
+  "file_name": "星际传奇3.1080p.BD中英双字[66影视www.66Ys.Co].mp4",
+  "file_size_bytes": 2224396443,
+  "duration_seconds": 7607.62,
+  "video_codec": "h264",
+  "width": 1920,
+  "height": 1080,
+  "frame_rate_fps": 23.98,
+  "sample_interval_seconds": 1.0,
+  "segment_start_seconds": 1680.0,
+  "segment_end_seconds": 1725.0,
+  "samples_per_sheet": 25,
+  "sheet_columns": 5,
+  "streams": [
+    "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(progressive), 1920x1080 [SAR 1:1 DAR 16:9], 2179 kb/s, 23.98 fps, 23.98 tbr, 24k tbn (default)",
+    "Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 156 kb/s (default)"
+  ]
+}
