@@ -240,6 +240,7 @@ cue602–628进一步把未来想象落实到弟弟、儿子及四人一起生�
 ### GO-01｜地标是动作方向锚
 
 - **问题/来源**：城市切换丢方位；00:13:00–00:13:45、01:09:50–01:15:55样本及全片街区图。
+- **证据直达**：[大阪抵达](assets/gantz-o-2016/detailed-shots/osaka-arrival/osaka-arrival-contact-sheet-01.jpg)；[远程/近距关系](assets/gantz-o-2016/detailed-shots/sniper-execution/sniper-execution-contact-sheet-01.jpg)；[原SRT](assets/gantz-o-2016/Gantz.O.2016.1080p.BluRay.x264.DTS-WiKi_track4_chi.srt)。
 - **观察/解释**：道路、店面、栏杆/高差与同伴构成可重复参照。
 - **转译/交付**：固定少量地标、区域关系、目标/撤离口；方向含糊时补地标或关系格，不强定3–5个。
 - **验收/失效**：缩小画面仍能指出目标与队友；全是特效或每次换地图会失效。
@@ -247,6 +248,7 @@ cue602–628进一步把未来想象落实到弟弟、儿子及四人一起生�
 ### GO-02｜威胁升级必须改变应对
 
 - **问题/来源**：换大怪却重复战斗；00:45–01:06，cue437–556、high-threat样本。
+- **证据直达**：[强者/目标对比](assets/gantz-o-2016/detailed-shots/high-threat/high-threat-contact-sheet-02.jpg)；[旧方案失效导航26](assets/gantz-o-2016/contact-sheet-26.jpg)；[后续判断导航32](assets/gantz-o-2016/contact-sheet-32.jpg)；[原SRT](assets/gantz-o-2016/Gantz.O.2016.1080p.BluRay.x264.DTS-WiKi_track4_chi.srt)。
 - **观察/解释**：个人火力、强队和冈的代办方案先后不够，线索须交给新协作。
 - **转译/交付**：阶段表记旧策略、失效证据、新限制、代价、新策略；静态以失败/再选择，动态先验关键动作。
 - **验收/失效**：每次升级有不同问题；只换体型/光效或无铺垫弱点会失效。
@@ -254,6 +256,7 @@ cue602–628进一步把未来想象落实到弟弟、儿子及四人一起生�
 ### GO-03｜专长改变任务分配
 
 - **问题/来源**：群像只是一起喊；00:24–00:41的救人分歧、01:06–01:10的照顾/行动/狙击。
+- **证据直达**：[救人/关系导航16](assets/gantz-o-2016/contact-sheet-16.jpg)；[狙击分工](assets/gantz-o-2016/detailed-shots/sniper-plan/sniper-plan-contact-sheet-02.jpg)；[原SRT](assets/gantz-o-2016/Gantz.O.2016.1080p.BluRay.x264.DTS-WiKi_track4_chi.srt)。
 - **观察/解释**：知识、保护、远程攻击与承担风险属于不同贡献，非人人同战力。
 - **转译/交付**：能力/愿望/边界×障碍矩阵，分配执行、观察、照顾/救援和确认，允许兼任。
 - **验收/失效**：分工影响实际位置/决定；不把所有配角压成解题工具或牺牲按钮。
@@ -261,6 +264,7 @@ cue602–628进一步把未来想象落实到弟弟、儿子及四人一起生�
 ### GO-04｜胜后先结算人员和身体
 
 - **问题/来源**：打赢立即庆祝；01:20:55–01:24:15、aftermath与全片表39–41。
+- **证据直达**：[回房生还反应](assets/gantz-o-2016/detailed-shots/aftermath/aftermath-contact-sheet-01.jpg)；[等待/返回导航40](assets/gantz-o-2016/contact-sheet-40.jpg)；[原SRT](assets/gantz-o-2016/Gantz.O.2016.1080p.BluRay.x264.DTS-WiKi_track4_chi.srt)。
 - **观察/解释**：回房后还有迟返/等待与幸存确认，人员结果独立于击敌结果。
 - **转译/交付**：到达者/未归者、伤势/修复条件、资源、关系变化分账；先给结果再释压。
 - **验收/失效**：能区分暂未归与已死；修复有依据，不把系统恢复一概当穿帮。
@@ -268,6 +272,7 @@ cue602–628进一步把未来想象落实到弟弟、儿子及四人一起生�
 ### GO-05｜尺度切换承担不同信息
 
 - **问题/来源**：奇观没有增量；00:00城市、00:13队伍、01:00巨大目标、01:14近距/远程、01:29住宅。
+- **证据直达**：[城市/目标尺度](assets/gantz-o-2016/detailed-shots/high-threat/high-threat-contact-sheet-02.jpg)；[住宅小空间](assets/gantz-o-2016/detailed-shots/home-arrival/home-arrival-contact-sheet-01.jpg)；[原SRT](assets/gantz-o-2016/Gantz.O.2016.1080p.BluRay.x264.DTS-WiKi_track4_chi.srt)。
 - **观察/解释**：大景显示城市/威胁，中景分工，局部示伤势/条件，小空间结算关系。
 - **转译/交付**：每格标新增尺度、位置、能力或代价；静态用版式，视频另核运动目的。
 - **验收/失效**：重复景别若无新信息则删/改；不机械套全景特写循环。
@@ -275,6 +280,7 @@ cue602–628进一步把未来想象落实到弟弟、儿子及四人一起生�
 ### GO-06｜环境提供通路与可见范围
 
 - **问题/来源**：城市只有背景；00:13入场、01:10计划、01:15狙击样本。
+- **证据直达**：[街区地标](assets/gantz-o-2016/detailed-shots/osaka-arrival/osaka-arrival-contact-sheet-01.jpg)；[狙击位置/反馈](assets/gantz-o-2016/detailed-shots/sniper-execution/sniper-execution-contact-sheet-02.jpg)；[原SRT](assets/gantz-o-2016/Gantz.O.2016.1080p.BluRay.x264.DTS-WiKi_track4_chi.srt)。
 - **观察/解释**：街道、车辆、栏杆、高差和遮挡限定接近/观察，不等于已核所有坍塌路线。
 - **转译/交付**：底图、可走/不可走依据、观察线、掩体与状态版本；变化须有前因。
 - **验收/失效**：环境改变实际选项；随提示漂移门口/楼高或凭空生出掩体会破坏因果。
@@ -282,6 +288,7 @@ cue602–628进一步把未来想象落实到弟弟、儿子及四人一起生�
 ### GO-07｜接力须有就位与触发条件
 
 - **问题/来源**：写了分工却不同步；01:09:50–01:10:35、01:14:13未就位、01:15:10–01:15:55攻击反馈。
+- **证据直达**：[分工计划](assets/gantz-o-2016/detailed-shots/sniper-plan/sniper-plan-contact-sheet-02.jpg)；[未就位/近距危险](assets/gantz-o-2016/detailed-shots/theme-question/theme-question-contact-sheet-01.jpg)；[远程反馈](assets/gantz-o-2016/detailed-shots/sniper-execution/sniper-execution-contact-sheet-01.jpg)；[原SRT](assets/gantz-o-2016/Gantz.O.2016.1080p.BluRay.x264.DTS-WiKi_track4_chi.srt)。
 - **观察/解释**：诱饵先接敌并不等于远程者已准备；等待、反馈和再选择不可省。
 - **转译/交付**：接力表列执行者/位置、前置、就位信号、触发、失败分支和结果；静态逐格交接，动态分别试制。
 - **验收/失效**：任何一步都能回答何时能做/不能做；不凭口头配合忽略空间与就位。
@@ -289,6 +296,7 @@ cue602–628进一步把未来想象落实到弟弟、儿子及四人一起生�
 ### GO-08｜暂时返家与永久退出分别计账
 
 - **问题/来源**：回到家便写已自由；01:24:40–01:29:55，cue683–728。
+- **证据直达**：[计分/救援](assets/gantz-o-2016/detailed-shots/score-sacrifice/score-sacrifice-contact-sheet-06.jpg)；[仍要参加/等待](assets/gantz-o-2016/detailed-shots/brother-waiting/brother-waiting-contact-sheet-01.jpg)；[暂时到家](assets/gantz-o-2016/detailed-shots/home-arrival/home-arrival-contact-sheet-01.jpg)；[原SRT](assets/gantz-o-2016/Gantz.O.2016.1080p.BluRay.x264.DTS-WiKi_track4_chi.srt)。
 - **观察/解释**：加藤用100救杏，仍要再参加，随后仍能暂时到家；闪回选择三属旧时。
 - **转译/交付**：位置、当前任务状态、长期资格、余额、承诺/等待者各栏；回忆标时间层。
 - **验收/失效**：能说出当下兑现与未来欠什么；不能同一笔分数重复消费，不强加所有故事家庭终点。
@@ -296,6 +304,7 @@ cue602–628进一步把未来想象落实到弟弟、儿子及四人一起生�
 ### GO-09｜媒介链连接公共奇观和私人等待
 
 - **问题/来源**：城市毁坏与家人线断开；00:28电视/电话、00:36上传、00:40报道、01:00街头屏幕。
+- **证据直达**：[电视/电话（保留旧名）](assets/gantz-o-2016/detailed-shots/osaka-entry/osaka-entry-contact-sheet-01.jpg)；[公共大屏](assets/gantz-o-2016/detailed-shots/high-threat/high-threat-contact-sheet-01.jpg)；[原SRT](assets/gantz-o-2016/Gantz.O.2016.1080p.BluRay.x264.DTS-WiKi_track4_chi.srt)。
 - **观察/解释**：公众看见可传播影像，家人知道事件却不知亲人在场，构成不同知识层。
 - **转译/交付**：信息采集者、载体、内容范围、观看者、误读/行动后果；静态用画框层级，动态屏幕单独合成。
 - **验收/失效**：信息的路可追溯；无采集/传播依据的“全城知道”会跳因果，广播混音仍待核。
@@ -303,6 +312,7 @@ cue602–628进一步把未来想象落实到弟弟、儿子及四人一起生�
 ### GO-10｜局部失败线索变成可检验战术假说
 
 - **问题/来源**：临终突然给万能弱点；01:05:36–01:06:03冈的判断→01:10狙击方案→01:15反馈。
+- **证据直达**：[冈的判断导航32](assets/gantz-o-2016/contact-sheet-32.jpg)；[战术计划](assets/gantz-o-2016/detailed-shots/sniper-plan/sniper-plan-contact-sheet-01.jpg)；[试验反馈](assets/gantz-o-2016/detailed-shots/sniper-execution/sniper-execution-contact-sheet-01.jpg)；[原SRT](assets/gantz-o-2016/Gantz.O.2016.1080p.BluRay.x264.DTS-WiKi_track4_chi.srt)。
 - **观察/解释**：线索来自先前交战者，但仍需新队伍承担验证，不是旁白宣布不变定律。
 - **转译/交付**：已有观察/角色解释/战术假说/试验动作/反馈/修正分栏，允许局部有效。
 - **验收/失效**：策略能追溯，失败仍有补救；不将字幕一句话外推全片所有形态的绝对机制。

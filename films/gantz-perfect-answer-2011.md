@@ -248,6 +248,7 @@ cue950–955由“谁给我的”走向读出名字，能支持缺席关系留�
 ### GPA-01｜异常侵入前先建立可辨日常
 
 - **问题/来源**：制度只有设定房间；00:11–00:17 的家庭、工作、正常车站，与00:40–01:03公共冲突对照。
+- **证据直达**：[家庭日常](assets/gantz-perfect-answer-2011/detailed-shots/public-space/public-space-contact-sheet-01.jpg)；[正常站台](assets/gantz-perfect-answer-2011/detailed-shots/station-boundary/station-boundary-contact-sheet-01.jpg)；[公共冲突导航24](assets/gantz-perfect-answer-2011/contact-sheet-24.jpg)；[原SRT](assets/gantz-perfect-answer-2011/%5Bzmk.pw%5DGantz.II.Perfect.Answer.2011.BluRay.1080p.DTS.x264-CHD.Chs.srt)。
 - **观察/解释**：原本能工作的生活/交通规则受到破坏，非目标者也付代价。
 - **转译/交付**：正常地点、劳动/交通动作、异常入口、受影响者分表；静态以同地标前后格，动态用状态层。
 - **验收/失效**：能说出正常功能失去什么；没有正常参照只剩陌生背景，不虚构广播已被操控。
@@ -255,6 +256,7 @@ cue950–955由“谁给我的”走向读出名字，能支持缺席关系留�
 ### GPA-02｜复活资源同时承担关系选择与验证
 
 - **问题/来源**：复活是无成本奖品；01:04–01:10、01:11:30–01:12:00，cue 525–590。
+- **证据直达**：[铃木的选择](assets/gantz-perfect-answer-2011/detailed-shots/identity-proof/identity-proof-contact-sheet-03.jpg)；[玄野另一笔复活](assets/gantz-perfect-answer-2011/detailed-shots/revival-choice/revival-choice-contact-sheet-01.jpg)；[原SRT](assets/gantz-perfect-answer-2011/%5Bzmk.pw%5DGantz.II.Perfect.Answer.2011.BluRay.1080p.DTS.x264-CHD.Chs.srt)。
 - **观察/解释**：铃木101→1救加藤，玄野115另救西君；目的与承担者不同。
 - **转译/交付**：每笔写选择者、门槛/余额、放弃收益、对象、希望获得的信息/关系。
 - **验收/失效**：账目和新状态可追溯；不能把两笔消费混合或将菜单出现当消费完成。
@@ -262,6 +264,7 @@ cue950–955由“谁给我的”走向读出名字，能支持缺席关系留�
 ### GPA-03｜退出/回家愿望用被阻断的结果衡量
 
 - **问题/来源**：退出只是口号；01:13 毕业生重召、01:16–01:48 保护/返家失败、02:08 分离。
+- **证据直达**：[目标反转](assets/gantz-perfect-answer-2011/detailed-shots/target-inversion/target-inversion-contact-sheet-02.jpg)；[分离结果](assets/gantz-perfect-answer-2011/detailed-shots/system-substitution/system-substitution-contact-sheet-01.jpg)；[原SRT](assets/gantz-perfect-answer-2011/%5Bzmk.pw%5DGantz.II.Perfect.Answer.2011.BluRay.1080p.DTS.x264-CHD.Chs.srt)。
 - **观察/解释**：已离开也能被拉回，到家不保证团聚；制度影响具体生活机会。
 - **转译/交付**：退出资格、当前落点、保护对象、错过节点和后果分开结算。
 - **验收/失效**：能指出什么尚未兑现；无损失/机会便只有转场特效，不挪用《O》回家段。
@@ -269,6 +272,7 @@ cue950–955由“谁给我的”走向读出名字，能支持缺席关系留�
 ### GPA-04｜主题由冲突中的行动回答
 
 - **问题/来源**：主题台词像演说；02:00:15–02:02:48、02:06:16–02:08:08。
+- **证据直达**：[战斗理由](assets/gantz-perfect-answer-2011/detailed-shots/theme-question/theme-question-contact-sheet-02.jpg)；[终结召唤说明](assets/gantz-perfect-answer-2011/detailed-shots/final-choice/final-choice-contact-sheet-05.jpg)；[原SRT](assets/gantz-perfect-answer-2011/%5Bzmk.pw%5DGantz.II.Perfect.Answer.2011.BluRay.1080p.DTS.x264-CHD.Chs.srt)。
 - **观察/解释**：爱/复活/社会价值的理由未消除循环伤害，最终选择与分离提供后果。
 - **转译/交付**：主题问题、不同理由、实际资源决定、代价相连；新对白另写，声音是原创设计。
 - **验收/失效**：删主题句仍能读出立场与牺牲；只有正确答案没有选择则无戏剧作用。
@@ -276,6 +280,7 @@ cue950–955由“谁给我的”走向读出名字，能支持缺席关系留�
 ### GPA-05｜制度内、公众、观众拥有不同证据
 
 - **问题/来源**：看同一屏就默认知情；00:11报道、00:17–00:18调查、01:04伤亡通报与房间计分。
+- **证据直达**：[公共报道导航06](assets/gantz-perfect-answer-2011/contact-sheet-06.jpg)；[外部调查导航09](assets/gantz-perfect-answer-2011/contact-sheet-09.jpg)；[伤亡通报导航32](assets/gantz-perfect-answer-2011/contact-sheet-32.jpg)；[原SRT](assets/gantz-perfect-answer-2011/%5Bzmk.pw%5DGantz.II.Perfect.Answer.2011.BluRay.1080p.DTS.x264-CHD.Chs.srt)。
 - **观察/解释**：公众看到事件，成员读到目标，观众比较矛盾；不意味着公众知道全部系统。
 - **转译/交付**：三栏信息矩阵、可见媒介、盲点和改变行为的证据；公共屏幕仅在有实际作用时采用。
 - **验收/失效**：角色不能使用未获得的信息；单独黄线广播只证常态，不作系统控制证据。
@@ -283,6 +288,7 @@ cue950–955由“谁给我的”走向读出名字，能支持缺席关系留�
 ### GPA-06｜关系记忆通过物件和约定留下痕迹
 
 - **问题/来源**：记忆只靠独白；00:27:58–00:29:22、02:07忘记请求、02:13:15–02:14:15。
+- **证据直达**：[约定导航14](assets/gantz-perfect-answer-2011/contact-sheet-14.jpg)；[物件/留言](assets/gantz-perfect-answer-2011/detailed-shots/memory-object/memory-object-contact-sheet-02.jpg)；[名字/反应](assets/gantz-perfect-answer-2011/detailed-shots/memory-object/memory-object-contact-sheet-03.jpg)；[原SRT](assets/gantz-perfect-answer-2011/%5Bzmk.pw%5DGantz.II.Perfect.Answer.2011.BluRay.1080p.DTS.x264-CHD.Chs.srt)。
 - **观察/解释**：名字、游乐园约定、纸本和留言把关系留下，尾声有局部唤起。
 - **转译/交付**：记忆内容/持有人、物证、已知范围、删除/恢复条件分栏；静态读物/反应分格，动态文字后期做。
 - **验收/失效**：物证确实回收早段约定；不能一个眼神推断全部记忆恢复，不重复原片告白。
@@ -290,6 +296,7 @@ cue950–955由“谁给我的”走向读出名字，能支持缺席关系留�
 ### GPA-07｜空间交接区分落点与生活兑现
 
 - **问题/来源**：传送使地理失效；00:14:45跨场，01:20到家、01:27欢迎物/缺席、02:08分离。
+- **证据直达**：[家庭到站台](assets/gantz-perfect-answer-2011/detailed-shots/station-boundary/station-boundary-contact-sheet-01.jpg)；[欢迎物/缺席导航43](assets/gantz-perfect-answer-2011/contact-sheet-43.jpg)；[终局分离](assets/gantz-perfect-answer-2011/detailed-shots/system-substitution/system-substitution-contact-sheet-01.jpg)；[原SRT](assets/gantz-perfect-answer-2011/%5Bzmk.pw%5DGantz.II.Perfect.Answer.2011.BluRay.1080p.DTS.x264-CHD.Chs.srt)。
 - **观察/解释**：离开地点、系统落点、关系期待并非同一个结果。
 - **转译/交付**：出发地/落点/预期地点，同行者、穿戴、持物、未兑现机会；每次越区重建方向。
 - **验收/失效**：读者区分到了哪里与救到了谁；不要用多列地点代替真正转场因果。
@@ -297,6 +304,7 @@ cue950–955由“谁给我的”走向读出名字，能支持缺席关系留�
 ### GPA-08｜低速生活结算恢复和缺席
 
 - **问题/来源**：结尾全复位；02:09:55–02:14:15，cue 920–955，家务与物证。
+- **证据直达**：[兄弟日常导航64](assets/gantz-perfect-answer-2011/contact-sheet-64.jpg)；[留言与缺席](assets/gantz-perfect-answer-2011/detailed-shots/memory-object/memory-object-contact-sheet-03.jpg)；[原SRT](assets/gantz-perfect-answer-2011/%5Bzmk.pw%5DGantz.II.Perfect.Answer.2011.BluRay.1080p.DTS.x264-CHD.Chs.srt)。
 - **观察/解释**：调查名单、早餐、被褥、留言分别结算公共/家庭/亲密状态，主角缺席没有被抹去。
 - **转译/交付**：恢复与未恢复表，选一项原创劳动/未完成事；时长靠读格/临配验证。
 - **验收/失效**：生活动作含状态差异；不能把所有末cue都当家庭对白，也不强制保留已被剧情修复的伤势。
@@ -304,6 +312,7 @@ cue950–955由“谁给我的”走向读出名字，能支持缺席关系留�
 ### GPA-09｜用代价与独立线索验证同貌身份
 
 - **问题/来源**：替身靠最后宣布；00:30–00:32名单矛盾、01:05:30–01:10:20复活/辨别。
+- **证据直达**：[身份疑问/复活请求](assets/gantz-perfect-answer-2011/detailed-shots/identity-proof/identity-proof-contact-sheet-03.jpg)；[返回者记忆](assets/gantz-perfect-answer-2011/detailed-shots/resurrection/resurrection-contact-sheet-01.jpg)；[原SRT](assets/gantz-perfect-answer-2011/%5Bzmk.pw%5DGantz.II.Perfect.Answer.2011.BluRay.1080p.DTS.x264-CHD.Chs.srt)。
 - **观察/解释**：同脸与记录冲突先出现，再以有成本行动获得可比较事实。
 - **转译/交付**：分别给候选身份、每人可知信息、独立证据、验证成本和影响决定；服饰/外貌不承担全部证明。
 - **验收/失效**：回读能找到先前矛盾，验证能改变方案；临时宣布此前全是假的会削弱信任。
@@ -311,6 +320,7 @@ cue950–955由“谁给我的”走向读出名字，能支持缺席关系留�
 ### GPA-10｜奖励反用后，终局结算停止循环的代价
 
 - **问题/来源**：伦理愿望不改变系统；01:16–01:19的100分/没收与02:04:50–02:09:20终局。
+- **证据直达**：[奖励/目标反转](assets/gantz-perfect-answer-2011/detailed-shots/target-inversion/target-inversion-contact-sheet-02.jpg)；[终局决定](assets/gantz-perfect-answer-2011/detailed-shots/final-choice/final-choice-contact-sheet-05.jpg)；[留下/离开](assets/gantz-perfect-answer-2011/detailed-shots/system-substitution/system-substitution-contact-sheet-03.jpg)；[原SRT](assets/gantz-perfect-answer-2011/%5Bzmk.pw%5DGantz.II.Perfect.Answer.2011.BluRay.1080p.DTS.x264-CHD.Chs.srt)。
 - **观察/解释**：救亲人的奖励使成员有理由追杀无辜者，最后由不对称的留下/离开打断循环。
 - **转译/交付**：先建立奖励价值与受益者，再显示外部成本；终局分别交付规则变化、承担者、离开者、关系损失。
 - **验收/失效**：新结局回答不再发生什么、谁付代价；不能给主角无铺垫万能权限，未知原片菜单不补全文。

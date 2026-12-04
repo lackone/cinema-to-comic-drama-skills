@@ -190,6 +190,7 @@ cue475–489的策略依次是询问剩余资源、要求转交、面对楼层�
 ### TCL-01｜让经验线索可追问，也可出错
 
 - **问题/来源**：幸存经历变成无成本全知；SRT cue246–278，视频00:22:10–00:24:20。
+- **证据直达**：[路线记忆/交接](assets/the-collection-2012/detailed-shots/route-memory-contact-sheet-01.jpg)；[原SRT](assets/the-collection-2012/%5Bzmk.pw%5DThe.Collection.2012.720p.BluRay.DTS.x264-EbP.CHS.srt)。
 - **观察/解释**：路线记忆有具体获得过程与执行条件，但不能外推成知道全部内部状态。
 - **转译/交付**：来源、记录/记忆、假设、误差、抵达确认分栏；原创改用无伤害的记录方式。
 - **验收/失效**：他人能追问某个判断的来源，错误有边界；与TC-02相近，本卡管经验如何交接给不在场者。
@@ -197,6 +198,7 @@ cue475–489的策略依次是询问剩余资源、要求转交、面对楼层�
 ### TCL-02｜合作协议被改写要留下后果
 
 - **问题/来源**：被迫协作被写成自愿；SRT cue249–254、278、281–289，视频00:22与00:27。
+- **证据直达**：[原协议](assets/the-collection-2012/detailed-shots/agreement-contact-sheet-01.jpg)；[门口改变要求](assets/the-collection-2012/detailed-shots/forced-guide-contact-sheet-01.jpg)；[原SRT](assets/the-collection-2012/%5Bzmk.pw%5DThe.Collection.2012.720p.BluRay.DTS.x264-EbP.CHS.srt)。
 - **观察/解释**：不进入的边界与后来要求带路发生冲突，信任需要重新处理。
 - **转译/交付**：原约定、变更者、受影响者、拒绝/被迫接受、补偿或后续反应。
 - **验收/失效**：正文不同时声称其自愿和被迫；没有协议变化就不硬加背叛。与TC-04的执行条件不同，本卡处理协作是否得到同意。
@@ -204,6 +206,7 @@ cue475–489的策略依次是询问剩余资源、要求转交、面对楼层�
 ### TCL-03｜被营救者也有一条行动因果线
 
 - **问题/来源**：目标人物只等人找到；SRT cue232–245、333–362、380–395、466–474；视频00:20–00:22、00:33–00:39、00:53。
+- **证据直达**：[Elena/Abby交流](assets/the-collection-2012/detailed-shots/depth-elena-testimony-contact-sheet-02.jpg)；[会合后的辨认导航26](assets/the-collection-2012/contact-sheet-26.jpg)；[原SRT](assets/the-collection-2012/%5Bzmk.pw%5DThe.Collection.2012.720p.BluRay.DTS.x264-EbP.CHS.srt)。
 - **观察/解释**：观察、尝试、询问和辨认改变其处境或团队掌握的信息。
 - **转译/交付**：为该人物记录独立目标、获得的信息、尝试、结果及何时与另一线接通。
 - **验收/失效**：删去主救援者后仍有因果行动；不把听觉限制写成无能，也不凭空改成万能优势。
@@ -211,6 +214,7 @@ cue475–489的策略依次是询问剩余资源、要求转交、面对楼层�
 ### TCL-04｜用救谁的选择检验共同目标
 
 - **问题/来源**：队伍口称救人却无优先级；SRT cue416–440，视频00:48:15–00:50。
+- **证据直达**：[是否救同伴](assets/the-collection-2012/detailed-shots/rescue-priority-contact-sheet-04.jpg)；[原SRT](assets/the-collection-2012/%5Bzmk.pw%5DThe.Collection.2012.720p.BluRay.DTS.x264-EbP.CHS.srt)。
 - **观察/解释**：特定营救目标与同伴处境产生冲突，角色用资源/时间决定其立场。
 - **转译/交付**：目标对象、可帮助者、选择成本、反对声音和行动后果；交到场景节拍及人员表。
 - **验收/失效**：谁获帮助、谁承受延误可辨；不强制一切团队戏牺牲同伴。是DBS-04在委托式救援中的变体。
@@ -218,6 +222,7 @@ cue475–489的策略依次是询问剩余资源、要求转交、面对楼层�
 ### TCL-05｜依附式自述不等于可靠的安全证据
 
 - **问题/来源**：受困者说被偏爱就当放行；SRT cue347–395、504–510，视频00:34–00:39、00:55–00:56。
+- **证据直达**：[两种处境解释](assets/the-collection-2012/detailed-shots/depth-elena-testimony-contact-sheet-02.jpg)；[后续导航27](assets/the-collection-2012/contact-sheet-27.jpg)；[原SRT](assets/the-collection-2012/%5Bzmk.pw%5DThe.Collection.2012.720p.BluRay.DTS.x264-EbP.CHS.srt)。
 - **观察/解释**：Abby的自述与Elena目标不一致；信念、可观察行为和事实分开。
 - **转译/交付**：说话者处境、信息来源、利益/恐惧、能验证的行为和目前无法确认的部分。
 - **验收/失效**：不以一句话诊断人格/病症，不把所有受困者一概写成不可信；与TC-06同族，本片强调依附叙述对合作的影响。
@@ -225,6 +230,7 @@ cue475–489的策略依次是询问剩余资源、要求转交、面对楼层�
 ### TCL-06｜转交主导权要有行为证据
 
 - **问题/来源**：主角一句“信我”就接管团队；SRT cue475–489，视频00:53:15–00:54:10。
+- **证据直达**：[主导权与交物](assets/the-collection-2012/detailed-shots/authority-signal-contact-sheet-01.jpg)；[原SRT](assets/the-collection-2012/%5Bzmk.pw%5DThe.Collection.2012.720p.BluRay.DTS.x264-EbP.CHS.srt)。
 - **观察/解释**：争取关键资源时，过去救助、曾经离开和当前路线判断都进入谈判。
 - **转译/交付**：新方案、可验证经验、被质疑的过往、可交出的权限、各方回应及试行反馈。
 - **验收/失效**：决定权确实移交且有理由；不能用结果成功倒推过去胁迫合理。与DR-02相近，本卡重在信任证据。
@@ -232,6 +238,7 @@ cue475–489的策略依次是询问剩余资源、要求转交、面对楼层�
 ### TCL-07｜外援到场前后都需要一条信息链
 
 - **问题/来源**：外援凭空找到人或到场即结案；SRT cue490–503、523–529、584–617，视频00:54–00:55:30、00:58–01:06:40。
+- **证据直达**：[窗内外/信号](assets/the-collection-2012/detailed-shots/authority-signal-contact-sheet-03.jpg)；[外援接触导航32](assets/the-collection-2012/contact-sheet-32.jpg)；[原SRT](assets/the-collection-2012/%5Bzmk.pw%5DThe.Collection.2012.720p.BluRay.DTS.x264-EbP.CHS.srt)。
 - **观察/解释**：注意、位置、调度、接触与可用工具属于不同门槛。
 - **转译/交付**：原创重写安全求援方式，列发出者、载体、可知信息、接收者、回应、接触点与撤离条件。
 - **验收/失效**：每次外部行动知道的信息有来处；不复制危害他人的求援做法。相近GO-09，但本卡验收到实际接触而非信息传播为止。
@@ -239,6 +246,7 @@ cue475–489的策略依次是询问剩余资源、要求转交、面对楼层�
 ### TCL-08｜任务交接说明谁继续、谁不能继续
 
 - **问题/来源**：领导者退出后目标自动漂移；SRT cue511–522，视频00:57–00:57:50。
+- **证据直达**：[任务交接](assets/the-collection-2012/detailed-shots/handoff-contact-sheet-01.jpg)；[后续人员状态](assets/the-collection-2012/detailed-shots/handoff-contact-sheet-02.jpg)；[原SRT](assets/the-collection-2012/%5Bzmk.pw%5DThe.Collection.2012.720p.BluRay.DTS.x264-EbP.CHS.srt)。
 - **观察/解释**：身体限制和既有承诺促成明确交接，不是所有人原地恢复能力。
 - **转译/交付**：交接者、接手者、剩余目标、不能同行原因、可用资源和人员结束状态。
 - **验收/失效**：后续行动能追到谁接过责任；不是每场都需死亡或牺牲才能交接。与GO-04的战后点名不同，本卡发生于任务中。
@@ -246,6 +254,7 @@ cue475–489的策略依次是询问剩余资源、要求转交、面对楼层�
 ### TCL-09｜尾声主动权要给线索来路
 
 - **问题/来源**：尾声突然知道反派住所/身份；SRT cue618–643，视频01:09–01:13:20。
+- **证据直达**：[反向追索](assets/the-collection-2012/detailed-shots/reverse-search-contact-sheet-03.jpg)；[原SRT](assets/the-collection-2012/%5Bzmk.pw%5DThe.Collection.2012.720p.BluRay.DTS.x264-EbP.CHS.srt)。
 - **观察/解释**：台词给出类别与排查自述，力量关系翻转；完整调查仍有省略。
 - **转译/交付**：若原创故事依赖此反转，补自己的线索来源、候选范围、排除和确认；区分角色声称与独立证明。
 - **验收/失效**：不能把未演出的过程写成已经严密验证，更不能将复仇台词当正义无争议的结论。

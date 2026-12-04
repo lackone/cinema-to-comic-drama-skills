@@ -865,6 +865,15 @@
       "parent": "methods",
       "status": "archive",
       "summary": "三片人物/对白归属、时间范围、原创示例一致性与19张技法卡证据入口修复"
+    },
+    {
+      "id": "review:2026-12-04-all-film-analysis",
+      "path": "references/reviews/2026-12-04-all-film-analysis-audit.md",
+      "title": "2026-12-04全库电影分析、证据与工具复核",
+      "kind": "archive",
+      "parent": "methods",
+      "status": "archive",
+      "summary": "11片98卡复核，修复结尾对白归属、79卡证据入口、创作规则及校验漏检"
     }
   ],
   "films": [

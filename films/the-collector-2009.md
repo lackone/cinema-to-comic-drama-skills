@@ -188,11 +188,12 @@ Arkin的起始动机、有限善意和后续承担可以同时成立。白日与
 
 ## 5. 可复用技法卡
 
-以下完整卡片均为**字幕/静帧部分核验**。时码注明是SRT定位还是视频样本；制作规则是抽象转译，不是复刻影片表达。
+以下完整卡片均为**字幕/静帧部分核验**。时码注明是SRT定位还是视频样本；制作规则是抽象转译，不是复刻影片表达。cue范围沿用原编号区间，区间内的源文件缺号不补造；图片与原SRT可从每张卡直接打开，二者尚未建立同步变换。
 
 ### TC-01｜让原目标与新职责发生冲突
 
 - **问题/来源**：目标变了却没有人物选择；SRT cue111–176的取钱/期限与cue187–249的救人要求，视频约00:14–00:19、00:35–00:39。
+- **证据直达**：[私人期限](assets/the-collector-2009/detailed-shots/deadline-contact-sheet-01.jpg)；[救助协商](assets/the-collector-2009/detailed-shots/rescue-terms-contact-sheet-02.jpg)；[原SRT](assets/the-collector-2009/%5Bzmk.pw%5DThe.Collector.2009.chs.srt)。
 - **观察/解释**：进入房屋的私人理由与受困者需求并不相同，救人占用时间并增加暴露；不能把前史写成善举已抹除。
 - **转译/交付**：列原目标、受益人、期限、新需求、冲突资源和每次选择；关联场景目标表。
 - **验收/失效**：删掉人物宣言仍看得到目标变化；若两件事毫无冲突，勿硬套道德困境。与GZ-05同属价值对照，本卡侧重同一夜的并行目标。
@@ -201,6 +202,7 @@ Arkin的起始动机、有限善意和后续承担可以同时成立。白日与
 ### TC-02｜熟悉地点也要重新验证状态
 
 - **问题/来源**：熟悉空间的人进入后全知或突然失忆；SRT cue18–22，视频白日00:06–00:13与夜间00:20–00:35、00:53–00:54样本。
+- **证据直达**：[白日工作导航04](assets/the-collector-2009/contact-sheet-04.jpg)；[夜间门口状态](assets/the-collector-2009/detailed-shots/outsider-misread-contact-sheet-01.jpg)；[原SRT](assets/the-collector-2009/%5Bzmk.pw%5DThe.Collector.2009.chs.srt)。
 - **观察/解释**：原有工作知识是有限优势，后来发生的占据和改变不是其已知内容。
 - **转译/交付**：底图固定，分开“先前知道、当前观察、仍未确认”；状态变化要给可见依据。
 - **验收/失效**：每次改路能追到新事实；不能凭角色聪明就跳过验证。是DR-05的知识条件变体，不重复建立通用地图流程。
@@ -209,6 +211,7 @@ Arkin的起始动机、有限善意和后续承担可以同时成立。白日与
 ### TC-03｜先让退出可行，再让折返有重量
 
 - **问题/来源**：成长只靠口号；视频01:01:30–01:02:50的窗内外样本，SRT cue365–380仅作相邻文字线索。
+- **证据直达**：[已在屋外/窗内仍受困](assets/the-collector-2009/detailed-shots/return-choice-contact-sheet-02.jpg)；[重新接近/入内](assets/the-collector-2009/detailed-shots/return-choice-contact-sheet-03.jpg)；[原SRT](assets/the-collector-2009/%5Bzmk.pw%5DThe.Collector.2009.chs.srt)。
 - **观察/解释**：屋外人物与屋内尚未脱离者的关系，使折返与继续离开成为不同分支。
 - **转译/交付**：退出状态、未解决对象、选择动作、新成本和后续结果各有画格/场次ID。
 - **验收/失效**：能指出“本可以不回来”的依据；若无真正分支或人物没掌握该信息，就不是自愿折返。与GZ-09比较，本卡不要求跨全片重复同一难题。
@@ -217,6 +220,7 @@ Arkin的起始动机、有限善意和后续承担可以同时成立。白日与
 ### TC-04｜合作请求说明启动与停止条件
 
 - **问题/来源**：只喊配合却无法执行；SRT cue228–249，视频00:38–00:39的合作样本。
+- **证据直达**：[合作条件静帧](assets/the-collector-2009/detailed-shots/rescue-terms-contact-sheet-02.jpg)；[原SRT](assets/the-collector-2009/%5Bzmk.pw%5DThe.Collector.2009.chs.srt)。
 - **观察/解释**：请求带目的、条件及对方反应，承诺仍有不能掌控的部分。
 - **转译/交付**：请求者/受话人、能看见什么、为何拒绝、何时开始/停、反馈和补救；落实为对白动作与等待格。
 - **验收/失效**：每一方能说清自己何时该做什么；不能用指令自动免除风险或替受话人同意。相近GO-07，本卡特别处理视野受限者的沟通。
@@ -225,6 +229,7 @@ Arkin的起始动机、有限善意和后续承担可以同时成立。白日与
 ### TC-05｜旧知识使新来者合理误读
 
 - **问题/来源**：角色明知危险还硬闯；SRT cue312–328，视频约00:52–00:55。
+- **证据直达**：[旧信息与入口](assets/the-collector-2009/detailed-shots/outsider-misread-contact-sheet-01.jpg)；[后续反应](assets/the-collector-2009/detailed-shots/outsider-misread-contact-sheet-02.jpg)；[原SRT](assets/the-collector-2009/%5Bzmk.pw%5DThe.Collector.2009.chs.srt)。
 - **观察/解释**：门外人物拥有过去的家庭经验，没有读者已见的屋内信息。
 - **转译/交付**：同一异常的旧解释、新解释、人物所知、读者所知和更新证据分栏。
 - **验收/失效**：从人物视角重读仍能理解其判断；不能为了悬念遮蔽其应已获得的信息。是DBS-03的信息差在返场入口上的变体。
@@ -233,6 +238,7 @@ Arkin的起始动机、有限善意和后续承担可以同时成立。白日与
 ### TC-06｜把受困者解释保留为有来源的判断
 
 - **问题/来源**：一句台词变成反派世界设定大全；SRT cue265–278，约00:43箱中人段落。
+- **证据直达**：[箱中证言](assets/the-collector-2009/detailed-shots/depth-box-testimony-contact-sheet-03.jpg)；[原SRT](assets/the-collector-2009/%5Bzmk.pw%5DThe.Collector.2009.chs.srt)。
 - **观察/解释**：说话者以自己的遭遇解释选择/诱饵，证言不等于全知旁白。
 - **转译/交付**：见闻、推断、尚缺证据、被此影响的决定和后续反馈分开写。
 - **验收/失效**：读者可追问角色凭什么知道；新增规则应有自己的证据。与GO-10相近，本卡不把受害者解释升级成已试验战术。
@@ -241,6 +247,7 @@ Arkin的起始动机、有限善意和后续承担可以同时成立。白日与
 ### TC-07｜物件在手不等于功能已经兑现
 
 - **问题/来源**：找到工具便跳到成功；SRT cue206–212与cue258–259，视频00:36–00:42检索带。
+- **证据直达**：[工具信息导航18](assets/the-collector-2009/contact-sheet-18.jpg)；[搜索结果导航21](assets/the-collector-2009/contact-sheet-21.jpg)；[原SRT](assets/the-collector-2009/%5Bzmk.pw%5DThe.Collector.2009.chs.srt)。
 - **观察/解释**：位置、获得和可用性是不同条件；本段不能被简化为“得到武器就脱困”。
 - **转译/交付**：原创物件登记已找到/可接近/可使用/当前状态/结果，缺哪一项就改变方案。
 - **验收/失效**：失败可追到已建立的限制，不靠临时损坏拖时长。相近DR-10，本卡强调获得后才发现条件未满足。
@@ -249,6 +256,7 @@ Arkin的起始动机、有限善意和后续承担可以同时成立。白日与
 ### TC-08｜换了主线也不注销旧承诺
 
 - **问题/来源**：完成营救就忘掉开场责任；SRT cue139–140与cue432–438，视频约00:15、01:22。
+- **证据直达**：[期限建立](assets/the-collector-2009/detailed-shots/deadline-contact-sheet-01.jpg)；[转运再提期限](assets/the-collector-2009/detailed-shots/safety-reversal-contact-sheet-02.jpg)；[原SRT](assets/the-collector-2009/%5Bzmk.pw%5DThe.Collector.2009.chs.srt)。
 - **观察/解释**：午夜期限在转运时再次被提起，私人需求未因灾难自动消失。
 - **转译/交付**：并行登记人物、承诺对象、期限、当前兑现状态；结束时决定兑现、延期还是明确欠账。
 - **验收/失效**：前段承诺有结算去向，不能声称SRT未交代的家庭结果已解决；无关支线不必全部加倒计时。
@@ -257,6 +265,7 @@ Arkin的起始动机、有限善意和后续承担可以同时成立。白日与
 ### TC-09｜安全由威胁条件决定，不由地点命名
 
 - **问题/来源**：一到警车/医院就当危险清零；SRT cue422–443，视频01:21:50–01:24:20转运样本。
+- **证据直达**：[救助接手](assets/the-collector-2009/detailed-shots/safety-reversal-contact-sheet-01.jpg)；[车内状态改变](assets/the-collector-2009/detailed-shots/safety-reversal-contact-sheet-04.jpg)；[保护失效后状态](assets/the-collector-2009/detailed-shots/safety-reversal-contact-sheet-06.jpg)；[原SRT](assets/the-collector-2009/%5Bzmk.pw%5DThe.Collector.2009.chs.srt)。
 - **观察/解释**：交接给救助系统后，空间、保护和威胁可达性仍需分别确认。
 - **转译/交付**：地点、保护者、威胁能否接近、身份识别和未结事项各一栏；可选真正收束或有依据的再开冲突。
 - **验收/失效**：再袭不是凭空传送，舒缓结局也不被强制推翻；与DR-08的余波结算有别，本卡管交接中的保护条件。

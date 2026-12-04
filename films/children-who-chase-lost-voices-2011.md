@@ -1,4 +1,4 @@
-# 《追逐星星的孩子》Children Who Chase Lost Voices（2011）电影工艺分析
+# 《追逐繁星的孩子》Children Who Chase Lost Voices（2011）电影工艺分析
 
 <!-- library-nav:start -->
 文档ID：`film:children-who-chase-lost-voices-2011` · 状态：部分核验 · [总索引](../index.md) · [上级目录](index.md) · [分析](children-who-chase-lost-voices-2011.md) / [技能](../comic_drama_skills/children-who-chase-lost-voices-2011/SKILL.md) / [证据](assets/children-who-chase-lost-voices-2011/index.md)

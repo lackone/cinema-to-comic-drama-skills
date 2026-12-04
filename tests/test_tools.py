@@ -394,6 +394,51 @@ class ValidationTests(unittest.TestCase):
         )
         self.assertEqual(validate_library.technique_definitions(text), ["XY-01", "XY-02"])
 
+    def test_technique_references_work_next_to_chinese_and_exclude_task_ids(self):
+        text = "使用DR-01，比较DR-03–DR-05及DBS-11；补证任务EV-DR-02与EV-DBS-10。"
+        self.assertEqual(
+            validate_library.technique_references(text),
+            {"DR-01", "DR-03", "DR-04", "DR-05", "DBS-11"},
+        )
+        self.assertEqual(validate_library.technique_references("DR-01-DR-03"),
+                         {"DR-01", "DR-02", "DR-03"})
+        self.assertEqual(validate_library.technique_references("EV-DR-01–EV-DR-03"), set())
+
+    def test_phase_table_under_subheading_still_belongs_to_phase_section(self):
+        text = (
+            "## 按制作阶段调用本片技法\n\n### 按需选择\n"
+            "| `P1` | 剧本 | 功能参考 |\n"
+            "## Other\n| `P2` | 分集 | 项目自定 |\n"
+        )
+        self.assertEqual(validate_library.film_phase_rows(text), [("P1", "功能参考")])
+
+    def test_non_draft_card_needs_its_own_existing_film_evidence_link(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            report = self.make_technique_library(root)
+            (root / "library.json").write_text(json.dumps({
+                "films": [{"report": "films/sample-2026.md", "status": "partial"}],
+                "documents": [],
+            }), encoding="utf-8")
+            own = root / "films/assets/sample-2026/source.srt"
+            own.parent.mkdir(parents=True)
+            own.write_text("1\n00:00:01,000 --> 00:00:02,000\nEvidence\n", encoding="utf-8")
+            other = root / "films/assets/other-2026/source.srt"
+            other.parent.mkdir(parents=True)
+            other.write_bytes(own.read_bytes())
+            content = report.read_text(encoding="utf-8")
+            report.write_text(content.replace(
+                "Source and observable decision.",
+                "[Source](assets/sample-2026/source.srt)",
+            ), encoding="utf-8")
+            self.assertEqual(validate_library.validate_technique_coverage(root), [])
+            report.write_text(report.read_text(encoding="utf-8").replace(
+                "assets/sample-2026/source.srt", "assets/other-2026/source.srt", 1,
+            ), encoding="utf-8")
+            issues = validate_library.validate_technique_coverage(root)
+            self.assertEqual(len(issues), 1)
+            self.assertIn("XY-01 has no direct local evidence link", issues[0])
+
     def test_missing_per_film_skill_is_detected(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -418,6 +463,29 @@ class ValidationTests(unittest.TestCase):
             self.assertTrue(any("reversed subtitle cue range" in issue for issue in issues))
             self.assertTrue(any("subtitle cue reference not found" in issue for issue in issues))
 
+    def test_cue_citations_next_to_chinese_include_every_list_item_and_skill(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            self.make_technique_library(root)
+            cues = root / "films/assets/sample-2026/subtitle-cue-times.json"
+            cues.parent.mkdir(parents=True)
+            cues.write_text(json.dumps({"cue_times": [
+                {"cue_number": 10}, {"cue_number": 20}, {"cue_number": 30},
+            ]}), encoding="utf-8")
+            skill = root / "comic_drama_skills/sample-2026/SKILL.md"
+            skill.write_text(
+                "原SRT的cue10/40、20–30与cue30–10；cue20,50；rescue999。\n"
+                "cue10，00:12:30–00:12:35；cue20, 01:02:03；cue30、00:01:02。\n"
+                "See cue60.\n",
+                encoding="utf-8",
+            )
+            issues = validate_library.validate_cue_references(skill, root, film_slug="sample-2026")
+            self.assertEqual(len(issues), 4)
+            self.assertTrue(any("cue 40" in issue for issue in issues))
+            self.assertTrue(any("cue 50" in issue for issue in issues))
+            self.assertTrue(any("cue 60" in issue for issue in issues))
+            self.assertTrue(any("reversed subtitle cue range" in issue for issue in issues))
+
     def test_broken_markdown_image_is_detected(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -432,6 +500,27 @@ class ValidationTests(unittest.TestCase):
             data = [{"sheet": "missing.jpg", "tile_number": 1, "row": 1, "column": 1}]
             issues = validate_library.validate_frame_index(index, data, root)
             self.assertTrue(any("sheet does not exist" in issue for issue in issues))
+
+    def test_frame_index_rejects_invalid_times_and_duplicate_locations(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory).resolve()
+            (root / "sheet.jpg").write_bytes(b"fixture")
+            index = root / "frame-index.json"
+            def sample(tile, timestamp):
+                return {"sheet": "sheet.jpg", "tile_number": tile, "row": 1,
+                        "column": tile, "timestamp_seconds": timestamp}
+            self.assertEqual(validate_library.validate_frame_index(
+                index, [sample(1, 0), sample(2, 1.5)], root,
+            ), [])
+            for timestamp in (None, True, -1, float("nan"), float("inf")):
+                with self.subTest(timestamp=timestamp):
+                    issues = validate_library.validate_frame_index(index, [sample(1, timestamp)], root)
+                    self.assertTrue(any("timestamp_seconds must be finite" in issue for issue in issues))
+            issues = validate_library.validate_frame_index(
+                index, [sample(1, 2), sample(1, 1)], root,
+            )
+            self.assertTrue(any("duplicates a sheet/tile location" in issue for issue in issues))
+            self.assertTrue(any("timestamps must be strictly increasing" in issue for issue in issues))
 
 
 if __name__ == "__main__":

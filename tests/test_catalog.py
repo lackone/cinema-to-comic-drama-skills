@@ -123,12 +123,16 @@ class CatalogTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             film = technique_fixture(root)
+            with (root / film['skill']).open('a', encoding='utf-8') as stream:
+                stream.write('\n采用XY-02。\n补证任务EV-XY-02。\n')
             traced = library.trace(root, 'xy-02')
             self.assertEqual(traced['id'], 'XY-02')
             self.assertEqual(traced['path'], film['report'])
             self.assertEqual(traced['kind'], 'technique-card')
             self.assertTrue(any(r['path'] == film['skill'] and 'XY-01–XY-02' in r['text']
                                 for r in traced['references']))
+            self.assertTrue(any(r['text'] == '采用XY-02。' for r in traced['references']))
+            self.assertFalse(any('EV-XY-02' in r['text'] for r in traced['references']))
             self.assertFalse(any(r['path'] == film['report'] and traced['line'] <= r['line'] <= traced['end_line']
                                  for r in traced['references']))
 
@@ -213,6 +217,10 @@ class CatalogTests(unittest.TestCase):
                 encoding='utf-8',
             )
             (root / film['evidence']).with_name('source-metadata.json').write_text('{}\n', encoding='utf-8')
+            (root / film['evidence']).with_name('source.srt').write_text(
+                '1\n00:00:01,000 --> 00:00:02,000\nEvidence\n', encoding='utf-8')
+            with (root / film['report']).open('a', encoding='utf-8') as stream:
+                stream.write('\n[Source](assets/compact-2026/source.srt)\n')
             techniques = root / 'references/techniques.md'
             techniques.write_text(
                 '# Techniques\n\n| XY-01 `#story` `#space` | [Film](../films/compact-2026.md) |\n',

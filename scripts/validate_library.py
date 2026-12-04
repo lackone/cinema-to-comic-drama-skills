@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 import re
 import sys
@@ -22,7 +23,9 @@ FRONTMATTER_NAME = re.compile(r"(?m)^name:\s*\S.*$")
 FRONTMATTER_DESCRIPTION = re.compile(r"(?m)^description:\s*\S.*$")
 RETIRED_NAMING = re.compile(r"(?:manhua[-_]skills|film-to-manhua)", re.IGNORECASE)
 EXPECTED_ROOT_SKILL_NAME = "cinema-to-comic-drama-skills"
-TECHNIQUE_ID = re.compile(r"\b[A-Z][A-Z0-9]{1,9}-\d{2}\b")
+TECHNIQUE_ID = re.compile(
+    r"(?<![A-Za-z0-9_-])[A-Z][A-Z0-9]{1,9}-\d{2}(?![A-Za-z0-9_-])"
+)
 FILM_PHASE_ROW = re.compile(
     r"^\|\s*`(P[1-7])`\s*\|\s*[^|]+\|\s*([^|]+)\|"
 )
@@ -32,12 +35,16 @@ FILM_PHASE_COVERAGE_STATES = frozenset(
     {"可直接指导", "功能参考", "待补证", "项目自定"}
 )
 TECHNIQUE_RANGE = re.compile(
-    r"\b([A-Z][A-Z0-9]{1,9}-)(\d{2})\s*[–—-]\s*"
-    r"([A-Z][A-Z0-9]{1,9}-)(\d{2})\b"
+    r"(?<![A-Za-z0-9_-])([A-Z][A-Z0-9]{1,9}-)(\d{2})\s*[–—-]\s*"
+    r"([A-Z][A-Z0-9]{1,9}-)(\d{2})(?![A-Za-z0-9_-])"
 )
 CUE_REFERENCE = re.compile(
-    r"\bcue\s*(\d+)(?:\s*[–—-]\s*(\d+))?", re.IGNORECASE
+    r"(?<![A-Za-z0-9_])cue\s*"
+    r"(\d+(?![\d:：])(?:\s*[–—-]\s*\d+(?![\d:：]))?"
+    r"(?:\s*[/、，,]\s*\d+(?![\d:：])(?:\s*[–—-]\s*\d+(?![\d:：]))?)*)",
+    re.IGNORECASE,
 )
+CUE_PART = re.compile(r"(\d+)(?:\s*[–—-]\s*(\d+))?")
 
 
 def technique_references(text: str) -> set[str]:
@@ -127,7 +134,8 @@ def film_phase_rows(text: str) -> list[tuple[str, str]]:
             level, title = len(heading.group(1)), heading.group(2).strip()
             if in_section and level <= 2:
                 break
-            in_section = level == 2 and title == FILM_PHASE_SECTION
+            if level <= 2:
+                in_section = level == 2 and title == FILM_PHASE_SECTION
             continue
         if in_section:
             match = FILM_PHASE_ROW.match(line)
@@ -140,11 +148,13 @@ def validate_technique_coverage(root: Path) -> list[str]:
     """Keep the case, per-film skill, and two technique registries in agreement."""
     issues: list[str] = []
     registered_paths = {}
+    film_states = {}
     catalog_path = root / 'library.json'
     if catalog_path.is_file():
         try:
             catalog = json.loads(catalog_path.read_text(encoding='utf-8-sig'))
             registered_paths = {row['id']: row['path'] for row in catalog.get('documents', [])}
+            film_states = {row['report']: row['status'] for row in catalog.get('films', [])}
         except (OSError, ValueError, KeyError, TypeError, AttributeError):
             pass  # Catalog validation below reports malformed registrations.
     for report in sorted((root / "films").glob("*.md")):
@@ -154,6 +164,23 @@ def validate_technique_coverage(root: Path) -> list[str]:
             continue
         relative = report.relative_to(root).as_posix()
         expected = set(definitions)
+        if film_states.get(relative) in {"partial", "current"}:
+            evidence_folder = (root / "films/assets" / report.stem).resolve()
+            for card in technique_cards(text):
+                linked_evidence = False
+                for raw_target in MARKDOWN_LINK.findall(card["text"]):
+                    target = urlsplit(markdown_target(raw_target))
+                    if target.scheme or target.netloc or not target.path:
+                        continue
+                    destination = (report.parent / target.path).resolve()
+                    if destination.is_relative_to(evidence_folder) and destination.is_file():
+                        linked_evidence = True
+                        break
+                if not linked_evidence:
+                    issues.append(
+                        f"{relative}:{card['line']}: {card['id']} has no direct local evidence link "
+                        "for this film"
+                    )
         duplicates = sorted(card for card, count in Counter(definitions).items() if count > 1)
         if duplicates:
             issues.append(f"{relative}: duplicate technique definitions: {', '.join(duplicates)}")
@@ -238,9 +265,9 @@ def validate_technique_coverage(root: Path) -> list[str]:
     return issues
 
 
-def validate_cue_references(report: Path, root: Path) -> list[str]:
+def validate_cue_references(document: Path, root: Path, film_slug: str | None = None) -> list[str]:
     """Validate explicit cue/cue-range citations, without claiming semantic accuracy."""
-    cues_path = root / "films/assets" / report.stem / "subtitle-cue-times.json"
+    cues_path = root / "films/assets" / (film_slug or document.stem) / "subtitle-cue-times.json"
     if not cues_path.is_file():
         return []
     try:
@@ -256,15 +283,16 @@ def validate_cue_references(report: Path, root: Path) -> list[str]:
     if not numbers:
         return []
     issues: list[str] = []
-    relative = report.relative_to(root).as_posix()
-    for line_number, line in enumerate(report.read_text(encoding="utf-8-sig").splitlines(), 1):
+    relative = document.relative_to(root).as_posix()
+    for line_number, line in enumerate(document.read_text(encoding="utf-8-sig").splitlines(), 1):
         for match in CUE_REFERENCE.finditer(line):
-            start = int(match.group(1))
-            end = int(match.group(2)) if match.group(2) else start
-            if start > end:
-                issues.append(f"{relative}:{line_number}: reversed subtitle cue range: {match.group()}")
-            elif start not in numbers or end not in numbers:
-                issues.append(f"{relative}:{line_number}: subtitle cue reference not found: {match.group()}")
+            for part in CUE_PART.finditer(match.group(1)):
+                start = int(part.group(1))
+                end = int(part.group(2)) if part.group(2) else start
+                if start > end:
+                    issues.append(f"{relative}:{line_number}: reversed subtitle cue range: cue {part.group()}")
+                elif start not in numbers or end not in numbers:
+                    issues.append(f"{relative}:{line_number}: subtitle cue reference not found: cue {part.group()}")
     return issues
 
 
@@ -302,6 +330,8 @@ def validate_frame_index(path: Path, data: object, root: Path) -> list[str]:
     if not isinstance(data, list):
         return [f"{relative}: contact-sheet index must be a list"]
     issues: list[str] = []
+    locations: set[tuple[Path, int]] = set()
+    previous_timestamp = None
     for number, row in enumerate(data, start=1):
         if not isinstance(row, dict) or not isinstance(row.get("sheet"), str):
             issues.append(f"{relative}: sample {number} has no persistent sheet reference")
@@ -315,6 +345,19 @@ def validate_frame_index(path: Path, data: object, root: Path) -> list[str]:
             value = row.get(field)
             if type(value) is not int or value < 1:
                 issues.append(f"{relative}: sample {number} {field} must be a positive integer")
+        tile = row.get("tile_number")
+        if type(tile) is int and tile > 0:
+            location = (sheet, tile)
+            if location in locations:
+                issues.append(f"{relative}: sample {number} duplicates a sheet/tile location")
+            locations.add(location)
+        timestamp = row.get("timestamp_seconds")
+        if type(timestamp) not in (int, float) or not math.isfinite(timestamp) or timestamp < 0:
+            issues.append(f"{relative}: sample {number} timestamp_seconds must be finite and non-negative")
+        else:
+            if previous_timestamp is not None and timestamp <= previous_timestamp:
+                issues.append(f"{relative}: sample {number} timestamps must be strictly increasing")
+            previous_timestamp = timestamp
     return issues
 
 
@@ -402,6 +445,9 @@ def validate(root: Path) -> list[str]:
         for report in sorted((root / "films").glob("*.md")):
             if report.stem != "index":
                 issues.extend(validate_cue_references(report, root))
+                skill = root / "comic_drama_skills" / report.stem / "SKILL.md"
+                if skill.is_file():
+                    issues.extend(validate_cue_references(skill, root, film_slug=report.stem))
     except (OSError, UnicodeError):
         # Ordinary file validation already reports unreadable documents.
         pass
